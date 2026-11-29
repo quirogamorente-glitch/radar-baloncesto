@@ -1,9 +1,9 @@
 # Radar de baloncesto
 
-Actualizado: 2026-11-29T10:59+00:00 UTC. Avisos sin verificar: comprobar siempre en la fuente. Si no hay enlace, la noticia viene de Google Noticias: buscar el titular.
+Actualizado: 2026-11-29T19:07+00:00 UTC. Avisos sin verificar: comprobar siempre en la fuente. Si no hay enlace, la noticia viene de Google Noticias: buscar el titular.
 
 
-## UCAM Murcia CB (56)
+## UCAM Murcia CB (47)
 
 - 2026-11-29 10:20 UTC · **El UCAM CB, fuera de la fase final copera de la categoría infantil por cuarto año consecutivo** — Murcia Plaza
 - 2026-11-28 20:46 UTC · **Checa: "El camino a seguir es el de la segunda parte"** — UCAM Deportes
@@ -52,18 +52,10 @@ Actualizado: 2026-11-29T10:59+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-11-27 02:08 UTC · **Estad. Avanzada Thomas Kelati** — ACB
 - 2026-11-27 01:10 UTC · **Zonas de tiro Sadiel Rojas** — ACB
 - 2026-11-26 20:00 UTC · **Remontada de UCAM frente a Enterprise Esports** — UCAM Deportes
-- 2026-11-26 18:17 UTC · **El UCAM Murcia CB infantil se enfrenta al Barça, al Baskonia y al Obradorio este fin de semana en Elche** — Murcia Plaza
-- 2026-11-26 15:58 UTC · **BasketballTV, nueva ventana al basket global** — Mundo Deportivo
-- 2026-11-26 14:33 UTC · **Rubén López de la Torre apuesta por la presencia de UCAM Murcia en Copa del Rey: "Lo vamos a conseguir"** — Cadena SER
-- 2026-11-26 14:33 UTC · **Partidos Strahinja Milosevic** — ACB
-- 2026-11-26 13:45 UTC · **España inicia imparable los Mundiales de baloncesto en silla de ruedas 3x3** — Infobae
-- 2026-11-26 13:24 UTC · **Sito: "El que dude de Ennis y no le cuide, fuera de mi vista"** — Onda Regional de Murcia | ORM
-- 2026-11-26 12:25 UTC · **El Radar (28 y 29 de noviembre)** — Federación de Baloncesto de la Región de Murcia
-- 2026-11-26 12:16 UTC · **Indignación en el Spar Girona tras la agresión de una rival a Iyana Martín** — Mundo Deportivo
-- 2026-11-26 12:01 UTC · **Partidos Andrés Nocioni** — ACB
 
 ## Covirán Granada (19)
 
+- 2026-11-29 11:27 UTC · **El Covirán UAPO Granada lidera la Segunda división tras su empate frente al Puertollano** — Ideal
 - 2026-11-28 23:14 UTC · **Germán Martínez: «Tenemos que proteger nuestra casa como el Abismo de Helm»** — La Gaceta de Granada
 - 2026-11-28 20:35 UTC · **Eloy Almazán: «Estoy seguro de que esto va a cambiar»** — Ideal
 - 2026-11-28 19:27 UTC · **El Sima Granada cae en casa y prolonga su mala racha** — Ideal
@@ -76,23 +68,59 @@ Actualizado: 2026-11-29T10:59+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-11-27 11:50 UTC · **El Covirán UAPO defiende su liderato en otra cita doble de fútbol sala en Granada** — Ideal
 - 2026-11-27 11:38 UTC · **El granadino Mario Rodríguez logra nuevos éxitos en el bádminton nacional** — Ideal
 - 2026-11-27 11:28 UTC · **El primer torneo femenino de ajedrez en La Zubia por el 25N reúne un centenar de participantes** — Ideal
+- 2026-11-27 11:16 UTC · **El Motril recibe al Melilla, líder, en el partido adelantado al sábado** — Ideal
 - 2026-11-27 10:55 UTC · **El Coviran Granada busca romper su mala racha en su primera visita al fortín del Grupo Alega Cantabria** — Muchodeporte
 - 2026-11-27 10:16 UTC · **Andy Van Vliet se desquita en las Ventanas FIBA** — GranadaDigital
 - 2026-11-27 09:41 UTC · **Álvaro Cárdenas supera a Jovan Kljajic en el duelo fratricida** — Ideal
 - 2026-11-27 09:13 UTC · **Voto de confianza del Covirán para Andy Van Vliet tras ser MVP con Bélgica** — Ideal
 - 2026-11-27 08:05 UTC · **Trayectoria Richard Scott | Jugador acb | acb.com** — ACB
-- 2026-11-26 18:10 UTC · **El Covirán se abona a la matinal del domingo** — Ideal
-- 2026-11-26 14:47 UTC · **La plantilla del Covirán Granada se va cuatro días de descanso** — Granada Hoy
 
-## Periodistas preferentes (4)
+## Periodistas preferentes (3)
 
 - 2026-11-29 05:23 UTC · **El Hozono Global Jairis desafía al invicto Casademont Zaragoza en el Príncipe Felipe** — murciaeconomia.com
 - 2026-11-27 08:07 UTC · **El UCAM Murcia a punto de cerrar el fichaje de Joe Thomasson hasta final de temporada** — MurciaEconomía.com
 - 2026-11-27 05:08 UTC · **Sábado de fútbol regional en Segunda RFEF: horarios y claves de los equipos murcianos** — murciaeconomia.com
-- 2026-11-26 13:24 UTC · **Sito: "El que dude de Ennis y no le cuide, fuera de mi vista"** — Onda Regional de Murcia | ORM
 
-## Resto (últimas 12 h) (28)
+## Resto (últimas 12 h) (51)
 
+- 2026-11-29 19:01 UTC · **España pone la directa hacia el Mundial con un convincente triunfo ante Grecia** — Eurohoops (español) · https://www.eurohoops.net/es/fiba-world-cup-es/2042627/espana-pone-la-directa-hacia-el-mundial-con-un-convincente-triunfo-ante-grecia/
+- 2026-11-29 19:00 UTC · **España vence a Grecia y acaricia su presencia en el Mundial** — Gigantes del Basket · https://www.gigantes.com/selecciones/espana-grecia-resultado-resumen-cronica-santiago/
+- 2026-11-29 18:56 UTC · **España pone pie y medio en el Mundial de 2027 tras superar a Grecia** — Eurosport
+- 2026-11-29 18:54 UTC · **El drama de Grecia: se quedan fuera del Mundial** — Gigantes del Basket · https://www.gigantes.com/selecciones/grecia-mundial-copa-del-mundo-derrota-cuentas-precipicio-eliminada/
+- 2026-11-29 18:05 UTC · **España-Grecia de baloncesto: 40 minutos para el billete al Mundial 2027 o a casa** — Qué.es
+- 2026-11-29 18:00 UTC · **Los números de Aliou Diarra en Euroliga comparados con Tavares: más puntos de media y mismos rebotes** — Defensa Central
+- 2026-11-29 17:49 UTC · **Resumen de las eliminatorias mundialistas: Gran victoria de Georgia; Turquía vence a Islandia** — Eurohoops (español) · https://www.eurohoops.net/es/fiba-world-cup-es/2042604/resumen-de-las-eliminatorias-mundialistas-gran-victoria-de-georgia-turquia-vence-a-islandia/
+- 2026-11-29 17:46 UTC · **Shengelia deja Georgia a un paso de Qatar** — Mundo Deportivo
+- 2026-11-29 17:25 UTC · **Mariana Valenzuela mantiene su aporte con Benfica en el baloncesto europeo** — Debate
+- 2026-11-29 17:08 UTC · **Mercado ACB: Lester Quiñones se sincera ¿Real Madrid o Barça Basket?** — HispanosNBA
+- 2026-11-29 16:59 UTC · **¡Brutal agresión en pleno partido!: le propina un puñetazo en la cara a su rival** — Mundo Deportivo
+- 2026-11-29 16:57 UTC · **Besiktas vs Panathinaikos » Mejores Cuotas y Estadísticas (04/12)** — Odds Scanner
+- 2026-11-29 16:32 UTC · **Nueva Zelanda, Japón y Australia se han clasificado para la Copa del Mundo FIBA** — Eurohoops (español) · https://www.eurohoops.net/es/fiba-world-cup-es/2042572/nueva-zelanda-japon-y-australia-se-han-clasificado-para-la-copa-del-mundo-fiba/
+- 2026-11-29 16:20 UTC · **El Estudiantes se queda cerca de remontar al Mirai Euskotren en la LF Endesa** — El Diario de Madrid
+- 2026-11-29 16:00 UTC · **Luwawu-Cabarrot es el máximo anotador del Madrid en la ACB: promedia 17,57 puntos y un 45,1% en triples** — Defensa Central
+- 2026-11-29 15:59 UTC · **Lester Quiñones reconoce el interés de Madrid y Barça en su fichaje: Así ve su futuro** — Gigantes del Basket [posible rumor] · https://www.gigantes.com/liga-endesa/lester-quinones-madrid-barca-interes/
+- 2026-11-29 15:47 UTC · **El Barça buscará recuperar el título en la Minicopa Endesa 2027** — SPORT
+- 2026-11-29 15:44 UTC · **Casi pleno de los equipos catalanes en la Minicopa: estos son los ocho clasificados para Valencia** — Mundo Deportivo
+- 2026-11-29 15:25 UTC · **Curiosidades del 29-N: el jugador del Palencia Baloncesto Álvaro Muñoz ejerce de vocal en las elecciones generales** — COPE
+- 2026-11-29 15:17 UTC · **El Valencia Basket gana al Estepona y enlaza ocho triunfos** — Valencia Noticias
+- 2026-11-29 14:11 UTC · **El Mirai Euskotren suma una nueva victoria; el Inversus Gernika y el Kutxabank Araski caen derrotados** — kirolakeitb.eus
+- 2026-11-29 14:09 UTC · **Euroliga prepara torneo de verano europeo para 2027** — Blog de Basket
+- 2026-11-29 14:09 UTC · **Valencia Basket retirará el dorsal 14 de Dubljevic** — Blog de Basket
+- 2026-11-29 13:57 UTC · **La Euroliga estudia un formato de 24 clubes para 2027/2028** — KarloBag.eu
+- 2026-11-29 13:54 UTC · **Alex Llompart, MVP de la Minicopa Endesa Elche 2026** — ACB
+- 2026-11-29 13:48 UTC · **La crónica del Casademont Zaragoza (74-69) Jairis. La derrota es ciencia ficción** — Sport Aragón
+- 2026-11-29 13:00 UTC · **Kike Recio, experto en baloncesto: “Nick Smith debe aportar más al Madrid o el equipo va a necesitar otro jugador de su perfil”** — Defensa Central
+- 2026-11-29 12:50 UTC · **El Valencia Basket cerrará 2026 con once partidos y ocho viajes en 27 días de diciembre** — Plaza Deportiva
+- 2026-11-29 12:18 UTC · **Los comentarios racistas de Ergin Ataman sobre Francia y España llegarán a la FIBA** — SPORT
+- 2026-11-29 12:11 UTC · **El Unicaja se queda a las puertas de la Minicopa** — Diario Sur
+- 2026-11-29 12:01 UTC · **La nueva pareja que dirige al Unicaja: Noua-Perry** — Radio Marca Málaga
+- 2026-11-29 12:00 UTC · **Ronaldo Segu, nuevo base del MoraBanc Andorra hasta final de temporada** — Solobasket · https://www.solobasket.com/liga-endesa/ronaldo-segu-ficha-morabanc-andorra-base-slavia-praga
+- 2026-11-29 11:39 UTC · **Nzosa, refuerzo de invierno para el Unicaja** — Diario Sur
+- 2026-11-29 11:35 UTC · **Las alarmas se disparan en los Thunder de Aday Mara** — SPORT
+- 2026-11-29 11:29 UTC · **Los clasificados para la Minicopa Endesa Valencia 2027** — ACB
+- 2026-11-29 11:22 UTC · **J.9: El Class Sant Antoni Ibiza exhibe fortaleza de líder en el Siroko Sa Padrera** — Federación Española de Baloncesto
+- 2026-11-29 11:00 UTC · **Klara Holm firma el primer triple-doble de la Liga Femenina Endesa desde 2025** — Solobasket · https://www.solobasket.com/liga-endesa-femenina/klara-holm-triple-doble-liga-femenina-mallorca
+- 2026-11-29 11:00 UTC · **Sergio Vegas: “Olivier Sarr tiene potencial y sus números en ACB no son malos, pero está un poco perdido”** — Defensa Central
 - 2026-11-29 10:48 UTC · **Resumen de la NBA: Alperen Sengun y Matas Buzelis son los protagonistas** — Eurohoops (español) · https://www.eurohoops.net/es/nba-news-es/2042477/resumen-de-la-nba-alperen-sengun-y-matas-buzelis-son-los-protagonistas/
 - 2026-11-29 10:00 UTC · **San Antonio Spurs vs Boston Celtics: horario y dónde ver el partido de la NBA en TV** — Solobasket · https://www.solobasket.com/nba/spurs-celtics-horario-donde-ver-hugo-gonzalez
 - 2026-11-29 09:27 UTC · **Quiñones rechaza Europa: su apuesta es regresar a la NBA** — Blog de Basket
@@ -106,21 +134,3 @@ Actualizado: 2026-11-29T10:59+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-11-29 08:00 UTC · **Fernando Romay, exjugador de baloncesto en el Real Madrid: "Me puedo jubilar, pero no puedo cobrar el 100% de la pensión que me correspondería"** — SPORT
 - 2026-11-29 08:00 UTC · **El documento oficial con las cifras de negocio de la NBA europea y el dinero que garantiza la Euroliga a sus equipos** — Encestando
 - 2026-11-29 08:00 UTC · **Los Nets de Jordi Fernández ganan en Charlotte (116-118) y el técnico explica lo que aprende de Dani Miret** — Solobasket · https://www.solobasket.com/nba/nets-jordi-fernandez-charlotte-joventut-dani-miret
-- 2026-11-29 07:00 UTC · **Abalde, antes del España-Grecia en Santiago: “Es una cita muy especial”** — Solobasket · https://www.solobasket.com/selecciones/abalde-espana-grecia-santiago-cita-especial
-- 2026-11-29 07:00 UTC · **Maledon y Campazzo están entre los 10 mejores asistentes de la Euroliga: llevan más de 4 por partido** — Defensa Central
-- 2026-11-29 06:21 UTC · **Los Wizards destituyen a Brian Keefe** — Diario AS
-- 2026-11-29 06:01 UTC · **El Unicaja, la segunda defensa que menos encaja en la temporada más anotadora de la Liga Endesa** — La Opinión de Málaga
-- 2026-11-29 06:00 UTC · **Campazzo es el sexto mejor lanzador de tiros libres de la Euroliga: promedia un 95,65% y solo ha fallado uno** — Defensa Central
-- 2026-11-29 05:23 UTC · **El Hozono Global Jairis desafía al invicto Casademont Zaragoza en el Príncipe Felipe** — murciaeconomia.com
-- 2026-11-29 05:01 UTC · **Gonzalo Rodríguez, entrenador del Cajasol Coto Córdoba: "El nuevo jugador debe compartir los valores que existen dentro de nuestro vestuario"** — Diario Córdoba
-- 2026-11-29 04:33 UTC · **Grecia es una tragedia** — Diario AS
-- 2026-11-29 04:32 UTC · **España - Grecia: horario, TV, cómo y dónde ver las Ventanas FIBA del Mundial 2027** — Diario AS
-- 2026-11-29 04:32 UTC · **Abalde: “Hemos mostrado nuestro compromiso”** — Diario AS
-- 2026-11-29 04:30 UTC · **Mario Saint-Supéry: “En Estados Unidos gané ocho kilos de puro músculo”** — EL PAÍS
-- 2026-11-29 03:47 UTC · **Un proyecto de otro color** — Ultima Hora
-- 2026-11-29 03:18 UTC · **La lista de 24 jugadores de Grecia para las ventanas FIBA en las que jugará contra España** — Gigantes del Basket · https://www.gigantes.com/selecciones/lista-convocados-plantilla-grecia-ventanas-fiba/
-- 2026-11-29 00:01 UTC · **J.9: El líder sale indemne de A Coruña en una jornada sin sobresaltos por arriba** — Federación Española de Baloncesto
-- 2026-11-28 23:18 UTC · **El peso de la canariedad en el nuevo CB Gran Canaria: realidad o ilusión** — La Provincia
-
-## Fuentes que han fallado
-- Fundación CB Granada (web oficial)

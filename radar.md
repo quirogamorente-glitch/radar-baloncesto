@@ -1,10 +1,17 @@
 # Radar de baloncesto
 
-Actualizado: 2026-12-05T16:28+00:00 UTC. Avisos sin verificar: comprobar siempre en la fuente. Si no hay enlace, la noticia viene de Google Noticias: buscar el titular.
+Actualizado: 2026-12-05T22:50+00:00 UTC. Avisos sin verificar: comprobar siempre en la fuente. Si no hay enlace, la noticia viene de Google Noticias: buscar el titular.
 
 
-## UCAM Murcia CB (89)
+## UCAM Murcia CB (93)
 
+- 2026-12-05 21:58 UTC · **Perasovic y la guardia pretoriana del Baskonia, amenazas hoy del UCAM Murcia** — La Verdad
+- 2026-12-05 20:30 UTC · **Baskonia y UCAM Murcia, pulso de Liga ACB en el Buesa Arena por la Copa del Rey** — VAVEL.com
+- 2026-12-05 18:32 UTC · **Informe del rival: Así es la UD Poblense** — UCAM Deportes
+- 2026-12-05 17:55 UTC · **Mourinho: "Deco está muy feliz con el trabajo que no hace y que alguien hace por él"** — La Verdad
+- 2026-12-05 16:30 UTC · **Partidos Augusto Lima** — ACB
+- 2026-12-05 16:15 UTC · **Terzic destaca que tiene "suerte" de conocer a Mourinho fuera del mundo del fútbol** — La Verdad
+- 2026-12-05 15:35 UTC · **Sigue la jornada 10 de la acb 26/27 en directo: crónicas, estadísticas** — Flashscore.es
 - 2026-12-05 15:31 UTC · **La Copa asoma en el Baskonia-UCAM Murcia** — Infobae
 - 2026-12-05 15:00 UTC · **El UCAM Murcia busca conquistar el Buesa Arena ante un Baskonia lleno de contrastes** — COPE
 - 2026-12-05 13:16 UTC · **El UCAM CB visita Vitoria con la novedad de Thomasson y buscando seguir cerca de la Copa** — Infobae
@@ -13,6 +20,7 @@ Actualizado: 2026-12-05T16:28+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-05 11:26 UTC · **El UCAM Murcia inicia su maratón de diciembre en Vitoria** — La Opinión de Murcia
 - 2026-12-05 10:41 UTC · **La previa del partido: UCAM Murcia CF - UD Poblense** — UCAM Deportes
 - 2026-12-05 09:00 UTC · **Sigue el Valencia Basket - Barça Atlètic, en streaming** — Mundo Deportivo
+- 2026-12-05 06:12 UTC · **Ignacio Jasen** — ACB
 - 2026-12-05 05:05 UTC · **Alcaraz gana en premios lo que Murcia, Efesé, UCAM CB, ElPozo y Jimbee pagan juntos a sus plantillas** — Plaza Deportiva
 - 2026-12-05 00:32 UTC · **Estad. Avanzada Serhiy Lishchuk** — ACB
 - 2026-12-05 00:03 UTC · **Trayectoria Serhiy Lishchuk | Jugador acb | acb.com** — ACB
@@ -90,13 +98,14 @@ Actualizado: 2026-12-05T16:28+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-03 05:00 UTC · **Sito Alonso y el desafío de repartir esfuerzos sin perder competitividad del UCAM Murcia CB** — La Opinión de Murcia
 - 2026-12-03 03:51 UTC · **EUROLIGA FEMENINA. KIBIRKSTIS-TOKS - CASADEMONT ZARAGOZA. 02-12-2026** — Aragón Play
 - 2026-12-03 02:09 UTC · **Estad. Avanzada Sergio Sánchez** — ACB
-- 2026-12-02 20:32 UTC · **Estad. Avanzada Marques Townes** — ACB
-- 2026-12-02 20:16 UTC · **Jueves, 3 de diciembre de 2026** — Infobae
-- 2026-12-02 16:52 UTC · **Spoelstra celebra la clasificación de Estados Unidos para el Mundial: "Estamos deseando empezar"** — Mundo Deportivo
-- 2026-12-02 16:34 UTC · **El Joventut descarta el fichaje del base Daryl Macon tras no superar la revisión médica** — Mundo Deportivo
 
-## Covirán Granada (23)
+## Covirán Granada (28)
 
+- 2026-12-05 18:04 UTC · **El Palmer Basket quiere dar un golpe sobre la mesa** — Ultima Hora
+- 2026-12-05 17:48 UTC · **Covirán Granada - Palmer Basket Mallorca Palma, en directo** — GranadaDigital
+- 2026-12-05 17:35 UTC · **Covirán Granada – Palmer Basket Mallorca: objetivo ‘playoff’** — Agente Libre Digital
+- 2026-12-05 17:22 UTC · **El Palmer Basket regresa del parón con un exigente reto ante el Covirán Granada** — Diario de Mallorca
+- 2026-12-05 16:35 UTC · **Íñigo Núñez: «El balance de Granada es anecdótico»** — Ideal
 - 2026-12-05 13:57 UTC · **Edu Durán entra en la convocatoria en lugar de Jonathan Rousselle** — Ideal
 - 2026-12-05 05:59 UTC · **El Covirán Granada regresa a la competición con el debut de Edu Durán y la baja de Rousselle** — La Gaceta de Granada
 - 2026-12-04 16:17 UTC · **El Palmer Basket busca dar la sorpresa en la pista del Granada** — Fibwi Diario
@@ -117,24 +126,82 @@ Actualizado: 2026-12-05T16:28+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-03 13:10 UTC · **Partidos Nacho Yáñez** — ACB
 - 2026-12-03 10:47 UTC · **José Antonio, presidente de Covirán: «Granada es Covirán y Covirán es Granada»** — La Gaceta de Granada
 - 2026-12-03 09:17 UTC · **Jugadores de las Ligas FEB en la Ventana FIBA** — Zona de Básquet
+- 2026-12-03 08:00 UTC · **El Covirán necesita levantarse tras encadenar tres derrotas seguidas** — Granada en Juego
 - 2026-12-03 07:19 UTC · **My Top Tour, la ilusión que nació en casa y conquistó el mundo desde Granada** — Granada Hoy
 - 2026-12-03 05:59 UTC · **Un intenso diciembre para seguir con la evolución del Cajasol Coto Córdoba: cuatro citas para acabar 2026** — El Día de Córdoba
-- 2026-12-02 22:48 UTC · **Jesús Ramírez: «Esta plantilla no la cambio por ninguna otra de Primera FEB»** — Ideal
 
 ## Periodistas preferentes (1)
 
 - 2026-12-04 10:30 UTC · **Sito Alonso celebra la llegada de Joe Thomasson: “En este maratón es una bendición"** — MurciaEconomía.com
 
-## Resto (últimas 12 h) (87)
+## Resto (últimas 12 h) (99)
 
+- 2026-12-05 22:36 UTC · **El Río Breogán sigue abonado a los 100 puntos tras un gran último cuarto** — MARCA
+- 2026-12-05 22:27 UTC · **Apuestas Eastern Kentucky Colonels at Auburn Tigers** — Oddschecker
+- 2026-12-05 22:24 UTC · **El Río Breogán saca carácter y remonta en Zaragoza (94-100)** — ACB
+- 2026-12-05 22:20 UTC · **El Coto Córdoba no remata en Menorca (78-66)** — El Debate
+- 2026-12-05 22:07 UTC · **Fontajau, el 'matadero' al que regresa el Barça en el peor momento de la temporada** — SPORT
+- 2026-12-05 22:01 UTC · **Qué ha pasado hoy en la Liga Endesa: Pleno de victorias a domicilio en la jornada del sábado** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/que-ha-pasado-hoy-jornada10-acb-2026/
+- 2026-12-05 21:49 UTC · **El Surne Bilbao firma la máxima anotación de su historia con un exhibición ante el Monbus Obradoiro** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/record-anotador-surne-bilbao-obradoiro/
+- 2026-12-05 21:40 UTC · **El Surne Bilbao más anotador de siempre asalta el Sar con 116 puntos** — ACB
+- 2026-12-05 21:37 UTC · **El Alimerka Oviedo muere en la orilla** — Killer Asturias
+- 2026-12-05 21:34 UTC · **ACB | Real Madrid – Morabanc Andorra: a por la décima victoria consecutiva** — 24segundosenblanco
+- 2026-12-05 21:28 UTC · **El Cajasiete Gran Canaria no perdona en Zamora (91-104)** — Canarias7
+- 2026-12-05 21:26 UTC · **Un Surne Bilbao de récord pasa como un ciclón por Santiago** — MARCA
+- 2026-12-05 21:07 UTC · **Horario, canal y dónde ver por TV el Real Madrid - MoraBanc Andorra de la Liga Endesa** — Mundo Deportivo
+- 2026-12-05 21:07 UTC · **Teledeporte - Deportes hoy en directo | Ver TDP en RTVE Play** — RTVE.es
+- 2026-12-05 21:07 UTC · **La Salud Cartagena y el Vidal Molina pierden de nuevo, los dos en casa, y no salen de sus malas rachas** — Murcia Plaza
+- 2026-12-05 21:06 UTC · **El Bilbao Basket se vuelve salvaje** — Diario AS
+- 2026-12-05 20:55 UTC · **102-118: Vendaval ofensivo de Bilbao Basket en Santiago** — Mundo Deportivo
+- 2026-12-05 20:53 UTC · **El Alimerka Oviedo Baloncesto falla el último tiro para ganar y acaba cediendo ante un gran Ourense (81-79)** — La Nueva España
+- 2026-12-05 20:51 UTC · **El Cajasol Coto se queda sin premio en Menorca tras dominar hasta el tramo final del tercer cuarto** — Diario Córdoba
+- 2026-12-05 20:46 UTC · **Horario, canal y dónde ver por TV el FIATC Girona - Barça de la Liga Endesa** — Mundo Deportivo
+- 2026-12-05 20:45 UTC · **Casademont Zaragoza vs Río Breogán Dec 5, 2026** — ACB
+- 2026-12-05 20:31 UTC · **La vuelta del hijo pródigo al Nou Congost** — DXT Campeón
+- 2026-12-05 20:10 UTC · **El Caja 87 visita el Gasca con el guion de su remontada al Zamora como camino a seguir** — ABC
+- 2026-12-05 20:01 UTC · **Encuentra: "Estamos siendo el peor equipo de la Liga"** — Mundo Deportivo
+- 2026-12-05 19:37 UTC · **Victoria muy solvente en el Barris Nord** — CB Canarias
+- 2026-12-05 19:32 UTC · **78-92. Kyle Guy lidera la séptima victoria consecutiva de La Laguna Tenerife** — Infobae
+- 2026-12-05 19:30 UTC · **78-92: El iLerna Lleida no puede con Kyle Guy** — Mundo Deportivo
+- 2026-12-05 19:27 UTC · **Confirmada la grave lesión de Gabi Moscardo** — MARCA
+- 2026-12-05 19:26 UTC · **Kyle Guy sigue de dulce** — Diario AS
+- 2026-12-05 19:22 UTC · **Guy y Shermadini dejan herido de muerte al Ilerna Lleida** — SPORT
+- 2026-12-05 19:20 UTC · **Unicaja Málaga - Valencia Basket + La Prórroga Liga Endesa** — DAZN
+- 2026-12-05 19:08 UTC · **Mario Saint-Supéry, el proceso de hacerse jugador de Euroliga** — Málaga Hoy
+- 2026-12-05 19:02 UTC · **Resumen de la ACB: La Laguna Tenerife sigue intratable** — Eurohoops (español) · https://www.eurohoops.net/es/acb-es/2045307/resumen-de-la-acb-la-laguna-tenerife-sigue-intratable/
+- 2026-12-05 18:59 UTC · **Monbus Obradoiro vs Surne Bilbao 5 dic 2026** — ACB
+- 2026-12-05 18:56 UTC · **Casademont Zaragoza y Río Breogán se miden esta noche en el Príncipe Felipe en la 10ª jornada de la Liga Endesa** — Eco de Zaragoza
+- 2026-12-05 18:55 UTC · **91-104 | El Cajasiete Gran Canaria remonta y firma una gran victoria ante el Caja Rural CB Zamora** — Radio Televisión Canaria
+- 2026-12-05 18:23 UTC · **Confirmada la grave lesión de rodilla de Moscardo: adiós a la temporada** — Diario AS
+- 2026-12-05 18:17 UTC · **Paris Basketball firma al veterano Rodrigue Beaubois** — Eurohoops (español) · https://www.eurohoops.net/es/euroleague-es/2045352/paris-basketball-firma-al-veterano-rodrigue-beaubois/
+- 2026-12-05 18:08 UTC · **Un renovado Fibwi Mallorca busca su primera victoria en casa** — Ultima Hora
+- 2026-12-05 18:06 UTC · **T.J Shorts: la estrella de Valencia Basket que arruinó la BCL como anfitrión del Unicaja** — Radio Marca Málaga
+- 2026-12-05 18:06 UTC · **91-104: El Gran Canaria se pone serio para frenar al Zamora** — Tinta Amarilla
+- 2026-12-05 18:01 UTC · **Amics Castelló se refuerza y firma a Oliver Bieshaar** — castellonaldia.elmundo.es
+- 2026-12-05 17:58 UTC · **Primer equipo Caja Rural CB Zamora-Cajasiete Gran Canaria (J10, Primera FEB 26/27)** — cbgrancanaria.net
+- 2026-12-05 17:55 UTC · **Así será la nueva Euroliga** — Diario de Noticias de Álava
+- 2026-12-05 17:47 UTC · **El Fibwi Mallorca quiere cambiar su dinámica ante el Fuenlabrada** — Diario de Mallorca
+- 2026-12-05 17:39 UTC · **Jalen Adams jugará en el Joventut** — Eurohoops (español) · https://www.eurohoops.net/es/fiba-champions-league-es/2045317/jalen-adams-vuelve-al-joventut/
+- 2026-12-05 17:25 UTC · **Killian Hayes, antes de visitar al FIATC Girona: "Estos dos partidos que nos vienen son clave"** — Mundo Deportivo
+- 2026-12-05 17:17 UTC · **Armoni Brooks desvela el giro de guion que le llevó a fichar por el Valencia Basket... y el nombre del líder taronja** — Superdeporte
+- 2026-12-05 17:16 UTC · **El Kids&Us Manresa recibe a un Leyma Coruña al alza** — Mundo Deportivo
+- 2026-12-05 17:04 UTC · **Fichajes ACB: Jalen Adams, Mac McClung, Joe Thomasson...** — Málaga Hoy
+- 2026-12-05 16:47 UTC · **Horario y Televisión del Unicaja VS Valencia Basket de la Jornada 10 de la Liga Endesa** — Radio Marca Málaga
+- 2026-12-05 16:45 UTC · **La exjugadora del Casademont Zaragoza y campeona de la WNBA que solo ha podido jugar dos minutos en la Euroliga antes de romperse la rodilla** — El Periódico de Aragón
+- 2026-12-05 16:40 UTC · **La Penya busca en Burgos la primera victoria a domicilio** — Mundo Deportivo
+- 2026-12-05 16:24 UTC · **La misión de Killian Hayes en las próximas dos 'finales' del Barça** — SPORT
 - 2026-12-05 16:20 UTC · **iLERNA Lleida vs La Laguna Tenerife Dec 5, 2026** — ACB
 - 2026-12-05 16:19 UTC · **Dónde ver gratis el partido Casademont Zaragoza-Girona** — Heraldo de Aragón
+- 2026-12-05 16:10 UTC · **iLERNA Lleida vs La Laguna Tenerife 5 dic 2026** — ACB
 - 2026-12-05 16:05 UTC · **José Antonio Santaella, aire fresco para el banquillo del CB Toledo** — ABC
 - 2026-12-05 16:04 UTC · **El Asisa Joventut ficha a Jalen Adams hasta final de temporada** — MARCA
+- 2026-12-05 16:02 UTC · **El Asisa Joventut cierra el fichaje del exterior Jalen Adams** — Mundo Deportivo
+- 2026-12-05 16:00 UTC · **Mercado Liga Endesa: Los movimientos del parón durante las ventanas FIBA** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/mercado-liga-endesa-ventanas-fiba/
 - 2026-12-05 15:45 UTC · **CajaSiete Gran Canaria visita al Zamora tras tres victorias** — Canarias en Pleno
 - 2026-12-05 15:44 UTC · **Oficial: Jalen Adams, nuevo fichaje del Asisa Joventut** — SPORT
 - 2026-12-05 15:31 UTC · **El Barça, a vueltas con los pívots** — Diario AS
 - 2026-12-05 15:10 UTC · **Will Thomas regresa al Roig Arena tras su retirada** — deportevalenciano.com
+- 2026-12-05 15:09 UTC · **Jalen Adams, talento exterior para ASISA Joventut** — ACB
 - 2026-12-05 15:05 UTC · **La trifulca del año: nueve expulsados, seis sancionados, un entrenador placando a su jugador...** — MARCA
 - 2026-12-05 15:00 UTC · **Sergi Martínez, jugador de baloncesto del FIATC Girona: 'El Barça es el equipo de mi vida, pero les podemos ganar si damos nuestra mejor versión'** — SPORT
 - 2026-12-05 14:50 UTC · **Liga U, Jornada 11: el Barça Atlètic y el Joventut Badalona siguen mandando** — ACB
@@ -146,6 +213,7 @@ Actualizado: 2026-12-05T16:28+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-05 12:50 UTC · **TJ Shorts, el terremoto de la Final Four de la BCL de Málaga 2023, regresa al Carpena** — Diario Sur
 - 2026-12-05 12:44 UTC · **Entradas Unicaja-Valencia Basket: 200 para el lleno** — Málaga Hoy
 - 2026-12-05 12:31 UTC · **Procida: “Tenemos que afrontar este encuentro con mucha intensidad"** — Real Madrid CF | Web Oficial
+- 2026-12-05 12:28 UTC · **Zonas de tiro Tobias Borg** — ACB
 - 2026-12-05 12:28 UTC · **Definidio el camino al título en la EuroCup Women: ¡Cuatro representantes españoles!** — Gigantes del Basket · https://www.gigantes.com/eurocup-women/cuatro-equipos-espanoles-playoffs-eurocup-women/
 - 2026-12-05 12:21 UTC · **El Tizona Burgos gana al Grupo Alega Cantabria por 91-76** — Ifomo Noticias 24h
 - 2026-12-05 12:13 UTC · **de Larrea** — ACB
@@ -161,56 +229,9 @@ Actualizado: 2026-12-05T16:28+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-05 11:43 UTC · **Timmy Allen quiere seguir liderando el despegue del Kids&Us Manresa** — SPORT
 - 2026-12-05 11:37 UTC · **El San Pablo Burgos vuelve a competir en la Liga Endesa después de la ventana FIBA** — BURGOSconecta
 - 2026-12-05 11:36 UTC · **Leyre Urdiain sufre una nueva grave lesión de rodilla: Info y palabras de su entrenadora** — Gigantes del Basket · https://www.gigantes.com/baloncesto-cantera/leyre-urdiain-lesion-rodilla-georgia-tech/
+- 2026-12-05 11:30 UTC · **Trayectoria Luke Fischer | Jugador acb | acb.com** — ACB
 - 2026-12-05 11:25 UTC · **El Surne Bilbao inicia en Santiago una exigente gira de tres partidos a domicilio** — Mundo Deportivo
 - 2026-12-05 11:13 UTC · **Casademont Zaragoza- Río Breogán, duelo directo por un billete para la Copa del Rey** — Mundo Deportivo
 - 2026-12-05 11:05 UTC · **Tyrese Martin, en la cuerda floja** — Diario AS
 - 2026-12-05 11:00 UTC · **Jornada 10 de la Liga Endesa: horarios y dónde ver los partidos en TV** — Solobasket · https://www.solobasket.com/liga-endesa/jornada-10-liga-endesa-horarios-donde-ver-tv
 - 2026-12-05 10:56 UTC · **Luke Fischer** — ACB
-- 2026-12-05 10:48 UTC · **HLA Alicante defiende el liderato en el Ferrándiz ante el Iberolea Palencia** — Cadena SER
-- 2026-12-05 10:46 UTC · **Luka Doncic comparte unas imágenes emotivas familiares en redes sociales** — Eurohoops (español) · https://www.eurohoops.net/es/nba-news-es/2045153/luka-doncic-comparte-unas-imagenes-emotivas-familiares-en-redes-sociales/
-- 2026-12-05 10:35 UTC · **Copa NBA 2026: Resultados, clasificación, partidos y cuadro** — Gigantes del Basket · https://www.gigantes.com/nba/copa-nba-resultados-clasificacion-cuadro/
-- 2026-12-05 10:32 UTC · **El médico del Panathinaikos evita una tragedia en la Euroliga con una intervención salvadora** — OkDiario
-- 2026-12-05 10:25 UTC · **Un jugador del Besiktas da el susto de la jornada** — Mundo Deportivo
-- 2026-12-05 10:15 UTC · **El Asisa Joventut debe ganar en Burgos para no desengancharse del tren de la Copa** — Infobae
-- 2026-12-05 10:14 UTC · **Asignatura pendiente del Unicaja 2026/2027: Ganar a un Top 5 de la Liga** — La Opinión de Málaga
-- 2026-12-05 10:00 UTC · **Anthony Davis, sobre Marc Gasol: “Aprendí mucho de su habilidad para pasar”** — Solobasket · https://www.solobasket.com/nba/anthony-davis-marc-gasol-aprendi-pasar-girona
-- 2026-12-05 09:50 UTC · **Talis Menorca-Cajasol Coto Córdoba: horario y dónde ver el partido de la Primera FEB** — Diario Córdoba
-- 2026-12-05 09:48 UTC · **Resumen de la NBA: Wemby anota 40, Spurs y Hawks pasan a semifinales de la Copa** — Eurohoops (español) · https://www.eurohoops.net/es/nba-news-es/2045140/resumen-de-la-nba-wemby-anota-40-spurs-y-hawks-pasan-a-semifinales-de-la-copa/
-- 2026-12-05 09:39 UTC · **Carlos Cantero: "El objetivo era sacar el máximo número de victorias en la primera fase de Euroliga y lo hemos conseguido con creces"** — Aragón Play
-- 2026-12-05 09:39 UTC · **Pronóstico Basquet Girona vs San Pablo Burgos** — Footboom
-- 2026-12-05 09:39 UTC · **Pronóstico Tenerife vs Manresa y apuestas 11/12/2026 | footboom1.com** — Footboom
-- 2026-12-05 09:39 UTC · **Pronóstico Palencia vs Gipuzkoa y apuestas 11/12/2026 | footboom1.com** — Footboom
-- 2026-12-05 09:03 UTC · **Se avecina lleno en el Carpena para el Unicaja VS Valencia Basket: 200 entradas para el 'sold out'** — Radio Marca Málaga
-- 2026-12-05 09:00 UTC · **iLERNA Lleida vs La Laguna Tenerife: horario y dónde ver hoy por TV y online la Liga Endesa 2026/27 a través de DAZN** — DAZN
-- 2026-12-05 09:00 UTC · **El Dubai de Xavi Pascual arrasa en Kaunas (90-109) con 29 asistencias** — Solobasket · https://www.solobasket.com/euroliga/dubai-xavi-pascual-arrasa-zalgiris-kaunas-euroliga
-- 2026-12-05 08:32 UTC · **Estadísticas HLA Alicante - Iberolea Palencia: Resultados Baloncesto** — Eurosport
-- 2026-12-05 08:30 UTC · **El exazulgrana Will Clyburn, MVP de la 15ª jornada de la Euroliga** — Mundo Deportivo
-- 2026-12-05 08:26 UTC · **Choque entre hinchas de Beşiktaş y Panathinaikos en Estambul** — KarloBag.eu
-- 2026-12-05 08:23 UTC · **Un jugador del Besiktas pierde el conocimiento tras una caída en un partido de Euroliga y el médico del Panathinaikos evita un desenlace peor** — La Razón
-- 2026-12-05 08:04 UTC · **El Casademont Zaragoza recibe al Río Breogán en un duelo directo por la Copa del Rey** — Diario de Zaragoza
-- 2026-12-05 08:00 UTC · **La Laguna Tenerife comienza su maratón de diciembre particular visitando al Lleida** — Eldía
-- 2026-12-05 08:00 UTC · **La FIBA fija los Preolímpicos de 2028 y fusiona dos ventanas antes del Eurobasket de España** — Solobasket · https://www.solobasket.com/selecciones/fiba-preolimpicos-2028-fusiona-ventanas-eurobasket-espana
-- 2026-12-05 07:49 UTC · **Grupo Alega Cantabria cede ante Grupo Ureta Tizona Burgos tras un último cuarto decisivo** — Filtración.es
-- 2026-12-05 07:45 UTC · **Clasificación del Casademont Zaragoza en la Liga Endesa hoy, posición y resultados** — Enjoy Zaragoza
-- 2026-12-05 07:45 UTC · **Una intervención salvadora del médico del PAO: “Evitamos un desenlace peor”** — Diario AS
-- 2026-12-05 07:41 UTC · **El Caja Rural CB Zamora desafía a un campeón europeo en el Ángel Nieto** — ZA49
-- 2026-12-05 07:39 UTC · **LBB – Athinaikos: marcadores y pronósticos** — Sofascore
-- 2026-12-05 07:15 UTC · **Moncho López, entrenador del COB: “La clave estará en equilibrar su intensidad”** — La Región
-- 2026-12-05 07:00 UTC · **Santi Aldama, 11 rebotes en la eliminación de los Mavericks ante los Spurs en la Copa NBA** — Solobasket · https://www.solobasket.com/nba/santi-aldama-mavericks-spurs-copa-nba-eliminacion
-- 2026-12-05 07:00 UTC · **La Laguna Tenerife, ante una trampa en Lleida** — Deporpress
-- 2026-12-05 06:05 UTC · **La peor racha en nueve años del Barça: urge reacción** — Mundo Deportivo
-- 2026-12-05 06:03 UTC · **Porta XI Ensino – Lublin: marcadores y pronósticos** — Sofascore
-- 2026-12-05 06:00 UTC · **Los minutos se encarecen en el Baskonia** — Diario de Noticias de Álava
-- 2026-12-05 06:00 UTC · **El Caja Rural CB Zamora vuelve por todo lo alto al Ángel Nieto: Duelo contra el potente ex-ACB Cajasiete Gran Canaria** — La Opinión de Zamora
-- 2026-12-05 05:30 UTC · **El COB seguir donde lo había dejado** — La Región
-- 2026-12-05 05:27 UTC · **Estad. Avanzada AJ Ogilvy** — ACB
-- 2026-12-05 05:24 UTC · **Trayectoria Pepe Vildoza | Jugador acb | acb.com** — ACB
-- 2026-12-05 05:00 UTC · **El Valencia Basket de Xavi Albert, todavía más arrollador que el de Pedro Martínez** — Levante-EMV
-- 2026-12-05 04:58 UTC · **Trayectoria Heshimu Evans | Jugador acb | acb.com** — ACB
-- 2026-12-05 04:42 UTC · **López De La Torre** — ACB
-- 2026-12-05 04:33 UTC · **Pronóstico Buducnost vs KK Krka Novo mesto** — Footboom
-- 2026-12-05 04:33 UTC · **Pronóstico Zamora vs Gran Canaria** — Footboom
-- 2026-12-05 04:33 UTC · **Pronóstico Ourense vs Oviedo y apuestas 05/12/2026 | footboom1.com** — Footboom
-- 2026-12-05 04:33 UTC · **Pronóstico Menorca vs Cordoba y apuestas 05/12/2026 | footboom1.com** — Footboom
-- 2026-12-05 04:30 UTC · **La previa del Casademont Zaragoza - Río Breogán: Tus ojos me recuerdan a Spissu** — El Periódico de Aragón
-- 2026-12-05 04:30 UTC · **Luis Casimiro: “No sé venderme”** — EL PAÍS

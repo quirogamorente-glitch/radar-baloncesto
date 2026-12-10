@@ -1,29 +1,29 @@
 {
- "actualizado": "2026-12-09T11:43+00:00",
+ "actualizado": "2026-12-10T01:45+00:00",
  "fuentes": [
   {
    "fuente": "Google Noticias · UCAM Murcia CB",
    "ok": true,
-   "leidas": 42,
-   "guardadas": 42
+   "leidas": 38,
+   "guardadas": 38
   },
   {
    "fuente": "Google Noticias · UCAM CB",
    "ok": true,
-   "leidas": 62,
-   "guardadas": 62
+   "leidas": 52,
+   "guardadas": 52
   },
   {
    "fuente": "Fundación CB Granada (web oficial)",
    "ok": true,
    "leidas": 10,
-   "guardadas": 2
+   "guardadas": 0
   },
   {
    "fuente": "Google Noticias · Covirán Granada",
    "ok": true,
-   "leidas": 49,
-   "guardadas": 49
+   "leidas": 47,
+   "guardadas": 47
   },
   {
    "fuente": "Google Noticias · Olga Lorente",
@@ -34,25 +34,26 @@
   {
    "fuente": "Google Noticias · Jaime Nadal",
    "ok": true,
-   "leidas": 5,
-   "guardadas": 5
-  },
-  {
-   "fuente": "Google Noticias · Noelia Gómez Mira",
-   "ok": true,
    "leidas": 4,
    "guardadas": 4
   },
   {
+   "fuente": "Google Noticias · Noelia Gómez Mira",
+   "ok": true,
+   "leidas": 5,
+   "guardadas": 5
+  },
+  {
    "fuente": "Google Noticias · Liga Endesa",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Liga+Endesa%22+when%3A3d&hl=es&gl=ES&ceid=ES:es"
+   "ok": true,
+   "leidas": 100,
+   "guardadas": 100
   },
   {
    "fuente": "Google Noticias · Liga Endesa mercado",
    "ok": true,
-   "leidas": 45,
-   "guardadas": 45
+   "leidas": 43,
+   "guardadas": 43
   },
   {
    "fuente": "Google Noticias · Euroliga",
@@ -63,20 +64,20 @@
   {
    "fuente": "Google Noticias · EuroCup",
    "ok": true,
-   "leidas": 59,
-   "guardadas": 59
+   "leidas": 68,
+   "guardadas": 68
   },
   {
    "fuente": "Google Noticias · BCL",
    "ok": true,
-   "leidas": 29,
-   "guardadas": 29
+   "leidas": 33,
+   "guardadas": 33
   },
   {
    "fuente": "Google Noticias · Primera FEB",
    "ok": true,
-   "leidas": 100,
-   "guardadas": 100
+   "leidas": 89,
+   "guardadas": 89
   },
   {
    "fuente": "Gigantes del Basket",
@@ -88,7 +89,7 @@
    "fuente": "Eurohoops (español)",
    "ok": true,
    "leidas": 20,
-   "guardadas": 18
+   "guardadas": 20
   },
   {
    "fuente": "Solobasket",

@@ -1,31 +1,44 @@
 # Radar de baloncesto
 
-Actualizado: 2026-12-12T01:23+00:00 UTC. Avisos sin verificar: comprobar siempre en la fuente. Si no hay enlace, la noticia viene de Google Noticias: buscar el titular.
+Actualizado: 2026-12-12T15:41+00:00 UTC. Avisos sin verificar: comprobar siempre en la fuente. Si no hay enlace, la noticia viene de Google Noticias: buscar el titular.
 
 
-## UCAM Murcia CB (95)
+## UCAM Murcia CB (88)
 
+- 2026-12-12 14:01 UTC · **El fútbol murciano llena de solidaridad La Condomina en el Triangular de Veteranos Benéfico** — UCAM Deportes
+- 2026-12-12 12:39 UTC · **El UCAM CB, sin Raieste y sin Nakic, va a por el triunfo en Andorra apuntando a la Copa** — Murcia Plaza
+- 2026-12-12 11:34 UTC · **Sander Raieste, del UCAM Murcia, necesitará un mínimo de dos a cuatro semanas para volver a jugar** — La Opinión de Murcia
+- 2026-12-12 11:01 UTC · **Partidos Andrés Nocioni** — ACB
+- 2026-12-12 10:45 UTC · **Mourinho: "Vinícius jugará porque merece jugar, merece respeto"** — La Verdad
+- 2026-12-12 06:58 UTC · **Partidos Chase Edward Simon** — ACB
+- 2026-12-12 05:00 UTC · **Sito Alonso agita la pizarra del UCAM Murcia con el 'falso 4'** — La Opinión de Murcia
+- 2026-12-11 20:34 UTC · **Partidos Luka Zoric** — ACB
 - 2026-12-11 20:30 UTC · **Raieste pasará por el quirófano tras sufrir una taquicardia** — La Verdad
 - 2026-12-11 20:07 UTC · **Sander Raieste será intervenido tras su leve episodio de taquicardia** — Cadena SER
-- 2026-12-11 19:54 UTC · **Raieste pasará por quirófano la próxima semana** — Onda Regional de Murcia | ORM
 - 2026-12-11 19:54 UTC · **Sander Raieste pasará por quirófano la próxima semana** — Onda Regional de Murcia | ORM
+- 2026-12-11 19:54 UTC · **Raieste pasará por quirófano la próxima semana** — Onda Regional de Murcia | ORM
 - 2026-12-11 19:45 UTC · **Sander Raieste será intervenido tras sufrir un episodio de taquicardia durante el UCAM Murcia - Unicaja** — La 7
 - 2026-12-11 19:38 UTC · **Sander Raieste será intervenido para corregir una alteración del ritmo cardíaco** — La Opinión de Murcia
 - 2026-12-11 19:32 UTC · **Parte Médico** — UCAM Deportes
 - 2026-12-11 19:21 UTC · **El UCAM Murcia de la Liga U22, a un paso del ascenso al grupo A tras remontar al Manresa** — La Opinión de Murcia
+- 2026-12-11 18:34 UTC · **Trayectoria Sadiel Rojas | Jugador acb | acb.com** — ACB
 - 2026-12-11 17:47 UTC · **El filial del UCAM CB consolida el liderato en el grupo B con un trabajado triunfo en Manresa (66-69)** — Murcia Plaza
 - 2026-12-11 15:35 UTC · **Raieste, del UCAM Murcia, estable en casa tras sufrir una arritmia durante el UCAM CB-Unicaja** — IUSPORT
 - 2026-12-11 13:16 UTC · **Partidos Víctor Arteaga** — ACB
 - 2026-12-11 13:15 UTC · **Sander Raieste recibe el alta hospitalaria tras sufrir una arritmia y podría jugar con el UCAM Murcia CB en Andorra** — COPE [posible rumor]
 - 2026-12-11 12:57 UTC · **Estad. Avanzada Víctor Arteaga** — ACB
 - 2026-12-11 12:25 UTC · **Sander Raieste se encuentra "estable en casa" tras sufrir una arritmia durante el UCAM CB-Unicaja** — Murcia Plaza
+- 2026-12-11 11:30 UTC · **Sigue el Barça Atlètic - Real Madrid, en streaming** — Mundo Deportivo
+- 2026-12-11 11:25 UTC · **Partidos Uros Slokar** — ACB
 - 2026-12-11 11:13 UTC · **El jugador del UCAM Murcia Sander Raieste, examinado por un cardiólogo tras sufrir una taquicardia** — La Opinión de Murcia
 - 2026-12-11 11:00 UTC · **Sigue el Kids&Us Manresa - UCAM Murcia CAR, en streaming** — Mundo Deportivo
 - 2026-12-11 09:00 UTC · **El UCAM Murcia remonta al Unicaja con un 12-0 en los cuatro últimos minutos (85-77)** — Solobasket · https://www.solobasket.com/liga-endesa/ucam-murcia-remonta-unicaja-85-77-parcial
 - 2026-12-11 07:14 UTC · **El UCAM Murcia se hace fuerte en el Palacio y derrota a Unicaja (85-77)** — La 7
+- 2026-12-10 23:25 UTC · **UCAM Murcia vs Unicaja Dec 10, 2026** — ACB
 - 2026-12-10 23:16 UTC · **El UCAM Murcia complica la vida y la Copa al Unicaja** — MARCA
 - 2026-12-10 23:10 UTC · **Sito Alonso: "Lo único que no podemos sentir es miedo tras hacer cosas grandísimas"** — Murcia Plaza
 - 2026-12-10 23:01 UTC · **Remontada memorable del UCAM Murcia: Sito Alonso destierra el pesimismo tras vencer a Unicaja** — COPE
+- 2026-12-10 22:58 UTC · **Unicaja pierde en Murcia y se complica el billete a la Copa (85-77)** — COPE
 - 2026-12-10 22:49 UTC · **El UCAM Murcia tumba a Unicaja en un Palacio entregado y demuestra su carácter (85-77)** — Murcia Actualidad
 - 2026-12-10 22:41 UTC · **El UCAM Murcia CB remonta de forma épica al Unicaja y rompe su mala racha con un final de infarto** — COPE
 - 2026-12-10 22:39 UTC · **Raieste, trasladado al hospital tras encontrarse indispuesto en pleno partido** — Cadena SER
@@ -34,9 +47,12 @@ Actualizado: 2026-12-12T01:23+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-10 22:31 UTC · **Estad. Avanzada Askia Booker** — ACB
 - 2026-12-10 22:26 UTC · **Estadísticas del UCAM Murcia vs Unicaja Málaga** — bet365 - Apuestas deportivas en la red
 - 2026-12-10 22:21 UTC · **El UCAM Murcia remonta con un 12-0 final y hunde al Unicaja (85-77)** — piratasdelbasket
+- 2026-12-10 22:18 UTC · **El Unicaja se desmorona en Murcia** — Diario AS
 - 2026-12-10 22:17 UTC · **Surne Bilbao y UCAM Murcia ganan duelos directos a Río Breogán y Unicaja** — Europa Press
 - 2026-12-10 22:11 UTC · **Sigue la jornada 11 de la liga acb 26/27 en directo** — Flashscore.es
 - 2026-12-10 22:08 UTC · **Este es el resumen del UCAM Murcia 85-77 Unicaja** — Radio Marca Málaga
+- 2026-12-10 22:02 UTC · **85-77 | El Unicaja se apaga en los últimos cuatro minutos en Murcia** — El Español
+- 2026-12-10 22:01 UTC · **UCAM Murcia 85 - Unicaja 77 Jornada 11 Liga Endesa 2026/27 / Web Oficial del Unicaja Baloncesto** — Unicaja Baloncesto
 - 2026-12-10 22:01 UTC · **UCAM Murcia 85 - Unicaja 77 Jornada 11 Liga Endesa 2026/27** — Unicaja Baloncesto
 - 2026-12-10 21:59 UTC · **El UCAM Murcia frena a Unicaja en el desenlace y corta su mala racha (85-77)** — murciaeconomia.com
 - 2026-12-10 21:54 UTC · **UCAM Murcia se reivindica con solidez ante Unicaja** — Cadena SER
@@ -77,32 +93,14 @@ Actualizado: 2026-12-12T01:23+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-09 17:07 UTC · **UCAM Murcia llega al partido frente al Unicaja con la obligación de engancharse a la Copa** — Radio Marca Málaga
 - 2026-12-09 16:26 UTC · **UCAM Murcia vs Unicaja 10 dic 2026** — ACB
 - 2026-12-09 15:54 UTC · **El UCAM Murcia recibirá a un Unicaja que tiene cinco bajas, una duda y dos canteranos en la convocatoria** — La Opinión de Murcia
-- 2026-12-09 15:34 UTC · **"La falta de regularidad está penalizando al UCAM Murcia toda la temporada"** — Cadena SER
-- 2026-12-09 14:27 UTC · **El Palacio** — UCAM Deportes
-- 2026-12-09 13:48 UTC · **El Unicaja en un partido exigente ante el UCAM Murcia** — Cadena SER
-- 2026-12-09 12:30 UTC · **Sito Alonso apela al “ambiente increíble” del Palacio para superar al Unicaja** — COPE
-- 2026-12-09 12:05 UTC · **El culebrón con DeJulius acaba con cesión al Besiktas y compensación económica para el UCAM CB** — Murcia Plaza
-- 2026-12-09 11:46 UTC · **UCAM CB recibe al Unicaja tras perder sus tres últimos encuentros** — Infobae
-- 2026-12-09 11:26 UTC · **El UCAM CB recibe al Unicaja con "el factor Palacio teniendo que ser más determinante que nunca"** — Murcia Plaza
-- 2026-12-09 10:38 UTC · **El UCAM CB lleva más derrotas que victorias, lo que no sucedía desde 2022** — Murcia Plaza
-- 2026-12-09 10:28 UTC · **Repartirán gratis 1.000 flores de Pascua este sábado en el Mercado de Verónicas de Murcia** — Murcia Plaza
-- 2026-12-09 10:10 UTC · **Contrarreloj antes de Unicaja: UCAM Murcia solo tendrá una sesión de preparación** — Cadena SER
-- 2026-12-09 10:03 UTC · **Liga U, Jornada 12: el UCAM Murcia CAR recupera el liderato con el play-out a la vista** — ACB
-- 2026-12-09 09:52 UTC · **El equipo universitario cae ante Valkiria's Vikings y se despide de la final de Gamergy** — UCAM Deportes
-- 2026-12-09 09:45 UTC · **El pecio romano 'Cartagena 1' de la dársena de Escombreras, más cerca de ser declarado BIC** — Murcia Plaza
-- 2026-12-09 09:37 UTC · **Partidos Trevor Cooney** — ACB
-- 2026-12-09 08:49 UTC · **La séptima jornada en el grupo 2 deja al Murcia rozando el liderato y saca al Efesé de la promoción** — Murcia Plaza
-- 2026-12-09 08:46 UTC · **Sito Alonso: "Hicimos un partido muy serio, pero le dieron la vuelta a base de empuje"** — Onda Regional de Murcia | ORM
-- 2026-12-09 07:48 UTC · **JP Morgan confía en Enagás: eleva su participación hasta el 3,5% del capital** — Murcia Plaza
-- 2026-12-09 07:48 UTC · **El Tesoro Público prevé colocar hasta 2.500 millones en sus nuevas Letras a 3 y 9 meses** — Murcia Plaza
-- 2026-12-09 07:12 UTC · **¿Dónde ver el Peristeri - UCAM Murcia hoy? Horario y canales de TV de la Basketball Champions League:** — El Pespunte
-- 2026-12-09 06:06 UTC · **El Gobierno obliga a las empresas a informar sobre sus vacantes para fomentar la promoción interna** — Murcia Plaza
-- 2026-12-09 05:05 UTC · **Digiltea y la murciana Actúa recibirán 13,2 millones para atender las dudas de Hacienda en la Región** — Murcia Plaza
-- 2026-12-09 05:01 UTC · **Prezero y Biomasa del Guadalquivir se harán cargo de los lodos en las depuradoras de Emuasa por 3,7 millones** — Murcia Plaza
-- 2026-12-09 04:06 UTC · **Partidos Jonathan Tabu** — ACB
 
-## Covirán Granada (50)
+## Covirán Granada (49)
 
+- 2026-12-12 11:21 UTC · **primera FEB: Guil, ayudante de Scariolo en el Real Madrid, nuevo técnico de Covirán Granada** — Canal Sur
+- 2026-12-12 07:31 UTC · **Albacete Basket – Covirán Granada: transición hacia la era Guil** — Agente Libre Digital
+- 2026-12-12 07:30 UTC · **Un técnico interino para cambiar la dinámica del Covirán Granada en Albacete** — Granada Hoy
+- 2026-12-12 05:00 UTC · **El Covirán arranca una nueva era ante un Albacete en horas bajas** — GranadaDigital
+- 2026-12-12 04:00 UTC · **El Albacete Basket se mide con otro coloso** — La Tribuna de Albacete
 - 2026-12-11 22:33 UTC · **Un Covirán de transición se centra en salir de la crisis en Albacete** — Ideal
 - 2026-12-11 18:08 UTC · **David Varela: «Guil le va a meter sangre a ese 'plantillón' que posee Granada»** — Ideal
 - 2026-12-11 15:22 UTC · **Onda Deportiva Granada, viernes 11/12/2026** — Onda Cero
@@ -141,142 +139,85 @@ Actualizado: 2026-12-12T01:23+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-10 09:00 UTC · **El Covirán Granada apuesta por la experiencia de Luis Guil para reconducir su rumbo en liga** — La Gaceta de Granada
 - 2026-12-10 08:46 UTC · **Oficial | Luis Guil, nuevo entrenador del Covirán Granada** — GranadaDigital
 - 2026-12-10 08:42 UTC · **Luis Guil se convierte en nuevo entrenador del Coviran Granada** — Fundación CB Granada (web oficial) · https://fundacioncbgranada.es/luis-guil-se-convierte-en-nuevo-entrenador-del-coviran-granada/
+- 2026-12-10 08:00 UTC · **El Covirán inicia un nuevo ciclo con Luis Guil** — Granada en Juego
 - 2026-12-09 23:22 UTC · **Edu Durán enseña su tiro en el regreso** — Ideal
 - 2026-12-09 17:52 UTC · **La iniciativa solidaria del Albacete Basket que necesita la ayuda de los albaceteños** — El Digital de Albacete
 - 2026-12-09 17:16 UTC · **El Palencia toma las riendas en solitario** — Ideal
 - 2026-12-09 16:35 UTC · **Luis Guil, el favorito para abrir una nueva etapa en el Covirán** — GranadaDigital
 - 2026-12-09 16:05 UTC · **Page anuncia su compromiso de que C-LM "llegue a los 120 millones de acciones sanitarias"** — Ideal
-- 2026-12-09 15:22 UTC · **Onda Deportiva Granada, miércoles 9/12/2026** — Onda Cero
-- 2026-12-09 14:38 UTC · **Luis Guil, cerca de convertirse en el nuevo entrenador del Covirán Granada** — Granada Hoy
-- 2026-12-09 10:40 UTC · **El 'abuelo de la Navidad' enciende sus más de 8.300 luces en Motril** — Ideal
-- 2026-12-09 10:15 UTC · **‘Mirar con lupus’ visibiliza el impacto silencioso del lupus en el día a día** — Ideal
-- 2026-12-09 10:08 UTC · **Curro Segura encabeza la lista como posible entrenador del Covirán** — Ideal
-- 2026-12-09 10:08 UTC · **Luis Guil cierra el acuerdo como nuevo entrenador del Covirán** — Ideal
-- 2026-12-09 09:15 UTC · **Gloria Camila, a Ana María Aldón: "Mi padre, a diferencia de ella, nunca la ha dejado mal"** — Ideal
 
-## Periodistas preferentes (7)
+## Periodistas preferentes (6)
 
 - 2026-12-11 19:54 UTC · **Sander Raieste pasará por quirófano la próxima semana** — Onda Regional de Murcia | ORM
 - 2026-12-10 21:59 UTC · **El UCAM Murcia frena a Unicaja en el desenlace y corta su mala racha (85-77)** — murciaeconomia.com
 - 2026-12-10 11:17 UTC · **El FC Cartagena de Iñigo Vélez blinda el Cartagonova: diez meses invicto en casa** — murciaeconomia.com
 - 2026-12-10 11:16 UTC · **Checa: "Nos va a exigir tener los cinco sentidos puestos en cada zona"** — MurciaEconomía.com
 - 2026-12-10 06:55 UTC · **El UCAM Murcia apela al factor Palacio para frenar su mala racha ante Unicaja** — MurciaEconomía.com
-- 2026-12-09 14:32 UTC · **Nicolás Laprovittola cambió su apellido por un insulto y conmovió a todos al revelar el motivo** — La Gaceta
-- 2026-12-09 10:55 UTC · **Un jugador argentino salió a la cancha con una insólita remera y desconcertó a todos: el contundente motivo** — Radio Mitre
+- 2026-12-09 22:49 UTC · **El motivo por el cual Nicolás Laprovittola llevó la palabra "Imbécil" impresa en su camiseta** — Lmneuquen.com
 
-## Resto (últimas 12 h) (114)
+## Resto (últimas 12 h) (61)
 
-- 2026-12-12 00:46 UTC · **Quimsa vs. Aguada en vivo por la Basketball Champions League Americas: el rojiverde se mide frente al local** — EL PAÍS Uruguay
-- 2026-12-12 00:15 UTC · **Colin Malcolm lesionado: Anadolu Efes pierde a su jugador** — KarloBag.eu
-- 2026-12-11 23:59 UTC · **Inmensa segunda parte de Manresa para voltear el partido y frenar a La Laguna (91-97)** — ACB
-- 2026-12-11 23:51 UTC · **Palencia - Gipuzkoa: crónica y resultado de la jornada 11 en Primera FEB** — Tribuna de Palencia.
-- 2026-12-11 23:49 UTC · **Apuestas Southern Utah Thunderbirds at San Jose State Spartans** — Oddschecker
-- 2026-12-11 23:49 UTC · **Sekulic, tras la derrota ante Partizan: “Jugamos casi todos los partidos con una plantilla diferente”** — Eurohoops (español) · https://www.eurohoops.net/es/euroleague-es/2048334/sekulic-tras-la-derrota-ante-partizan-jugamos-casi-todos-los-partidos-con-una-plantilla-diferente/
-- 2026-12-11 23:42 UTC · **El Inveready Askatuak Gipuzkoa cae arrollado en Palencia (97-46)** — Noticias de Gipuzkoa
-- 2026-12-11 23:37 UTC · **Lezkano destaca la concentración tras una semana de "supervivencia"** — Tribuna de Palencia.
-- 2026-12-11 23:34 UTC · **J.11: El Iberolea Palencia alimenta su liderato desde la contundencia ofensiva** — Federación Española de Baloncesto
-- 2026-12-11 23:15 UTC · **Liga U, en directo I Basquèt Girona - Valencia Basket** — MARCA
-- 2026-12-11 23:13 UTC · **91-97: Inmensa segunda parte del Manresa para voltear el partido y frenar a La Laguna** — Mundo Deportivo
-- 2026-12-11 23:02 UTC · **El Kids&Us Manresa remonta 15 puntos tras el descanso y mantiene su gran racha de victoria: ¡5 seguidas!** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/racha-manresa-remontada-tenerife/
-- 2026-12-11 22:58 UTC · **El Gipuzkoa se desangra ante el líder** — El Diario Vasco
-- 2026-12-11 22:57 UTC · **Río Breogán-Real Madrid: a seguir invictos en Liga** — Real Madrid CF | Web Oficial
-- 2026-12-11 22:57 UTC · **Las palabras de Aleksander Sekulic tras la quinta derrota seguida del Barça en Euroliga** — Gigantes del Basket · https://www.gigantes.com/euroliga/palabras-sekulic-partizan-derrota/
-- 2026-12-11 22:54 UTC · **El Barça cae en Belgrado, encadena cinco derrotas y sale del play-in** — Flashscore.es
-- 2026-12-11 22:46 UTC · **Peñarroya, tras la primera victoria del Partizan al Barça en casi 17 años: "Es un gran honor para mí, tras Vujosevic, ganar otra vez al Barça"** — Mundo Deportivo
-- 2026-12-11 22:45 UTC · **Kids&Us Manresa remonta en La Laguna** — Diario de Burgos
-- 2026-12-11 22:43 UTC · **El Manresa firma una remontada épica ante el Tenerife** — Diario AS
-- 2026-12-11 22:42 UTC · **Saltan las alarmas en el Barça tras otra derrota en la Euroliga** — SPORT
-- 2026-12-11 22:39 UTC · **Barcelona - Virtus Bologna en directo - Euroliga: Resultados y resúmenes de Baloncesto - 18/12/2026** — Eurosport
-- 2026-12-11 22:37 UTC · **Cajasiete Gran Canaria - Fibwi Mallorca Bàsquet Palma: la ley del Gran Canaria Arena para continuar intimidando** — Canarias7
-- 2026-12-11 22:35 UTC · **El nuevo Punter agrava la mala racha del Barça de basket en Europa: la venganza de Peñarroya** — Crónica Global
-- 2026-12-11 22:33 UTC · **Panathinaikos vence a Olympiacos en el derbi de Euroliga** — KarloBag.eu
-- 2026-12-11 22:31 UTC · **Sekulic: "Han sido más eficientes que nosotros en los momentos decisivos"** — Mundo Deportivo
-- 2026-12-11 22:24 UTC · **El Barça agrava su crisis en Belgrado y encadena cinco derrotas en la Euroliga** — El Debate
-- 2026-12-11 22:23 UTC · **101-99: El FIATC Girona alimenta el sueño de la Copa contra el Burgos en la prórroga** — Mundo Deportivo
-- 2026-12-11 22:21 UTC · **El Girona sobrevive al Burgos y sigue soñando** — Diario AS
-- 2026-12-11 22:19 UTC · **El Barça no levanta cabeza en Europa** — La Vanguardia
-- 2026-12-11 22:18 UTC · **Horario, canal y dónde ver por TV la jornada 12 de Liga Endesa de baloncesto: partidos de basket** — Mundo Deportivo
-- 2026-12-11 22:17 UTC · **Liga Endesa: imágenes del La Laguna Tenerife CB Canarias - Manresa** — Eldía
-- 2026-12-11 22:15 UTC · **Resumen del Partizan vs. Barcelona de Euroliga** — Diario AS
-- 2026-12-11 22:15 UTC · **El Partizan de Peñarroya hunde más en el fango al Barcelona** — MARCA
-- 2026-12-11 22:14 UTC · **83-76: El infierno de Belgrado se traga al Barça** — Mundo Deportivo
-- 2026-12-11 22:10 UTC · **FIATC Girona vs Recoletas Salud San Pablo Burgos 11 dic 2026** — ACB
-- 2026-12-11 22:07 UTC · **El derbi griego se lo lleva el Panathinaikos: así queda la clasificación de la Euroliga tras la derrota del Barça ante el Partizan** — Mundo Deportivo
-- 2026-12-11 22:07 UTC · **El Girona sueña con la Copa ganando en la prórroga al Burgos** — MARCA [posible rumor]
-- 2026-12-11 22:05 UTC · **El Barça se hunde en Belgrado y encadena su quinta derrota en la Euroliga** — SPORT
-- 2026-12-11 22:04 UTC · **Trae Bell-Haynes, Jugador de la Jornada 11** — ACB
-- 2026-12-11 22:04 UTC · **El Barça encaja la quinta derrota seguida en Euroliga** — Europa Press
-- 2026-12-11 22:03 UTC · **El Partizan ahoga al Barcelona y acaba con 16 años de derrotas** — EL PAÍS
-- 2026-12-11 22:02 UTC · **Euroliga. El Partizan hurga en la herida de un Barça desfigurado** — El Imparcial - Diario liberal e independiente
-- 2026-12-11 22:01 UTC · **Partizan vs Barça: estadísticas y datos en directo | Euroliga 2026/2027** — Diario AS
-- 2026-12-11 22:01 UTC · **Jornada 16 de la EuroLeague: empate en la cima y mala semana española** — piratasdelbasket
-- 2026-12-11 22:00 UTC · **Así queda el Unicaja en la clasificación después de la jornada 11 de la Liga Endesa: a un triunfo del play off y de la Copa** — La Opinión de Málaga
-- 2026-12-11 21:58 UTC · **Horario, canal y dónde ver por TV el Río Breogán - Real Madrid de la Liga Endesa** — Mundo Deportivo
-- 2026-12-11 21:58 UTC · **El 1x1 del Barça ante el Partizan** — Mundo Deportivo
-- 2026-12-11 21:54 UTC · **El Iberolea Palencia da al Inveready una paliza para defender el liderato** — El Norte de Castilla
-- 2026-12-11 21:53 UTC · **El Barça no despierta de su pesadilla** — Diari ARA
-- 2026-12-11 21:52 UTC · **Partizan - Barça (83-76): Peñarroya castiga a su exequipo** — piratasdelbasket
-- 2026-12-11 21:49 UTC · **El Barça tampoco reacciona ante el Partizan de Peñarroya** — SPORT
-- 2026-12-11 21:49 UTC · **Una nueva derrota para el Barça en la Euroliga** — Eurohoops (español) · https://www.eurohoops.net/es/euroleague-es/2048230/una-nueva-derrota-para-el-barca-en-la-euroliga/
-- 2026-12-11 21:48 UTC · **101-99. Peleado duelo en Fontajau con desenlace en la prórroga** — San Pablo Burgos
-- 2026-12-11 21:48 UTC · **Se llama Dabone y en el Clásico U22 firmó una jugada digna de NBA** — MARCA
-- 2026-12-11 21:47 UTC · **Obradovic rompe una racha negra de más de un lustro** — Diario AS
-- 2026-12-11 21:46 UTC · **Designaciones arbitrales de la Jornada 12 de la Liga Endesa 2026-27** — ACB
-- 2026-12-11 21:46 UTC · **La venganza de Peñarroya** — Diario AS
-- 2026-12-11 21:43 UTC · **Un viaje por la Jornada 11: el líder acaricia la Copa y los bases toman el mando** — ACB
-- 2026-12-11 21:42 UTC · **Iberolea Palencia masacra al Gipuzkoa** — Palencia en la Red
-- 2026-12-11 21:41 UTC · **Virtus - Maccabi (100-87): Mumbrú estrena casa con victoria** — piratasdelbasket
-- 2026-12-11 21:37 UTC · **El Real Madrid puede asegurar este sábado su plaza en la Copa del Rey** — ACB
-- 2026-12-11 21:29 UTC · **Resumen de la Euroliga: el Panathinaikos gana el derbi griego; el Dubái se impone con comodidad al Besiktas** — Eurohoops · https://www.eurohoops.net/es/euroleague-es/2048214/resumen-de-la-euroliga-el-panathinaikos-gana-el-derbi-griego-el-dubai-se-impone-con-comodidad-al-besiktas/
-- 2026-12-11 21:29 UTC · **El FIATC Girona gana al Burgos en la prórroga y sigue perfecto en casa (101-99)** — piratasdelbasket
-- 2026-12-11 21:20 UTC · **Panathinaikos rompe su maldición ante Olympiacos (83-76)** — piratasdelbasket
-- 2026-12-11 20:43 UTC · **Alfredo Salazar: "Joksimovic estaría ganando en una universidad americana lo que no podría ganar ningún jugador en Euroliga"** — Diario de Noticias de Álava [posible rumor]
-- 2026-12-11 20:36 UTC · **Baloncesto: Bonn - Asisa Joventut, en directo | Champions** — RTVE.es
-- 2026-12-11 20:24 UTC · **Dubai derrota al Beşiktaş por 103-82 en la Euroliga** — KarloBag.eu
-- 2026-12-11 20:16 UTC · **Fenerbahce Tarfin Istanbul-Anadolu Efes Istanbul | Round 16 Highlights | 2026-27 EuroLeague** — Euroleague Basketball
-- 2026-12-11 20:09 UTC · **La Laguna Tenerife vs Kids&Us Manresa 11 dic 2026** — ACB
-- 2026-12-11 20:06 UTC · **Más madera para la defensa del liderato en la Caldera de Castilla** — piratasdelbasket
-- 2026-12-11 20:03 UTC · **El Caja 87 recupera el azul del Cajasol de Aíto en su tercera equipación** — 101tvsevilla.es
-- 2026-12-11 19:49 UTC · **Franger Pirela cubre la baja de Manchón en el HLA Alicante de forma temporal** — Información
-- 2026-12-11 19:37 UTC · **Duelo de estilos opuestos para el Alimerka Oviedo ante el Fuenlabrada** — El Comercio
-- 2026-12-11 19:30 UTC · **Río Breogán vs Real Madrid: horario y dónde ver el partido de la Liga Endesa en TV** — Solobasket · https://www.solobasket.com/liga-endesa/rio-breogan-real-madrid-horario-donde-ver-tv
-- 2026-12-11 19:26 UTC · **Una lesión deja a Farrés sin Dakar: “Es un momento difícil”** — Diario AS
-- 2026-12-11 19:25 UTC · **FIATC Girona vs Recoletas Salud San Pablo Burgos Dec 11, 2026** — ACB
-- 2026-12-11 19:01 UTC · **Gerard Encuentra: "El Unicaja es un histórico, me espero a un equipo muy bueno"** — Málaga Hoy
-- 2026-12-11 18:41 UTC · **A qué hora es el Partizan - Barcelona de Euroliga: horario y canal de TV y online del partido** — MARCA
-- 2026-12-11 18:33 UTC · **Pradilla: “Vamos a salir a darlo todo frente al Breogán”** — Real Madrid CF | Web Oficial
-- 2026-12-11 18:31 UTC · **Pedro Rivero defiende su estilo como entrenador del HLA Alicante pese a las derrotas** — Información
-- 2026-12-11 18:29 UTC · **Sigue en directo el Unicaja Alhaurín de la Torre vs. Joventut Badalona de la Liga U22** — Diario AS
-- 2026-12-11 18:20 UTC · **Tomas Masiulis dimite como entrenador del Zalgiris Kaunas** — Mundo Deportivo
-- 2026-12-11 18:12 UTC · **Kutluay silencia el Palau** — Diario AS
-- 2026-12-11 18:00 UTC · **Partizan vs Barça: horario y dónde ver el partido de la Euroliga en TV** — Solobasket · https://www.solobasket.com/euroliga/partizan-barca-horario-donde-ver-tv-euroliga
-- 2026-12-11 17:57 UTC · **Kutluay decide ante el mejor Dabone y el Real Madrid se lleva el Clásico de Liga U22 del Palau** — Gigantes del Basket · https://www.gigantes.com/liga-u/real-madrid-kutluay-clasico-u22/
-- 2026-12-11 17:54 UTC · **Baloncesto a la carrera** — Diario AS
-- 2026-12-11 17:20 UTC · **Xavi Albert da pistas sobre el mercado de Valencia Basket** — Superdeporte
-- 2026-12-11 17:04 UTC · **Gonzalo Pérez: «Estoy muy agradecido de que hayan elegido mi perfil para este reto»** — Ultima Hora
-- 2026-12-11 16:30 UTC · **Ángel Delgado, cuarto fichaje de la semana del iLERNA Lleida: el colista refuerza su pintura antes del Unicaja** — Solobasket · https://www.solobasket.com/liga-endesa/angel-delgado-ficha-ilerna-lleida-cuarto-refuerzo
-- 2026-12-11 16:24 UTC · **SM Navidad: ¡¡Gana la camiseta de Laprovittola firmada!!** — ACB
-- 2026-12-11 16:20 UTC · **Palencia vs Gipuzkoa: previa, horario y dónde ver** — bet365 - Apuestas deportivas en la red
-- 2026-12-11 16:15 UTC · **Masiulis deja el Žalgiris tras caer ante el Baskonia** — KarloBag.eu
-- 2026-12-11 16:14 UTC · **El Unicaja apunta a Tobey, su equipo italiano cierra el fichaje de otro pívot y el americano-esloveno filtra su deseo de jugar en Málaga** — La Opinión de Málaga
-- 2026-12-11 16:09 UTC · **A qué hora juega el Estudiantes contra el Palmer Basket Mallorca Palma y dónde ver el partido** — El Diario de Madrid
-- 2026-12-11 16:05 UTC · **Qué ha pasado hoy en la jornada 16 de la Euroliga: El Barça no puede con el Partizan y cae en Belgrado** — Gigantes del Basket · https://www.gigantes.com/euroliga/que-ha-pasado-hoy-jornada-16-euroliga-2026/
-- 2026-12-11 16:02 UTC · **El Alimerka OCB afronta un choque de estilos en el Fernando Martín** — Baloncesto – Oviedo
-- 2026-12-11 15:56 UTC · **PREVIA J.11 | Los líderes se ponen a prueba ante rivales de la zona alta** — Federación Española de Baloncesto
-- 2026-12-11 15:36 UTC · **Tomas Masiulis dimite como técnico del Zalgiris Kaunas tras perder ante Baskonia** — SPORT
-- 2026-12-11 15:34 UTC · **Baena, adiós a 2026** — Diario AS
-- 2026-12-11 15:33 UTC · **Conozca a los ganadores del sorteo de 21 entradas dobles para el partido CB Gran Canaria-Fibwi Mallorca Bàsquet Palma** — Canarias7
-- 2026-12-11 15:32 UTC · **Cuándo y dónde ver el Partizán de Fuenlabrada-Alimerka Oviedo: horario del partido de Primera FEB** — El Diario de Madrid
-- 2026-12-11 15:29 UTC · **Baena, roto** — MARCA
-- 2026-12-11 15:00 UTC · **Tomas Masiulis deja el banquillo del Zalgiris tras la derrota ante el Baskonia en Kaunas (93-107)** — Solobasket · https://www.solobasket.com/euroliga/masiulis-deja-zalgiris-derrota-baskonia
-- 2026-12-11 15:00 UTC · **PREVIA J.11: Los derbis madrileños marcan el futuro próximo entre los candidatos al ascenso** — Federación Española de Baloncesto
-- 2026-12-11 14:45 UTC · **"Nos falta un jugador, pero no nos vamos a volver locos y fichar a cualquiera"** — Tinta Amarilla
-- 2026-12-11 14:15 UTC · **El Fibwi Mallorca Bàsquet Palma visita Gran Canaria buscando el segundo triunfo de la temporada** — Bahía San Agustín
-- 2026-12-11 14:13 UTC · **Unicaja confirma la lesión de Hunt… a la espera del tiempo de baja** — Radio Marca Málaga
-- 2026-12-11 14:12 UTC · **SIMON BIRGANDER, EL SUAVE TOQUE DE LA CONTUNDENCIA** — Endesa Basket Lover
-- 2026-12-11 14:01 UTC · **El Unicaja cruza los dedos con la lesión de Cameron Hunt en Murcia** — La Opinión de Málaga
-- 2026-12-11 13:32 UTC · **Zonas de tiro Thomas Scrubb** — ACB
-- 2026-12-11 13:32 UTC · **Trayectoria Kenneth Faried | Jugador acb | acb.com** — ACB
-- 2026-12-11 13:30 UTC · **PREVIA J.11: El Melilla Ciudad del Deporte, a romper en una jornada de poso histórico** — Federación Española de Baloncesto
-- 2026-12-11 13:27 UTC · **Temporada Thierry Henry** — ACB
-- 2026-12-11 13:27 UTC · **Trayectoria Damion Baugh | Jugador acb | acb.com** — ACB
+- 2026-12-12 15:32 UTC · **Partizan Mozzart Bet Belgrade-FC Barcelona | Round 16 Highlights | 2026-27 EuroLeague** — Euroleague Basketball
+- 2026-12-12 15:27 UTC · **Mac McClung abandona Girona** — Eurohoops (español) · https://www.eurohoops.net/es/acb-es/2048553/mac-mcclung-abandona-girona/
+- 2026-12-12 15:23 UTC · **Mac McClung, triple campeón de mates en la NBA, deja el Girona** — MARCA
+- 2026-12-12 15:15 UTC · **Mac McClung se desvincula del FIATC Girona** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/mac-mcclung-salida-fiatc-girona/
+- 2026-12-12 15:00 UTC · **El EuroBasket 2029 arrancará en el Bernabéu el 28 de agosto con España: calendario y final en Madrid** — Solobasket · https://www.solobasket.com/selecciones/eurobasket-2029-bernabeu-28-agosto-espana-calendario
+- 2026-12-12 14:43 UTC · **Mac McClung no seguirá en Girona** — DXT Campeón
+- 2026-12-12 14:31 UTC · **Unicaja, con las dudas de Hunt y Kalinoski, obligado a cortar mala racha ante el colista** — Infobae
+- 2026-12-12 14:14 UTC · **Mac McClung y FIATC Girona separan sus caminos** — ACB
+- 2026-12-12 14:01 UTC · **El Valencia Basket mide su temple en la pista del renacido Manresa** — Infobae
+- 2026-12-12 13:41 UTC · **Valencia Basket afronta su tercera salida acb seguida en la pista que hace más tiempo que se le resiste** — Valencia Basket
+- 2026-12-12 13:25 UTC · **Horario y dónde ver gratis y online el Surne Bilbao Basket - Casademont Zaragoza de Liga Endesa** — Sport Aragón
+- 2026-12-12 13:06 UTC · **Vuelta al Coliseum para recibir al Barça** — San Pablo Burgos
+- 2026-12-12 12:58 UTC · **Leyma Coruña - Real Madrid, en directo: partido de la Liga Endesa, hoy en vivo** — SPORT
+- 2026-12-12 12:45 UTC · **El Sevilla evita otro caso Castrín** — Diario AS
+- 2026-12-12 12:30 UTC · **Melilla, la prueba definitiva para evaluar al Cáceres** — El Periódico Extremadura
+- 2026-12-12 12:19 UTC · **Horario y dónde ver el Surne Bilbao - Casademont Zaragoza de Liga ACB** — El Periódico de Aragón
+- 2026-12-12 12:14 UTC · **Básquet: Aguada volvió a perder en Champions y hoy debuta Biguá en Paysandú. ¿Cómo verlo?** — Montevideo Portal
+- 2026-12-12 12:00 UTC · **Río Breogán vs Real Madrid: horario y dónde ver hoy por TV y online la Liga Endesa 2026/27 a través de DAZN** — DAZN
+- 2026-12-12 12:00 UTC · **Álex Mumbrú gana por primera vez en la Unipol Hall: la Virtus supera al Maccabi (100-87) antes de visitar al Barça** — Solobasket · https://www.solobasket.com/euroliga/alex-mumbru-virtus-maccabi-100-87-unipol-hall
+- 2026-12-12 11:56 UTC · **El Barça, obligado a cambiar de chip en su visita a Burgos** — quepasamedia.com
+- 2026-12-12 11:41 UTC · **91-97 | La Laguna Tenerife se quedó a las puertas de obtener la victoria frente al Kids&Us Manresa** — Radio Televisión Canaria
+- 2026-12-12 11:19 UTC · **Moses Wright se lleva su tercer MVP de la jornada Euroliga en los últimos cuatro partidos** — Eurohoops (español) · https://www.eurohoops.net/es/euroleague-es/2048472/moses-wright-se-lleva-su-tercer-mvp-de-la-jornada-euroliga-en-los-ultimos-cuatro-partidos/
+- 2026-12-12 11:18 UTC · **El Surne Bilbao quiere completar su semana fantástica ante el Casademont Zaragoza** — Mundo Deportivo
+- 2026-12-12 11:09 UTC · **Los Consejos de Luisheel para la Jornada 12** — ACB
+- 2026-12-12 11:04 UTC · **El iLerna Lleida pone a prueba su reconstrucción contra el Unicaja Málaga** — Mundo Deportivo
+- 2026-12-12 11:03 UTC · **El Leyma Coruña se agarra a Alonzo Verge y al Coliseum para frenar a un Baskonia lanzado** — Cadena SER
+- 2026-12-12 11:00 UTC · **El Manresa remonta 15 puntos en Tenerife (91-97): 67 puntos en la segunda parte y quinta victoria seguida** — Solobasket · https://www.solobasket.com/liga-endesa/manresa-remonta-la-laguna-tenerife-91-97
+- 2026-12-12 10:56 UTC · **Ettore Messina prevé una escisión inevitable en el baloncesto europeo** — Eurohoops (español) · https://www.eurohoops.net/es/euroleague-es/2048459/ettore-messina-preve-una-escision-inevitable-en-el-baloncesto-europeo/
+- 2026-12-12 10:41 UTC · **El ASISA Joventut quiere agarrarse a la Copa** — Mundo Deportivo
+- 2026-12-12 10:30 UTC · **El HLA Alicante busca reencontrarse con la victoria ante un Insolac Caja 87 al alza** — Fundación Lucentum Alicante
+- 2026-12-12 10:03 UTC · **Jornada 12 de la Liga Endesa: duelo de ataques en Lugo y lucha por la Copa** — piratasdelbasket
+- 2026-12-12 10:00 UTC · **El Dubai de Xavi Pascual arrolla al Besiktas (103-82) y llega a la Roig Arena empatado con el Valencia Basket** — Solobasket · https://www.solobasket.com/euroliga/xavi-pascual-dubai-besiktas-103-82-valencia
+- 2026-12-12 09:57 UTC · **Ben Yedder provoca un ‘terremoto’ en Francia** — Diario AS
+- 2026-12-12 09:50 UTC · **Leyma Coruña se agarra a Alonzo Verge y al Coliseum para frenar a un Baskonia lanzado** — Mundo Deportivo
+- 2026-12-12 09:50 UTC · **Cajasol Coto Córdoba-Grupo Ureta Tizona: horario y dónde ver el partido de la Primera FEB** — Diario Córdoba
+- 2026-12-12 09:41 UTC · **Silver reafirma la NBA en Europa: “No existe ningún escenario en el que abandonemos este proyecto”** — Eurohoops (español) [posible rumor] · https://www.eurohoops.net/es/nba-news-es/2048437/silver-reafirma-la-nba-en-europa-no-existe-ningun-escenario-en-el-que-abandonemos-este-proyecto/
+- 2026-12-12 09:39 UTC · **El Real Madrid vuelve al 'abrigo' liguero tras caer en París** — Mundo Deportivo
+- 2026-12-12 09:33 UTC · **Movistar Estudiantes: parte médico de Júlia Soler** — Federación Española de Baloncesto
+- 2026-12-12 09:26 UTC · **El Caja Rural CB Zamora visita en Torrelavega a un Grupo Alega Cantabria construido para el ascenso** — Zamora News
+- 2026-12-12 09:17 UTC · **Coruña se agarra a Alonzo Verge y al Coliseum para frenar a un Baskonia lanzado** — Infobae
+- 2026-12-12 09:13 UTC · **Los Celtics ganan a Wemby para conquistar la NBA Cup** — Eurohoops (español) · https://www.eurohoops.net/es/nba-news-es/2048430/los-celtics-ganan-a-wemby-para-conquistar-la-nba-cup/
+- 2026-12-12 09:00 UTC · **Jassel Pérez decide en la prórroga: el FIATC Girona gana al San Pablo Burgos (101-99) y sigue invicto en Fontajau** — Solobasket · https://www.solobasket.com/liga-endesa/jassel-perez-girona-burgos-101-99-prorroga
+- 2026-12-12 08:51 UTC · **El Caja Rural CB Zamora quiere romper su mala racha en una de las pistas más exigentes de la liga** — ZA49
+- 2026-12-12 08:39 UTC · **El Talis Menorca busca prolongar su buen momento ante el Ourense Baloncesto** — Bàsquet Menorca
+- 2026-12-12 08:08 UTC · **Biguá vs. Pinheiros por la Basketball Champions League Americas: el Pato hace su debut continental en Paysandú** — EL PAÍS Uruguay
+- 2026-12-12 08:05 UTC · **El resumen de la noche NBA: Highlights, resultados y estadísticas. Boston Celtics conquista la Copa NBA con Paul George como protagonista** — Gigantes del Basket · https://www.gigantes.com/nba/resumen-nba-hoy-highlights-resultados-estadisticas/
+- 2026-12-12 08:00 UTC · **Hugo González, primer español campeón de la Copa NBA: los Celtics ganan la final a los Spurs de Wembanyama (94-84)** — Solobasket · https://www.solobasket.com/nba/hugo-gonzalez-celtics-campeones-copa-nba-spurs
+- 2026-12-12 07:35 UTC · **Trayectoria Semi Ojeleye | Jugador acb | acb.com** — ACB
+- 2026-12-12 07:00 UTC · **Peñarroya tumba al Barça en Belgrado (83-76): primera victoria del Partizan ante los azulgrana desde 2010** — Solobasket · https://www.solobasket.com/euroliga/penarroya-partizan-barca-83-76-euroliga
+- 2026-12-12 06:55 UTC · **El Alega se examina ante el Zamora** — El Diario Montañés
+- 2026-12-12 06:46 UTC · **Breogán - Real Madrid: horario, TV y dónde ver la ACB 2026-27** — Diario AS
+- 2026-12-12 06:00 UTC · **Horario y dónde ver por televisión el iLERNA Lleida - Unicaja, jornada 12 de la Liga Endesa** — La Opinión de Málaga
+- 2026-12-12 06:00 UTC · **El Caja Rural CB Zamora afronta un choque de estilos ante Grupo Alega Cantabria** — La Opinión de Zamora
+- 2026-12-12 05:11 UTC · **Spurs - Celtics (84-94): los Celtics ganan su primera NBA Cup** — piratasdelbasket
+- 2026-12-12 05:05 UTC · **Copa NBA 2026: Resultados, clasificación, partidos y cuadro** — Gigantes del Basket · https://www.gigantes.com/nba/copa-nba-resultados-clasificacion-cuadro/
+- 2026-12-12 04:27 UTC · **Pronóstico Trento vs Tortona** — Footboom
+- 2026-12-12 04:27 UTC · **Pronóstico Cibona vs Buducnost** — Footboom
+- 2026-12-12 04:27 UTC · **Bahcesehir Kol. vs Tofas basketball, resultados y estadísticas | footboom1.com** — Footboom
+- 2026-12-12 04:21 UTC · **El COB: mucha ambición y pocos recursos** — La Región
+- 2026-12-12 04:19 UTC · **Pronóstico KK Bosna vs Spartak Subotica** — Footboom
+- 2026-12-12 04:01 UTC · **El desgaste físico compromete la visita del COB ante el Menorca** — La Voz de Galicia
+
+## Fuentes que han fallado
+- Google Noticias · Euroliga

@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-12T01:23+00:00",
+ "actualizado": "2026-12-12T15:41+00:00",
  "fuentes": [
   {
    "fuente": "Google Noticias · UCAM Murcia CB",
    "ok": true,
-   "leidas": 44,
-   "guardadas": 44
+   "leidas": 41,
+   "guardadas": 41
   },
   {
    "fuente": "Google Noticias · UCAM CB",
@@ -22,8 +22,8 @@
   {
    "fuente": "Google Noticias · Covirán Granada",
    "ok": true,
-   "leidas": 36,
-   "guardadas": 36
+   "leidas": 35,
+   "guardadas": 35
   },
   {
    "fuente": "Google Noticias · Olga Lorente",
@@ -40,8 +40,8 @@
   {
    "fuente": "Google Noticias · Noelia Gómez Mira",
    "ok": true,
-   "leidas": 2,
-   "guardadas": 2
+   "leidas": 1,
+   "guardadas": 1
   },
   {
    "fuente": "Google Noticias · Liga Endesa",
@@ -52,26 +52,25 @@
   {
    "fuente": "Google Noticias · Liga Endesa mercado",
    "ok": true,
-   "leidas": 56,
-   "guardadas": 56
+   "leidas": 58,
+   "guardadas": 58
   },
   {
    "fuente": "Google Noticias · Euroliga",
-   "ok": true,
-   "leidas": 100,
-   "guardadas": 100
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Euroliga+baloncesto+when%3A3d&hl=es&gl=ES&ceid=ES:es"
   },
   {
    "fuente": "Google Noticias · EuroCup",
    "ok": true,
-   "leidas": 75,
-   "guardadas": 75
+   "leidas": 67,
+   "guardadas": 67
   },
   {
    "fuente": "Google Noticias · BCL",
    "ok": true,
-   "leidas": 42,
-   "guardadas": 42
+   "leidas": 38,
+   "guardadas": 38
   },
   {
    "fuente": "Google Noticias · Primera FEB",

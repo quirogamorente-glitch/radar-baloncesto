@@ -1,12 +1,21 @@
 # Radar de baloncesto
 
-Actualizado: 2026-12-17T15:43+00:00 UTC. Avisos sin verificar: comprobar siempre en la fuente. Si no hay enlace, la noticia viene de Google Noticias: buscar el titular.
+Actualizado: 2026-12-17T19:59+00:00 UTC. Avisos sin verificar: comprobar siempre en la fuente. Si no hay enlace, la noticia viene de Google Noticias: buscar el titular.
 
 
-## UCAM Murcia CB (64)
+## UCAM Murcia CB (76)
 
+- 2026-12-17 18:03 UTC · **Ver DeMoor vs. Arlovski: Preliminares Online en Directo | DAZN ES** — DAZN
+- 2026-12-17 17:05 UTC · **Sander Raieste, alero estonio del UCAM CB, es operado de una taquicardia supraventricular** — Murcia Plaza
+- 2026-12-17 17:02 UTC · **Sander Raieste, operado con éxito de una taquicardia: el UCAM Murcia espera su evolución y recuperación** — KarloBag.eu
+- 2026-12-17 17:00 UTC · **El UCAM Murcia U22 se juega el ascenso en casa este viernes** — La Opinión de Murcia
+- 2026-12-17 16:09 UTC · **Raieste, alero del UCAM, operado de una taquicardia supraventricular** — Mundo Deportivo
+- 2026-12-17 15:54 UTC · **El alero del UCAM Murcia Sander Raieste, operado de una taquicardia ventricular** — La Opinión de Murcia
+- 2026-12-17 15:34 UTC · **Sander Raieste ha sido intervenido con éxito de una taquicardia ventricular** — Cadena SER
 - 2026-12-17 15:00 UTC · **Sander Raieste, intervenido con éxito de una taquicardia ventricular** — ACB
 - 2026-12-17 14:12 UTC · **El jugador del UCAM Murcia CB Sander Raieste, intervenido con éxito de una taquicardia supraventricular en el Hospital Quirónsalud Murcia** — Murcia Actualidad
+- 2026-12-17 14:02 UTC · **Sander Raieste, jugador del UCAM Murcia, intervenido con éxito de una taquicardia supraventricular** — La 7
+- 2026-12-17 13:50 UTC · **Operan con éxito a Sander Raieste de una taquicardia ventricular** — COPE
 - 2026-12-17 13:03 UTC · **Jonah Radebaugh desvela la clave del UCAM Murcia: "No nos conformamos con jugar bien, queremos ganar"** — COPE
 - 2026-12-17 12:57 UTC · **Radebaugh: "Tenemos un fuego dentro que nos hizo dar un paso adelante"** — Onda Regional de Murcia | ORM
 - 2026-12-17 12:23 UTC · **Los principales clubes de la Región tiran de sus núcleos de empresas para equilibrar las cuentas** — Murcia Plaza
@@ -17,13 +26,20 @@ Actualizado: 2026-12-17T15:43+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-17 11:18 UTC · **Isotech renueva su apuesta por el UCAM Murcia** — UCAM Deportes
 - 2026-12-17 10:28 UTC · **El UCAM Murcia CF presenta el Torneo Solidario de Navidad en el Estadio Heredia 21 La Condomina** — UCAM Deportes
 - 2026-12-17 10:04 UTC · **Dylan Ennis, Guina, Isa Latorre, Alejandro Valverde y Fermín Aldeguer, galardonados por la Fundación Decyde** — La Opinión de Murcia
+- 2026-12-17 07:35 UTC · **Trayectoria Nikola Radicevic | Jugador acb | acb.com** — ACB
+- 2026-12-17 06:40 UTC · **Un jugador del UCAM Murcia, operado del corazón: baja indefinida** — Flashscore.es
+- 2026-12-17 06:14 UTC · **Ver RWS: Duan 99 vs. Petchmuangkan Online en Directo | DAZN ES** — DAZN
 - 2026-12-17 06:14 UTC · **Ver Kingston, Ontario: Día 5 - Tiebreakers o cuartos de final Online en Directo | DAZN ES** — DAZN
 - 2026-12-17 05:01 UTC · **Jean-Marc Pansa y Emanuel Cate silencian las dudas sobre los ‘cinco’ del UCAM** — La Opinión de Murcia
 - 2026-12-17 04:26 UTC · **Estad. Avanzada Delroy James** — ACB
+- 2026-12-17 04:08 UTC · **Partidos Dylan Osetkowski** — ACB
+- 2026-12-17 04:07 UTC · **Estad. Avanzada James Webb III** — ACB
 - 2026-12-17 03:09 UTC · **Baloncesto | Bilbao - Joventut** — DAZN
+- 2026-12-16 23:21 UTC · **Temporada Chumi Ortega** — ACB
 - 2026-12-16 22:23 UTC · **116-82: Nuevo recital europeo del FIATC Girona en Fontajau** — Mundo Deportivo
 - 2026-12-16 21:59 UTC · **Partidos Dusan Sakota** — ACB
 - 2026-12-16 21:38 UTC · **Ver DeMoor vs. Arlovski: Pesaje Online en Directo | DAZN ES** — DAZN
+- 2026-12-16 21:37 UTC · **Ver Cacace vs. Ball: Rueda de prensa Online en Directo | DAZN ES** — DAZN
 - 2026-12-16 20:36 UTC · **Temporada Pablo José Sánchez** — ACB
 - 2026-12-16 19:39 UTC · **El Torneo Next Level reunirá a 16 equipos de baloncesto sub-13 en Alicante** — Información
 - 2026-12-16 18:49 UTC · **Nemanja Nedovic regresa al Unicaja Málaga tras ocho años y medio y reforzará su juego exterior** — Mate al Aro
@@ -31,6 +47,7 @@ Actualizado: 2026-12-17T15:43+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-16 16:49 UTC · **Janiah Barker se une al Valencia Basket femenino de forma temporal tras su etapa universitaria** — Mate al Aro
 - 2026-12-16 16:00 UTC · **Todo por decidir en el cierre de la primera fase de la Liga U** — ACB
 - 2026-12-16 15:27 UTC · **"El UCAM Murcia ha cambiado su dinámica, pero ahora busca confirmar su reacción"** — Cadena SER
+- 2026-12-16 13:05 UTC · **Louzán: "España debe ejercer el liderazgo y la final debe jugarse aquí"** — La Verdad
 - 2026-12-16 12:13 UTC · **Trayectoria Sadiel Rojas | Jugador acb | acb.com** — ACB
 - 2026-12-16 12:04 UTC · **Estad. Avanzada Sadiel Rojas** — ACB
 - 2026-12-16 11:39 UTC · **El Palacio, a por la séptima** — UCAM Deportes
@@ -64,14 +81,11 @@ Actualizado: 2026-12-17T15:43+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-14 22:31 UTC · **Baloncesto: Superliga España, en directo | 19/12** — RTVE.es
 - 2026-12-14 22:05 UTC · **Forrest toma las llaves del UCAM Murcia y Boum sigue en el rincón de pensar** — La Verdad
 - 2026-12-14 21:16 UTC · **Previa BCL: Unicaja y Joventut, a una victoria del Top 16** — piratasdelbasket
-- 2026-12-14 19:42 UTC · **71-65. Ilunion se lleva el gran partido de la Liga de Baloncesto en Silla de Ruedas** — Mundo Deportivo
-- 2026-12-14 19:00 UTC · **Las claves de la transformación del UCAM Murcia en tan solo ocho días** — La Opinión de Murcia
-- 2026-12-14 18:44 UTC · **El director general del Dubái de la Euroliga desgrana las claves de su éxito en la UCAM** — La Verdad
-- 2026-12-14 18:19 UTC · **Fútbol: Copa del Rey, en directo | Dieciseisavos 16/12** — RTVE.es
-- 2026-12-14 16:38 UTC · **Baloncesto: Liga U22, en directo | Jornada 14** — RTVE.es
 
-## Covirán Granada (20)
+## Covirán Granada (21)
 
+- 2026-12-17 17:42 UTC · **El Covirán recupera el tono bajo los tableros** — Ideal
+- 2026-12-17 17:42 UTC · **El Talis Menorca, un equipo rocoso en defensa y estéril en ataque** — Granada Hoy
 - 2026-12-17 12:14 UTC · **Pablo Aguilar: «De momento entreno, lo de jugar ya se verá»** — Ideal
 - 2026-12-17 12:06 UTC · **El Gran Canaria reacciona sobre la marcha y suple a Urbaniak con Ugochukwu** — Ideal
 - 2026-12-17 12:03 UTC · **¡Oficial! El MoraBanc Andorra ficha a Elias Valtonen hasta final de temporada** — Solobasket · https://www.solobasket.com/liga-endesa/morabanc-andorra-ficha-elias-valtonen-segundo-refuerzo
@@ -79,6 +93,7 @@ Actualizado: 2026-12-17T15:43+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-17 05:00 UTC · **Lluís Costa. "Quiero que se recupere la ilusión que teníamos en los primeros años"** — GranadaDigital
 - 2026-12-17 03:02 UTC · **Temporada Iñaki Iriarte | Entrenador acb** — ACB
 - 2026-12-16 18:51 UTC · **El Covirán Granada busca el máximo apoyo ante el Talis Menorca** — Granada Hoy
+- 2026-12-16 15:23 UTC · **16-12-2026 GranadaEnJuego** — Howl.Link
 - 2026-12-16 15:23 UTC · **16-12-2026 GranadaEnJuego - YouTube** — Howl.Link
 - 2026-12-16 10:23 UTC · **El Coviran Granada lanza entradas a 5 euros para abonados de cara al duelo ante el Talis Menorca** — Muchodeporte
 - 2026-12-16 09:38 UTC · **Más allá del triple 2x05 | De nuevas etapas, ilusión renovada y movimientos inesperados** — GranadaDigital
@@ -90,47 +105,101 @@ Actualizado: 2026-12-17T15:43+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-15 12:04 UTC · **El Colegio Salesianos y la Fundación CB Granada renuevan su acuerdo para impulsar el deporte, la cultura y la formación en valores** — Fundación CB Granada (web oficial) · https://fundacioncbgranada.es/el-colegio-salesianos-y-la-fundacion-cb-granada-renuevan-su-acuerdo-para-impulsar-el-deporte-la-cultura-y-la-formacion-en-valores/
 - 2026-12-15 12:04 UTC · **El Colegio Salesianos y la Fundación CB Granada renuevan su acuerdo para impulsar el deporte, la cultura y la formación en valores – Coviran Granada** — Fundación Granada
 - 2026-12-15 12:00 UTC · **El Covirán Granada anuncia promoción de entradas a cinco euros para el próximo partido** — Ideal
-- 2026-12-14 19:45 UTC · **Luis Guil dirige su primer entrenamiento al mando del Covirán Granada** — Ideal
-- 2026-12-14 18:58 UTC · **Promoción especial para el encuentro del próximo domingo** — Fundación CB Granada (web oficial) · https://fundacioncbgranada.es/promocion-especial-para-el-encuentro-del-proximo-domingo/
 
 ## Periodistas preferentes (0)
 
 - (nada)
 
-## Resto (últimas 12 h) (137)
+## Resto (últimas 12 h) (150)
 
+- 2026-12-17 19:45 UTC · **Barcelona - Virtus Bolonia: horario y dónde ver el partido de la Euroliga de baloncesto por TV y en directo** — SPORT
+- 2026-12-17 19:41 UTC · **Sekou Doumbouya deja el San Pablo Burgos: club y jugador acuerdan poner fin a su contrato** — Solobasket · https://www.solobasket.com/liga-endesa/sekou-doumbouya-deja-san-pablo-burgos-contrato
+- 2026-12-17 19:28 UTC · **Real Madrid - Valencia en directo | Jornada 18 de la Euroliga** — ABC
+- 2026-12-17 19:28 UTC · **Previa: Baskonia y París, los equipos más en forma de Euroliga** — Norte Exprés
+- 2026-12-17 19:27 UTC · **Estadísticas del Real Madrid - Valencia de la jornada 18 de la Euroliga** — ABC
+- 2026-12-17 19:24 UTC · **Designaciones arbitrales de la Jornada 13 de la Liga Endesa 2026-27** — ACB
+- 2026-12-17 19:19 UTC · **DIRECTO | Sigue el minuto a minuto del Real Madrid - Valencia Basket de Euroliga** — Las Provincias
+- 2026-12-17 19:15 UTC · **El pívot que el Barça dejó escapar y ahora domina Europa** — MARCA
+- 2026-12-17 19:04 UTC · **Shulga ya piensa en aurinegro: "Haré lo que el equipo necesite para ganar"** — Eldía
+- 2026-12-17 19:03 UTC · **Fichajes ACB: Sekou Doumbouya, Elias Valtonen, Max Shulga...** — Málaga Hoy
+- 2026-12-17 19:00 UTC · **Sebastián Herrera, el obrero chileno que conquistó París** — Diario de Noticias de Álava
+- 2026-12-17 18:52 UTC · **Real Madrid - Valencia Basket en directo | Última hora de Euroliga en vivo hoy** — MARCA
+- 2026-12-17 18:38 UTC · **Horario y canal del Real Madrid - Valencia Basket: dónde ver por TV este partido de la Euroliga de baloncesto** — Mundo Deportivo
+- 2026-12-17 18:24 UTC · **Robert Lewandowski revela el motivo de su fichaje por el Barça** — SocBlaugrana
+- 2026-12-17 18:23 UTC · **¿Dónde ver el ASVEL - Dubai Basketball hoy? Horario y canal de televisión del partido de Euroliga** — El Pespunte
+- 2026-12-17 18:22 UTC · **Una rivalidad tan joven como intensa** — DXT Campeón
+- 2026-12-17 18:20 UTC · **¿Se puede ver gratis el Fenerbahçe - Maccabi Tel Aviv hoy? Dónde televisan el partido de Euroliga** — El Pespunte
+- 2026-12-17 18:15 UTC · **¿Dónde ver el Fenerbahçe - Maccabi Tel Aviv hoy? Horario y canal de televisión del partido de Euroliga** — El Pespunte
+- 2026-12-17 18:06 UTC · **Barça vs Virtus Bolonia: horario y dónde ver el partido de la Euroliga en TV** — Solobasket · https://www.solobasket.com/euroliga/barca-virtus-bolonia-horario-donde-ver-tv-euroliga
+- 2026-12-17 17:55 UTC · **Alejandro Rodríguez receta defensa, calma y confianza para sacar al Cajasol Coto Córdoba de la crisis: "El salto es significativo y todos tenemos que darlo"** — Diario Córdoba
+- 2026-12-17 17:52 UTC · **Dónde ver el Real Madrid-Valencia Basket hoy: canal de TV y cómo seguir la Euroliga en directo** — El Pespunte
+- 2026-12-17 17:51 UTC · **Unicaja-Joventut, jornada 13 de la Liga Endesa: fecha, hora y dónde se puede ver por televisión** — La Opinión de Málaga
+- 2026-12-17 17:49 UTC · **KK Bosna recibirá 2,18 millones de KM de ayuda federal** — KarloBag.eu
+- 2026-12-17 17:47 UTC · **Guillem Boscana, presidente del Fibwi Mallorca: «El objetivo básico es la supervivencia del club»** — Diario de Mallorca
+- 2026-12-17 17:41 UTC · **Sekulic: “Tenemos ansia por anotar y ante la Virtus debemos ser más pacientes”** — SPORT
+- 2026-12-17 17:37 UTC · **Mike Tobey llega para sumar a la pintura del Unicaja** — MARCA
+- 2026-12-17 17:20 UTC · **El 23 de Llull pide sitio en el cielo del Palacio** — MARCA
+- 2026-12-17 17:19 UTC · **Stefan Joksimovic y la racha del Kosner Baskonia: el esloveno ya se codea con los mejores jugadores de 18 años de la historia de la Euroliga** — Gigantes del Basket · https://www.gigantes.com/euroliga/stefan-joksimovic-kosner-baskonia-esloveno-mejores-jugadores-18-anos-historia/
+- 2026-12-17 16:58 UTC · **Janiah Barker completa su fichaje con Valencia Basket** — Valencia Basket
+- 2026-12-17 16:58 UTC · **¿Se puede ver gratis el Hapoel Tel Aviv-Zalgiris de la Euroliga? Canal y dónde ver el partido** — El Pespunte
+- 2026-12-17 16:55 UTC · **Dónde ver el Hapoel Tel Aviv-Zalgiris de la Euroliga hoy: horario y canal de televisión** — El Pespunte
+- 2026-12-17 16:39 UTC · **Luwawu-Cabarrot, baja ante el Valencia por un esguince de tobillo; la Euroliga multa a Pedro Martínez con 6.000 euros** — Solobasket · https://www.solobasket.com/euroliga/luwawu-cabarrot-esguince-tobillo-baja-multa-pedro-martinez
+- 2026-12-17 16:34 UTC · **Aranbarri, sobre su renovación: "Ha sido muy sencillo, creo en lo que se está haciendo"** — MARCA
+- 2026-12-17 16:29 UTC · **Sergio Scariolo fichará por el Hapoel para suplir a Itoudis** — MARCA
+- 2026-12-17 16:25 UTC · **Dainja: "Haré lo que haga falta para ganar"** — Mundo Deportivo
+- 2026-12-17 16:25 UTC · **Baskonia quiere aprovechar su momento** — Europa Press
+- 2026-12-17 16:18 UTC · **Real Madrid - Valencia Basket: horario y dónde ver hoy el reencuentro de Pedro Martínez en el partido de Euroliga** — Las Provincias
+- 2026-12-17 16:17 UTC · **La Euroliga multa con 6.000 euros a Pedro Martínez por «insultar y ser irrespetuoso» con los árbitros en Pa...** — OkDiario
+- 2026-12-17 16:16 UTC · **Janiah Barker llega a Valencia: ¿Dónde están jugando las drafteadas en 2026 en la WNBA?** — Gigantes del Basket · https://www.gigantes.com/wnba/donde-estan-jugando-las-drafteadas-en-2026-en-la-wnba/
+- 2026-12-17 16:13 UTC · **El Real Madrid, sin Luwawu-Cabarrot: el francés sufre un esguince de tobillo y no jugará ante el Valencia Basket** — Mundo Deportivo
+- 2026-12-17 16:13 UTC · **Una peña del Madrid solicita la retirada del dorsal 23 de Llull** — Mundo Deportivo
+- 2026-12-17 16:05 UTC · **Punter y Dainja para cortar la peor racha europea ante la Virtus** — Mundo Deportivo
+- 2026-12-17 15:58 UTC · **La FEB aumenta un 11% sus ingresos y gana cerca de 1 millón de euros en 2026** — 2Playbook
+- 2026-12-17 15:57 UTC · **La Euroliga multa con 6.000 euros a Pedro Martínez** — Las Provincias
+- 2026-12-17 15:45 UTC · **Pedro Martínez, sancionado** — Diario AS
 - 2026-12-17 15:34 UTC · **Final Four Copa España 2027: el Estudiantes defiende corona y un Segunda FEB se cuela en la fiesta** — Gigantes del Basket · https://www.gigantes.com/primera-feb/final-four-copa-espana-2027-estudiantes-sant-antoni-palmer-cantabria/
+- 2026-12-17 15:29 UTC · **Trayectoria Oriol Junyent | Jugador acb | acb.com** — ACB
 - 2026-12-17 15:10 UTC · **La Euroliga sanciona a Pedro Martínez por insultar a los árbitros** — SPORT
 - 2026-12-17 15:08 UTC · **¡Oficial! Mike Tobey ficha por el Unicaja hasta final de temporada** — Solobasket · https://www.solobasket.com/liga-endesa/mike-tobey-ficha-unicaja-final-temporada
 - 2026-12-17 15:08 UTC · **Jacob Hutson, nueva incorporación del Inveready Askatuak Gipuzkoa** — Federación Española de Baloncesto
+- 2026-12-17 15:07 UTC · **Es oficial: Raúl Fernández, a Ducati por Marc Márquez** — MARCA
 - 2026-12-17 15:00 UTC · **Barça - Casademont Zaragoza de la Liga U: horario y dónde ver hoy el partido de baloncesto sub-22** — SPORT
+- 2026-12-17 14:53 UTC · **Trayectoria Nacho Solozábal | Jugador acb | acb.com** — ACB
 - 2026-12-17 14:46 UTC · **Gasten Solar renueva su patrocinio del CB Canarias** — Canarias en Pleno
-- 2026-12-17 14:38 UTC · **Las entradas de Liga Endesa para enero, a la venta este viernes** — CB Canarias
 - 2026-12-17 14:38 UTC · **Trayectoria Jordi Villacampa | Jugador acb | acb.com** — ACB
+- 2026-12-17 14:38 UTC · **Las entradas de Liga Endesa para enero, a la venta este viernes** — CB Canarias
 - 2026-12-17 14:17 UTC · **Nedovic y Tobey: dos refuerzos en el Unicaja para salir de la crisis** — Cadena SER
 - 2026-12-17 14:00 UTC · **Justin Robinson toma la palabra: "Quiero disculparme con los aficionados del Barça"** — Mundo Deportivo
-- 2026-12-17 13:55 UTC · **Timothé Luwawu-Cabarrot sufre un esguince en el tobillo derecho** — Diario AS
 - 2026-12-17 13:55 UTC · **El Barça firma su peor racha europea del siglo y Justin Robinson pide perdón: “No hay excusas”** — Eurohoops (español) · https://www.eurohoops.net/es/euroleague-es/2051366/el-barca-firma-su-peor-racha-europea-del-siglo-y-justin-robinson-pide-perdon-no-hay-excusas/
+- 2026-12-17 13:55 UTC · **Timothé Luwawu-Cabarrot sufre un esguince en el tobillo derecho** — Diario AS
 - 2026-12-17 13:52 UTC · **El CB Canarias y Gasten Solar renuevan su alianza** — CB Canarias
+- 2026-12-17 13:51 UTC · **RASTA Vechta – Spartak Office Shoes: ficha y horario | Basketball Champions League 2026-27** — Gigantes del Basket
+- 2026-12-17 13:51 UTC · **Ver Semifinales: FC Barcelona - Real Madrid (2ª Semifinal). Euroliga de baloncesto (2014)** — Movistar Plus
 - 2026-12-17 13:49 UTC · **Aaron Gordon deja Denver y los Nuggets ceden una primera de 2031 a los Clippers** — Mate al Aro
 - 2026-12-17 13:32 UTC · **El balance de la FEB de 2026: cantera, Mundial de Berlín, presupuesto, 3x3, nuevo ecosistema de plataformas...** — Diario AS
+- 2026-12-17 13:25 UTC · **Boscana: "Ayudaremos a Martí Vives y Gonzalo Pérez, pero sin hipotecarnos"** — Cadena SER
 - 2026-12-17 13:24 UTC · **LF Endesa J13: Las Women in Black viajan a Lugo en busca de una victoria clave (19 diciembre, 16:30h)** — Movistar Estudiantes
 - 2026-12-17 13:18 UTC · **Los jugadores del Bilbao Basket firman autógrafos en Miribilla en Nochebuena horas antes de la llegada de Olentzero** — BilbaoHiria
 - 2026-12-17 13:15 UTC · **Luwawu-Cabarrot, baja ante el Valencia por un esguince** — MARCA
+- 2026-12-17 13:12 UTC · **El Andorra prioriza el fichaje de un extremo con la voluntad de reforzar cuatro posiciones** — MARCA
 - 2026-12-17 13:12 UTC · **El Andorra prioriza el fichaje de un extremo en el mercado de invierno con la voluntad de reforzar cuatro posiciones** — MARCA
 - 2026-12-17 13:07 UTC · **Real Madrid vs Valencia Basket: horario y dónde ver el partido de la Euroliga en TV** — Solobasket · https://www.solobasket.com/euroliga/real-madrid-valencia-basket-horario-donde-ver-tv-euroliga
+- 2026-12-17 13:07 UTC · **Real Madrid – Valencia Basket, en directo: resultado y última hora del partido de la Euroliga** — Solobasket · https://www.solobasket.com/euroliga/real-madrid-valencia-basket-horario-donde-ver-tv-euroliga
 - 2026-12-17 13:02 UTC · **Pedro Martínez, entrenador del Real Madrid, multado con 6.000 euros por insultar a los árbitros** — El Debate
 - 2026-12-17 13:01 UTC · **Real Madrid - Valencia Basket: horario y dónde ver en televisión el partido de la Euroliga** — Levante-EMV
 - 2026-12-17 12:59 UTC · **Baja de última hora en el Real Madrid: Timothé Luwawu-Cabarrot no jugará ante el Valencia Basket** — Mundo Deportivo
 - 2026-12-17 12:57 UTC · **El mercado, al instante: Elias Valtonen, Nemanja Nedovic, Max Shulga…** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/mercado-liga-endesa-diciembre-2026/
 - 2026-12-17 12:57 UTC · **NBA Basketball School Spain La Nucía lanza Skills, su nuevo programa de tecnificación** — Gigantes del Basket · https://www.gigantes.com/nba/nba-basketball-school-spain-la-nucia-lanza-skills-nuevo-programa-tecnificacion/
+- 2026-12-17 12:47 UTC · **Stephen Ugochukwu, nuevo fichaje del Cajasiete Gran Canaria** — Radio Televisión Canaria
 - 2026-12-17 12:44 UTC · **Trayectoria Tony Massenburg | Jugador acb | acb.com** — ACB
 - 2026-12-17 12:43 UTC · **Stephen Ugochukwu, nuevo jugador del Cajasiete Gran Canaria** — Canarias en Pleno
 - 2026-12-17 12:40 UTC · **El presidente de Gipuzkoa Basket aduce «falta de actitud» para cesar al técnico Sergio García** — naiz:
 - 2026-12-17 12:32 UTC · **LAURYNAS BIRUTIS, EL FOCO DE TODO** — Endesa Basket Lover
 - 2026-12-17 12:26 UTC · **Oficial: Baja importante en el Real Madrid frente al Valencia Basket** — Levante-EMV
-- 2026-12-17 12:24 UTC · **Otra lesión en el Real Madrid: Luwawu-Cabarrot sufre un esguince de tobillo y no volverá hasta 2027** — OkDiario
+- 2026-12-17 12:24 UTC · **Otra lesión en el Real Madrid: Luwawu-Cabarrot sufre un esguince de tobillo y podría perderse lo que queda ...** — OkDiario [posible rumor]
 - 2026-12-17 12:24 UTC · **Luwawu-Cabarrot sufre un esguince de tobillo** — Eurohoops (español) · https://www.eurohoops.net/es/euroleague-es/2051346/luwawu-cabarrot-sufre-un-esguince-de-tobillo/
+- 2026-12-17 12:24 UTC · **Otra lesión en el Real Madrid: Luwawu-Cabarrot sufre un esguince de tobillo y no volverá hasta 2027** — OkDiario
+- 2026-12-17 12:22 UTC · **Stephen Ugochukwu refuerza el juego interior del Cajasiete Gran Canaria** — cbgrancanaria.net
 - 2026-12-17 12:14 UTC · **Ya es oficial: Stephen Ugochukwu refuerza el juego interior del Cajasiete Gran Canaria** — Canarias7
 - 2026-12-17 12:12 UTC · **El San Pablo Burgos y Sekou Doumbouya finalizan su unión** — San Pablo Burgos
 - 2026-12-17 12:12 UTC · **Mike Tobey, nuevo fichaje del Unicaja hasta el final de la temporada** — Mundo Deportivo
@@ -146,14 +215,15 @@ Actualizado: 2026-12-17T15:43+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-17 11:51 UTC · **Luka Doncic anota 31 puntos en un cuarto y los Lakers remontan 20 en Minnesota** — Mate al Aro
 - 2026-12-17 11:45 UTC · **Mike Tobey, de campeón del mundo con Estados Unidos a socio de Luka Doncic: así es el nuevo pívot del Unicaja** — La Opinión de Málaga
 - 2026-12-17 11:45 UTC · **Multazo para Pedro Martínez por su bronca antes del Real Madrid – Valencia Basket** — Superdeporte
+- 2026-12-17 11:42 UTC · **¡Esto no para! Ven a ver la Jornada 15 de la Liga Endesa** — Endesa Basket Lover
 - 2026-12-17 11:40 UTC · **Sekulic no tiene suficiente y ni con el fichaje le llega para rescatar al Barça en Euroliga** — El Nacional.cat
 - 2026-12-17 11:39 UTC · **La Euroliga sanciona a Pedro Martínez por insultar y faltar el respeto a los árbitros** — Mundo Deportivo
 - 2026-12-17 11:37 UTC · **Mike Tobey, puntos y experiencia para la zona malagueña** — ACB
 - 2026-12-17 11:36 UTC · **El escolta serbio Nemanja Nedovic vuelve al Unicaja** — Canal Sur
 - 2026-12-17 11:35 UTC · **Mike Tobey ficha por el Unicaja hasta final de temporada** — Gigantes del Basket
 - 2026-12-17 11:35 UTC · **El Unicaja ficha al jugador más valorado de la LEGA: llega Mike Tobey** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/unicaja-ficha-mike-tobey-jugador-mas-valorado-lega-italia/
-- 2026-12-17 11:34 UTC · **Elisa Aguilar: balance FEB 2026, Mundial y Eurobasket 2029** — Gigantes del Basket
 - 2026-12-17 11:34 UTC · **La Euroliga sanciona a Pedro Martínez por «insultos y falta de respeto»** — Gigantes del Basket · https://www.gigantes.com/euroliga/pedro-martinez-sancion-euroliga-6000-euros/
+- 2026-12-17 11:34 UTC · **Elisa Aguilar: balance FEB 2026, Mundial y Eurobasket 2029** — Gigantes del Basket
 - 2026-12-17 11:30 UTC · **Moses Wright se lleva su cuarto MVP de la jornada en Euroliga en los últimos cinco partidos** — Eurohoops · https://www.eurohoops.net/es/euroleague-es/2051308/moses-wright-se-lleva-su-cuarto-mvp-de-la-jornada-en-euroliga-en-los-ultimos-cinco-partidos/
 - 2026-12-17 11:22 UTC · **Unicaja ficha a Mike Tobey, el pívot más valorado de la liga italiana: 14,8 puntos y 9,6 rebotes** — El Español
 - 2026-12-17 11:22 UTC · **Elisa Aguilar: «Queremos estar en el Mundial y, si vamos, queremos ganar»** — Gigantes del Basket · https://www.gigantes.com/mas-basket/elisa-aguilar-queremos-estar-en-el-mundial-y-si-vamos-queremos-ganar/
@@ -192,47 +262,3 @@ Actualizado: 2026-12-17T15:43+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-17 09:06 UTC · **Estudiantes no da opción al Tizona** — Canal 54
 - 2026-12-17 08:48 UTC · **El Palmer Basket quiere organizar la Final Four de la Copa de España** — Ultima Hora
 - 2026-12-17 08:31 UTC · **Un "16" de leyenda regresa a Málaga** — ACB
-- 2026-12-17 08:30 UTC · **Trayectoria Kosta Perovic | Jugador acb | acb.com** — ACB
-- 2026-12-17 08:23 UTC · **Alessandro Scariolo se marcha del Fibwi Mallorca** — COPE
-- 2026-12-17 08:18 UTC · **El Surne Bilbao es el rey de los finales apretados en la ACB** — Deia
-- 2026-12-17 08:13 UTC · **Budućnost derrota al Tofaş 103-90 y Ferrell supera a Teodosić** — KarloBag.eu
-- 2026-12-17 08:12 UTC · **Sekulic, tras la sexta derrota seguida del Barça en Vitoria (78-72): “un partido muy extraño y difícil para jugar”** — Solobasket · https://www.solobasket.com/euroliga/sekulic-perasovic-baskonia-barca-euroliga-declaraciones
-- 2026-12-17 08:08 UTC · **Dónde ver el Real Madrid - Valencia Basket: día y hora del partido de Euroliga** — La Vanguardia
-- 2026-12-17 07:54 UTC · **Aday Mara firma 5 tapones, su mejor marca en la NBA, y el Thunder gana a los Kings** — Mate al Aro
-- 2026-12-17 07:52 UTC · **Savignani explica el adiós del Gran Canaria en la Copa** — Tinta Amarilla
-- 2026-12-17 07:51 UTC · **El Valencia Basket visita al Real Madrid con 12 victorias y el tercer puesto en juego** — Mate al Aro
-- 2026-12-17 07:50 UTC · **Johannes Thiemann y el Bayern ganan 99-100 al Real Madrid por un punto** — Mate al Aro
-- 2026-12-17 07:48 UTC · **Dónde ver el Real Madrid – Valencia Basket de Euroliga: hora y canal de TV** — Mate al Aro
-- 2026-12-17 07:48 UTC · **Barça – Virtus Bolonia de Euroliga: hora, canal y dónde ver el partido** — Mate al Aro
-- 2026-12-17 07:39 UTC · **Trayectoria Dani Osayi | Jugador acb | acb.com** — ACB
-- 2026-12-17 07:37 UTC · **1/4: Kai Johnson, la estrella de una noche para la historia en el Class Sant Antoni Ibiza** — Federación Española de Baloncesto
-- 2026-12-17 07:30 UTC · **Valencia Basket arranca la segunda fase de la EuroLeague con una victoria ante Emlak Konut en el Roig Arena (88-64)** — Nostresport
-- 2026-12-17 07:24 UTC · **Biram Faye refuerza el juego interior del Albacete Basket** — 5 más el descuento
-- 2026-12-17 07:16 UTC · **Trayectoria Jordi Llorens | Jugador acb | acb.com** — ACB
-- 2026-12-17 07:04 UTC · **Aday Mara firma 21 puntos y su mejor marca de tapones en la NBA (5) ante los Kings** — Solobasket · https://www.solobasket.com/nba/aday-mara-21-puntos-5-tapones-thunder-kings
-- 2026-12-17 07:01 UTC · **El Class Sant Antoni Ibiza, equipo mejor clasificado de Segunda FEB en la Copa España FEB** — Federación Española de Baloncesto
-- 2026-12-17 07:00 UTC · **Trayectoria Nico Laprovittola | Jugador acb | acb.com** — ACB
-- 2026-12-17 07:00 UTC · **Jornada 18 de la Euroliga: horarios, resultados de los partidos y resumen** — EL PAÍS
-- 2026-12-17 07:00 UTC · **Todas las espadas en alto para el reencuentro de Pedro Martínez con Valencia Basket** — Superdeporte
-- 2026-12-17 06:39 UTC · **Barça vs Virtus Bologna: estadísticas previas y datos en directo | Euroliga 2026/2027** — Diario AS
-- 2026-12-17 06:33 UTC · **Trayectoria Marko Tomas | Jugador acb | acb.com** — ACB
-- 2026-12-17 06:30 UTC · **Trayectoria Carlos Alocén | Jugador acb | acb.com** — ACB
-- 2026-12-17 06:12 UTC · **EuroCup: Tenerife remonta y vence a Maxima Roma por 85-80** — KarloBag.eu
-- 2026-12-17 06:01 UTC · **Nemanja Nedovic: el hijo pródigo que cumplió la promesa de un «hasta luego» al Unicaja** — La Opinión de Málaga
-- 2026-12-17 06:00 UTC · **Vinicius, una "oportunidad" para el PSG: "A Luis Enrique le encanta"** — MARCA
-- 2026-12-17 06:00 UTC · **Pedro Martínez recibe a su exequipo en su momento más delicado** — Mundo Deportivo
-- 2026-12-17 06:00 UTC · **Sexta derrota europea seguida con un Sekulic muy perdido** — Mundo Deportivo
-- 2026-12-17 05:56 UTC · **El traspaso entre Denver Nuggets y Los Angeles Clippers: 5 jugadores implicados** — Gigantes del Basket · https://www.gigantes.com/nba/traspaso-nuggets-clippers-gordon-hachimura/
-- 2026-12-17 05:31 UTC · **Las segundas partes, la 'pesadilla' del Barça de Sekulic en la grave crisis europea** — SPORT
-- 2026-12-17 05:30 UTC · **Iyana Martín, jugadora de Spar Girona, sobre las agresiones sufridas: "Hay una línea entre competir y sobrepasar los límites éticos"** — SPORT
-- 2026-12-17 05:14 UTC · **Baloncesto masculino: ¡U-BT Cluj, espectáculo total en la EuroCup! Los transilvanos sueñan con la clasificación a las fases eliminatorias** — Informat.ro
-- 2026-12-17 05:06 UTC · **Valencia Basket busca 'asaltar' Madrid en el primer reencuentro con Pedro Martínez** — Plaza Deportiva
-- 2026-12-17 05:01 UTC · **Duelo de altura en el reencuentro con Pedro Martínez y Pradilla** — Levante-EMV
-- 2026-12-17 05:01 UTC · **El Class Sant Antoni desafía la lógica del baloncesto español** — Diario de Ibiza
-- 2026-12-17 05:00 UTC · **Real Madrid - Valencia Basket: los blancos reciben a los taronja con Abalde, Jantunen y Sarr entre algodones** — La Razón
-- 2026-12-17 05:00 UTC · **El resumen de la noche NBA: Highlights, resultados y estadísticas. Doncic anota 42 y Mara firma un partidazo** — Gigantes del Basket · https://www.gigantes.com/nba/resumen-nba-hoy-highlights-resultados-estadisticas/
-- 2026-12-17 04:55 UTC · **Cuando el baloncesto se alía con la investigación científica** — La Vanguardia
-- 2026-12-17 04:45 UTC · **Albert: “¿Pedro Martínez? La vida son ciclos y este se acabó”** — Diario AS
-- 2026-12-17 04:30 UTC · **Pedro Martínez y Xavi Albert, el reencuentro entre el maestro y el último de sus grandes alumnos** — EL PAÍS
-- 2026-12-17 04:00 UTC · **Seguir en Primera FEB cuesta 12 victorias** — La Tribuna de Albacete
-- 2026-12-17 03:50 UTC · **Deportes hoy: programación gratis en Teledeporte y RTVE Play la semana del 14 y 18 de diciembre** — RTVE.es

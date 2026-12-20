@@ -1,29 +1,28 @@
 {
- "actualizado": "2026-12-20T05:40+00:00",
+ "actualizado": "2026-12-20T11:10+00:00",
  "fuentes": [
   {
    "fuente": "Google Noticias · UCAM Murcia CB",
-   "ok": true,
-   "leidas": 48,
-   "guardadas": 48
-  },
-  {
-   "fuente": "Google Noticias · UCAM CB",
    "ok": true,
    "leidas": 50,
    "guardadas": 50
   },
   {
-   "fuente": "Fundación CB Granada (web oficial)",
+   "fuente": "Google Noticias · UCAM CB",
    "ok": true,
-   "leidas": 10,
-   "guardadas": 4
+   "leidas": 53,
+   "guardadas": 53
+  },
+  {
+   "fuente": "Fundación CB Granada (web oficial)",
+   "ok": false,
+   "error": "no es un RSS válido (<unknown>:94:2: mismatched tag)"
   },
   {
    "fuente": "Google Noticias · Covirán Granada",
    "ok": true,
-   "leidas": 32,
-   "guardadas": 32
+   "leidas": 31,
+   "guardadas": 31
   },
   {
    "fuente": "Google Noticias · Olga Lorente",
@@ -64,14 +63,14 @@
   {
    "fuente": "Google Noticias · EuroCup",
    "ok": true,
-   "leidas": 49,
-   "guardadas": 49
+   "leidas": 55,
+   "guardadas": 55
   },
   {
    "fuente": "Google Noticias · BCL",
    "ok": true,
-   "leidas": 28,
-   "guardadas": 28
+   "leidas": 30,
+   "guardadas": 30
   },
   {
    "fuente": "Google Noticias · Primera FEB",

@@ -1,11 +1,12 @@
 # Radar de baloncesto
 
-Actualizado: 2026-12-20T23:42+00:00 UTC. Avisos sin verificar: comprobar siempre en la fuente. Si no hay enlace, la noticia viene de Google Noticias: buscar el titular.
+Actualizado: 2026-12-21T02:40+00:00 UTC. Avisos sin verificar: comprobar siempre en la fuente. Si no hay enlace, la noticia viene de Google Noticias: buscar el titular.
 
 
-## UCAM Murcia CB (98)
+## UCAM Murcia CB (95)
 
 - 2026-12-20 22:02 UTC · **Monbus Obradoiro – UCAM Murcia: ficha y horario | Liga Endesa 2026-27** — Gigantes del Basket
+- 2026-12-20 21:08 UTC · **Trayectoria Augusto Lima | Jugador acb | acb.com** — ACB
 - 2026-12-20 20:52 UTC · **Así queda el camino de los equipos españoles en la Basketball Champions League 26-27** — Gigantes del Basket
 - 2026-12-20 20:06 UTC · **El UCAM Murcia, por primera vez en puestos de Copa del Rey esta temporada** — La Opinión de Murcia
 - 2026-12-20 20:06 UTC · **El UCAM Murcia, por primera en puestos de Copa del Rey esta temporada** — La Opinión de Murcia
@@ -99,12 +100,8 @@ Actualizado: 2026-12-20T23:42+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-18 07:41 UTC · **Baloncesto: Valencia - Jairis (f), en directo | Liga** — RTVE.es
 - 2026-12-18 07:16 UTC · **Partidos Jean-Marc Pansa** — ACB
 - 2026-12-18 05:01 UTC · **Dylan Ennis, a punto de hacer añicos un récord de Campazzo** — La Opinión de Murcia
-- 2026-12-18 01:57 UTC · **Alonso** — ACB
-- 2026-12-18 01:37 UTC · **San Miguel** — ACB
-- 2026-12-18 01:36 UTC · **Partidos Armoni Brooks** — ACB
-- 2026-12-17 23:50 UTC · **Temporada Dino Radoncic** — ACB
 
-## Covirán Granada (52)
+## Covirán Granada (51)
 
 - 2026-12-20 18:54 UTC · **Reajuste en el juego interior con 'bajitos'** — Ideal
 - 2026-12-20 18:15 UTC · **El Coviran Granada se queda a las puertas de la remontada ante el Talis Menorca (81-83)** — Motril Digital
@@ -157,17 +154,20 @@ Actualizado: 2026-12-20T23:42+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-18 08:00 UTC · **El Covirán vuelve a sembrar dudas en el Palacio, 81-83** — Granada en Juego
 - 2026-12-18 03:48 UTC · **El Covirán Granada apuesta por la experiencia de Luis Guil para reconducir su rumbo en liga** — La Gaceta de Granada
 - 2026-12-18 03:25 UTC · **Luis Guil fija el regreso a la ACB como gran meta en su presentación con el Covirán Granada** — La Gaceta de Granada
-- 2026-12-18 02:39 UTC · **El Covirán Granada y Andy Van Vliet separan sus caminos** — La Gaceta de Granada
 
 ## Periodistas preferentes (1)
 
 - 2026-12-19 19:00 UTC · **Séptima victoria y balance positivo para un UCAM Murcia que mira de frente a la Copa** — MurciaEconomía.com
 
-## Resto (últimas 12 h) (146)
+## Resto (últimas 12 h) (111)
 
+- 2026-12-21 02:35 UTC · **TNT vence a NLEX 110-88 en la final de la PBA Governors' Cup** — KarloBag.eu
+- 2026-12-21 00:54 UTC · **Oriola repite MVP 11 temporadas después** — Flashscore.es
+- 2026-12-21 00:32 UTC · **Basketball | Obradoiro vs. Valencia** — DAZN
 - 2026-12-20 23:14 UTC · **Baloncesto: Herzliya - Joventut, en directo | Champions** — RTVE.es
 - 2026-12-20 23:05 UTC · **El azulgrana Blaz Janc se perderá el Mundial con Eslovenia por lesión** — MARCA
 - 2026-12-20 23:03 UTC · **El Real Madrid visita mañana a la Virtus de Bolonia** — Real Madrid CF | Web Oficial
+- 2026-12-20 22:48 UTC · **El Real Madrid sigue imbatible tras doblegar a un aguerrido Casademont** — Diario Libre
 - 2026-12-20 22:31 UTC · **El Barça agrava su crisis y el Real Madrid se escapa** — La Tribuna de Ciudad Real
 - 2026-12-20 22:30 UTC · **Sekulic, impotente: "Atravesamos una situación complicada"** — MARCA
 - 2026-12-20 22:14 UTC · **El FC Barcelona complica su situación en Miribilla mientras el Real Madrid aumenta su ventaja** — Uruguay Al Día
@@ -209,6 +209,7 @@ Actualizado: 2026-12-20T23:42+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-20 19:35 UTC · **Primera FEB J12: Movistar Estudiantes saca la garra para llevarse un partido que se puso cuesta arriba (87-96)** — Movistar Estudiantes
 - 2026-12-20 19:24 UTC · **Sekulic, lacónico: “Hay mucha incertidumbre”** — Diario AS
 - 2026-12-20 19:20 UTC · **Iberolea Palencia tira de oficio y de ‘air Ngom’ para doblegar a un correoso colista** — Palencia en la Red
+- 2026-12-20 19:17 UTC · **El Barça se empadrona en el abismo** — Diario AS
 - 2026-12-20 19:17 UTC · **El Barça vive en el abismo** — Diario AS
 - 2026-12-20 19:15 UTC · **Surne Bilbao sigue en trance: quinta victoria seguida** — ACB
 - 2026-12-20 19:10 UTC · **El Barça vuelve a tropezar: así queda la clasificación de la Liga Endesa tras la dolorosa derrota ante el Surne Bilbao Basket** — Mundo Deportivo
@@ -271,43 +272,6 @@ Actualizado: 2026-12-20T23:42+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-20 14:53 UTC · **El Leyma Coruña y el Obradoiro reavivan en la ACB un derbi de chocolate con churros** — La Opinión A Coruña
 - 2026-12-20 14:44 UTC · **Ciclocross: Copa del Mundo, en directo | 20/12** — RTVE.es
 - 2026-12-20 14:42 UTC · **El Valencia Basket baja la intensidad tras el descanso y pierde de forma merecida ante la Laguna Tenerife** — Las Provincias
-- 2026-12-20 14:37 UTC · **El Básquet Coruña y las decisiones** — DXT Campeón
-- 2026-12-20 14:27 UTC · **El acelerón final del Kosner Baskonia hunde aún más al colista MoraBanc Andorra** — MARCA
-- 2026-12-20 14:23 UTC · **Un Valencia Basket sin TJ Shorts se condena en el último cuarto** — MARCA
-- 2026-12-20 14:21 UTC · **Derrota en el Roig Arena ante La Laguna Tenerife (91-97)** — Valencia Basket
-- 2026-12-20 14:18 UTC · **Brooklyn Nets homenajeará a Dražen Petrović en Nueva York** — KarloBag.eu
-- 2026-12-20 14:13 UTC · **Las palabras de Xavi Albert tras la derrota de Valencia Basket ante La Laguna Tenerife** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/palabras-xavi-albert-derrota-valencia-basket-la-laguna-tenerife/
-- 2026-12-20 14:07 UTC · **Kosner Baskonia vuela en el último periodo para acariciar el billete copero (100-81)** — ACB
-- 2026-12-20 14:02 UTC · **Remontada aurinegra para el recuerdo en el Roig Arena (91-97)** — ACB
-- 2026-12-20 14:01 UTC · **Doornekamp le da la vuelta al partido y La Laguna Tenerife asalta el Roig Arena** — Mundo Deportivo
-- 2026-12-20 14:00 UTC · **El Baskonia se consagra como uno de los equipos más en forma de Europa** — Cadena SER
-- 2026-12-20 13:59 UTC · **Iyana Martín firma 16 puntos y 20 de valoración en el triunfo del Spar Girona** — Mate al Aro
-- 2026-12-20 13:55 UTC · **Rodions Kurucs suma 14 puntos y 8 asistencias para el Baskonia ante Andorra** — Mate al Aro
-- 2026-12-20 13:54 UTC · **Leo Meindl guía al Monbus Obradoiro, que cierra con 12 puntos de ventaja al Leyma Coruña** — Mate al Aro
-- 2026-12-20 13:54 UTC · **Jassel Perez da la victoria al FIATC Girona en Manresa con un triple a 0:03 del final** — Mate al Aro
-- 2026-12-20 13:54 UTC · **Anthony Edwards provoca a Luka Dončić en Instagram** — KarloBag.eu
-- 2026-12-20 13:53 UTC · **Wesley Van Beck suma 20 puntos y 4 triples de 8 en la remontada de Tenerife** — Mate al Aro
-- 2026-12-20 13:52 UTC · **Diego Calvo asiste en Compostela al encuentro de la Liga Endesa entre el Monbús Obradoiro y el Leyma Coruña** — Xunta de Galicia
-- 2026-12-20 13:49 UTC · **Jassel Pérez es oro para el FIATC Girona** — MARCA
-- 2026-12-20 13:46 UTC · **Una errática defensa condena al Cajasol Coto Córdoba a la derrota en Alicante y a situarse virtualmente en la zona de descenso** — Diario Córdoba
-- 2026-12-20 13:43 UTC · **El Monbus Obradoiro se lleva un derbi eléctrico** — Diario AS
-- 2026-12-20 13:40 UTC · **El Cajasol Coto Córdoba se estrella de nuevo a domicilio tras perder ante un HLA Alicante con más munición** — El Día de Córdoba
-- 2026-12-20 13:40 UTC · **Un Monbus Obradoiro pletórico se lleva el primer derbi coruñés en la historia de la ACB** — MARCA
-- 2026-12-20 13:30 UTC · **Qué ha pasado hoy en la Liga Endesa: El Real Madrid mantiene el invicto y el Surne Bilbao supera al Barça en Miribilla** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/que-ha-pasado-jornada13-liga-endesa-2026/
-- 2026-12-20 13:30 UTC · **Qué ha pasado hoy en la Liga Endesa: La Laguna Tenerife asalta el Roig Arena y el FIATC Girona remonta en Manresa** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/que-ha-pasado-jornada13-liga-endesa-2026/
-- 2026-12-20 13:29 UTC · **Jassel Pérez, con un triple y un tapón final, le da la victoria al FIATC Girona (91-92)** — ACB
-- 2026-12-20 13:24 UTC · **La secuencia ganadora de Jassel Pérez para la remontada de 16 puntos del FIATC Girona en Manresa** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/secuencia-decisiva-jassel-perez-manresa/
-- 2026-12-20 13:22 UTC · **J.12: El líder pierde su condición de invicto en la prórroga de Azkoitia y Osés Ardoi toma el testigo** — Federación Española de Baloncesto
-- 2026-12-20 13:11 UTC · **El Monbus Obradoiro decide el derbi gallego en el tramo final (91-79)** — ACB
-- 2026-12-20 13:10 UTC · **El Monbus Obradoiro se lleva el primer derbi en la élite ante Leyma Coruña** — ACB
-- 2026-12-20 13:06 UTC · **Trayectoria Pedro Fernández | Jugador acb | acb.com** — ACB
-- 2026-12-20 13:04 UTC · **Kosner Baskonia vs MoraBanc Andorra 20 dic 2026** — ACB
-- 2026-12-20 12:55 UTC · **El Grupo Alega Cantabria cae ante el Cajasiete Gran Canaria (100-82) pese a su reacción en el último cuarto** — eldiariocantabria.es
-- 2026-12-20 12:50 UTC · **Valencia Basket vs La Laguna Tenerife 20 dic 2026** — ACB
-- 2026-12-20 12:10 UTC · **Ponsarnau alaba el trabajo de Sekulic antes del Bilbao Basket-Barça de Miribilla** — Mate al Aro
-- 2026-12-20 12:09 UTC · **Aleksander Sekulic, con el Barça en Bilbao tras siete derrotas consecutivas en la Euroliga** — Mate al Aro
-- 2026-12-20 12:06 UTC · **El Roig Arena homenajea a cinco leyendas del Valencia Basket por su 40 aniversario** — Levante-EMV
-- 2026-12-20 12:02 UTC · **LDLC ASVEL vs Barça: horario y dónde ver el partido de la Euroliga en TV** — Solobasket · https://www.solobasket.com/euroliga/asvel-barca-horario-donde-ver-tv-euroliga
-- 2026-12-20 11:49 UTC · **El Unicaja Baloncesto iguala el récord de triples en un partido de la Liga Endesa** — 101TV
-- 2026-12-20 11:45 UTC · **Unicaja, con un festival de triples ante el Joventut, igualó el récord de la Liga Endesa** — Infobae
-- 2026-12-20 11:44 UTC · **Kids&Us Manresa vs FIATC Girona 20 dic 2026** — ACB
+
+## Fuentes que han fallado
+- Google Noticias · Primera FEB

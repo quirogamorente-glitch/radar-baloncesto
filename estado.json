@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-22T01:52+00:00",
+ "actualizado": "2026-12-22T08:42+00:00",
  "fuentes": [
   {
    "fuente": "Google Noticias · UCAM Murcia CB",
    "ok": true,
-   "leidas": 43,
-   "guardadas": 43
+   "leidas": 44,
+   "guardadas": 44
   },
   {
    "fuente": "Google Noticias · UCAM CB",
    "ok": true,
-   "leidas": 27,
-   "guardadas": 27
+   "leidas": 30,
+   "guardadas": 30
   },
   {
    "fuente": "Fundación CB Granada (web oficial)",
@@ -34,8 +34,8 @@
   {
    "fuente": "Google Noticias · Jaime Nadal",
    "ok": true,
-   "leidas": 3,
-   "guardadas": 3
+   "leidas": 4,
+   "guardadas": 4
   },
   {
    "fuente": "Google Noticias · Noelia Gómez Mira",
@@ -52,8 +52,8 @@
   {
    "fuente": "Google Noticias · Liga Endesa mercado",
    "ok": true,
-   "leidas": 36,
-   "guardadas": 36
+   "leidas": 34,
+   "guardadas": 34
   },
   {
    "fuente": "Google Noticias · Euroliga",
@@ -64,20 +64,19 @@
   {
    "fuente": "Google Noticias · EuroCup",
    "ok": true,
-   "leidas": 62,
-   "guardadas": 62
+   "leidas": 59,
+   "guardadas": 59
   },
   {
    "fuente": "Google Noticias · BCL",
    "ok": true,
-   "leidas": 31,
-   "guardadas": 31
+   "leidas": 30,
+   "guardadas": 30
   },
   {
    "fuente": "Google Noticias · Primera FEB",
-   "ok": true,
-   "leidas": 100,
-   "guardadas": 100
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Primera+FEB%22+when%3A3d&hl=es&gl=ES&ceid=ES:es"
   },
   {
    "fuente": "Gigantes del Basket",

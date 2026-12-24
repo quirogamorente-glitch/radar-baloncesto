@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-24T07:31+00:00",
+ "actualizado": "2026-12-24T15:06+00:00",
  "fuentes": [
   {
    "fuente": "Google Noticias · UCAM Murcia CB",
    "ok": true,
-   "leidas": 45,
-   "guardadas": 45
+   "leidas": 43,
+   "guardadas": 43
   },
   {
    "fuente": "Google Noticias · UCAM CB",
@@ -21,20 +21,20 @@
   {
    "fuente": "Google Noticias · Covirán Granada",
    "ok": true,
-   "leidas": 28,
-   "guardadas": 28
+   "leidas": 24,
+   "guardadas": 24
   },
   {
    "fuente": "Google Noticias · Olga Lorente",
    "ok": true,
-   "leidas": 1,
-   "guardadas": 1
+   "leidas": 0,
+   "guardadas": 0
   },
   {
    "fuente": "Google Noticias · Jaime Nadal",
    "ok": true,
-   "leidas": 6,
-   "guardadas": 6
+   "leidas": 5,
+   "guardadas": 5
   },
   {
    "fuente": "Google Noticias · Noelia Gómez Mira",
@@ -44,37 +44,39 @@
   },
   {
    "fuente": "Google Noticias · Liga Endesa",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Liga+Endesa%22+when%3A3d&hl=es&gl=ES&ceid=ES:es"
+   "ok": true,
+   "leidas": 100,
+   "guardadas": 100
   },
   {
    "fuente": "Google Noticias · Liga Endesa mercado",
    "ok": true,
-   "leidas": 27,
-   "guardadas": 27
+   "leidas": 39,
+   "guardadas": 39
   },
   {
    "fuente": "Google Noticias · Euroliga",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Euroliga+baloncesto+when%3A3d&hl=es&gl=ES&ceid=ES:es"
+   "ok": true,
+   "leidas": 100,
+   "guardadas": 100
   },
   {
    "fuente": "Google Noticias · EuroCup",
    "ok": true,
-   "leidas": 73,
-   "guardadas": 73
+   "leidas": 71,
+   "guardadas": 71
   },
   {
    "fuente": "Google Noticias · BCL",
    "ok": true,
-   "leidas": 43,
-   "guardadas": 43
+   "leidas": 46,
+   "guardadas": 46
   },
   {
    "fuente": "Google Noticias · Primera FEB",
    "ok": true,
-   "leidas": 100,
-   "guardadas": 100
+   "leidas": 91,
+   "guardadas": 91
   },
   {
    "fuente": "Gigantes del Basket",

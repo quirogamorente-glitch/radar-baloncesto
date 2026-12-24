@@ -1,9 +1,468 @@
 {
- "actualizado": "2026-12-24T15:06+00:00",
+ "actualizado": "2026-12-24T20:35+00:00",
  "ventana_horas": 72,
  "total": 400,
  "nota": "Avisos de noticias detectadas. NO están verificadas: comprobar siempre en la fuente original. Los enlaces de Google Noticias (enlace_es_google=true) no se abren directamente: buscar el titular.",
  "noticias": [
+  {
+   "titulo": "El Real Madrid llega al Clásico del Palau Blaugrana sin Facundo Campazzo y con cinco bajas para defender su 13-0",
+   "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVzhaQVk2Mmx3eXotcll2OXV4LWF5TFJKc0ZxZUlfZUppV0FmQzg3SUhuT3FIdVozY2tKdVMyUE9vT09yS01iTkZXZWlBS1lhWDRTdE5vU0xiUmU2T2dxRnUzYUhoR0lySVRiTGQ1eFdrOUgwTXpaSl9fQl85bHBWaU9HMFVPU3FON21B?oc=5",
+   "medio": "Dxtadaptado",
+   "resumen": "",
+   "publicada": "2026-12-24T20:00+00:00",
+   "enlace_es_google": true,
+   "id": "473999c00f82",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Liga Endesa mercado"
+   ]
+  },
+  {
+   "titulo": "Las pruebas confirman la grave lesión de rodilla de María Eraunzetamurgil",
+   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdzhzcUVmSDMtRi14a25tSGlCWkJ5clkzcjRuSjRBNlVmY1hoOG4wcnBVbnVKZGFpTlVWZVpEQlcxeWd2anJyX3d3eW5EUlliLURVSzZvbldudmZiSDN5WTNxdHo4bFpaT3YzX1NFQ0Z1M0xsM3lfT1V0SElrYzA0cktHS01GdUIwengyWVJQZ2Q2Z3ptc0pXaHU1NEhIZ1Bhd1lTQWZzUXFtSXVDUTctYTgxcUkxYlViYkg2UDR1dl9GV0FtcFQ1OE0zdHhIcFBVQ0sweVhxYlVQWGlPV01RUU80cERyU1Vab2hQSw?oc=5",
+   "medio": "EITB Radio Televisión Pública Vasca",
+   "resumen": "",
+   "publicada": "2026-12-24T19:51+00:00",
+   "enlace_es_google": true,
+   "id": "6bdb8d9a0fdc",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Liga Endesa mercado"
+   ]
+  },
+  {
+   "titulo": "La confesión navideña del entrenador de La Laguna Tenerife: \"En esto, quiero que mejorar\"",
+   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdGwzQ0dQTWh3N0RrZU9SSHczMlZDVU9LbTJBMEhYZmcwZEZxUE1KVDUyR1RfVzZDYnp2cWpvdWV5dWMtb2gyVzFrQy05Z1VLTWp5YTFuV1o5a1c4WnQ1bjM5OHBmS2E4ZWg0VE5GS0F5UHhUSFlkaXZORC1oM0NBLWFzRHNNR1RMRWt6akR2RUtxX0QydUYyOEVjdWFJd0NUbTh4OVJTYlEzcTZoNktkaXhrMGM2a2pPUW53VDBfSC14anJUYmtvbG5oNjJYR19WWHlwYUxQQkZKSFNHUFJQei1R0gH2AUFVX3lxTE5fdHUtNV9mbFZDQkMyQWZoUHFwM2w4YWE3cTZUR1ppVXc3cC1teDJsU2Y4TW5tU1NxQ2QyVllaYmxEQVZUXy1URGI4WWY5M2IxNHcyaFpITHc0VFZLWnpYVUxxTXl3XzJtSi04YVp2Q2dQRUI2MlE0ZHlQUE0yYS1FejBDWDhhUVB4YUduNDE5bUtmQnluc0EzbU1BcTY5c1g3bGhvc015d24wd01vWV8yZWZCOGt0bEdnRUFkb2JXSTdrQjhyZFFHY2xuUXlocFlIMEtCMktob2xSd082SU5SbkJack5OTTVvZUFnWl85RmpLbDR2Zw?oc=5",
+   "medio": "Cadena SER",
+   "resumen": "",
+   "publicada": "2026-12-24T19:37+00:00",
+   "enlace_es_google": true,
+   "id": "210f858327a6",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · EuroCup"
+   ]
+  },
+  {
+   "titulo": "Pelotazo económico de la Euroliga: el mayor acuerdo comercial de su historia con 230 millones en cinco años",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUkV4bVpKdGFVSTVkRlJfV19YRHdLWWc3SldiWE96MnlSdVBVUEJJY092T184d3BsMktjY1FESl9QN1FlY1MxdVdadFE2bFd6LVdmSXZYZGJrZU1ObWRlTnJiTEVzREZrbDI5MkRUS0t6WFUyM2hPM0F3TGZMQlRzcF9NOUxkRUh5SzZzaVBBcG9oRUptT05KTklXZ2FrMGhfc3kyZUpUdU1CbEh5S0QxOWg2Ulo2YXF2OXR6eUwtNWrSAcYBQVVfeXFMTmFHSEtQa3dnLTdRZ3RhSzhvN3hfeXhseDFIRVRoWE5TckhOblhURWRPMUxWWVI3ZV9RcFVtN0ZxN2UzMlFFaWluU1BwY3h2eFdpRmdIdll0NlRoelVqbW56dkltUS1nTEpRSnBuMWtWYTRTcVE0ZUhhZWJ1elZkWDlFTUZoMzEzTUhObTNvbmZhOGtMalowZzZscE1YMDVxM1Rab2FycjdHZllld2lDUUxISFBvSHpGMWkyX1F0Q01DOWxSS2h3?oc=5",
+   "medio": "OkDiario",
+   "resumen": "",
+   "publicada": "2026-12-24T19:17+00:00",
+   "enlace_es_google": true,
+   "id": "fd532e47bf5d",
+   "etiquetas": [
+    "euroliga"
+   ],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Euroliga"
+   ]
+  },
+  {
+   "titulo": "La primera vuelta de la Euroliga confirma a Valencia Basket y complica a Real Madrid y Barça",
+   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb1dKdmF3dGwtamJSMGlqN29tZGxuZnNvZUlEVDJmbHRzY25BZjZSZ1p0ZWdWejNWcll1NFRxa0xtNFFpMU9Va2N3N2VKb1Jhd2pNNENYOUdzMEhURXVCWUJvTUEwMEJOTzhPcjk2cHVBT3drSENVdmlkUlBWQnJNcGVLdDJzeFdsVTl0LTEtaFk3dXItYWR4eWhoT0VXa25kcVdVc0NMZG9JMmYzZXE1c0FFWkt2LUdBU2VQWi1mSFY1Sm03TlFzU05XSXZRcnc4bFpPdlA1b3dNVUFWU3lGVHY0eFZ5OGc5NExjQw?oc=5",
+   "medio": "Europa Press",
+   "resumen": "",
+   "publicada": "2026-12-24T18:59+00:00",
+   "enlace_es_google": true,
+   "id": "7c415eb6e01c",
+   "etiquetas": [
+    "euroliga"
+   ],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Euroliga"
+   ]
+  },
+  {
+   "titulo": "¡Feliz Navidad y próspero año 2027!",
+   "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByZFVRdy1BRy1sZ0xYTjNFT2xSQTNiWERINDNRdkxzcnBlUE9Ybl8yYWdkcVZuM0NZMkJCejNHN0xDWDhzWGlEakRiU2VvYjVvVHJxbGdpSjRQd05EOGY0Y1dIellCZFoyTGszdW93RWw4emxYRmlKNEd5bndEUQ?oc=5",
+   "medio": "ACB",
+   "resumen": "",
+   "publicada": "2026-12-24T18:09+00:00",
+   "enlace_es_google": true,
+   "id": "916b1e3e46d3",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Liga Endesa"
+   ]
+  },
+  {
+   "titulo": "TV: El 2026 se despide con una apasionantes jornada final en Primera FEB, LF Endesa y LF Challenge",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPazltQ0lXaGstcDBDZnllUlJHX3djcF8teDZYczN1UU4wUk9mUnVtTlpmU0RTVnA2am93QnRmX3RhdjRGXzl0N1VUUVpCcUItWVhNeUlWTU5OWnJCX0hpaTh3SlNnR0NERUc1QXZHa2IxZmxTTUkwQ2NNNkM0R1dXcXNiQW1qQnVMSzQ4MDV3YkxsamlRa2R2MmZhLTYyeHlaZXpVWE1acjRWVS1lczRlN25NS2pnZjZULWF2ZW02R2ZPUG1Kdy1HZA?oc=5",
+   "medio": "Federación Española de Baloncesto",
+   "resumen": "",
+   "publicada": "2026-12-24T18:07+00:00",
+   "enlace_es_google": true,
+   "id": "fc7d9bc06ee1",
+   "etiquetas": [
+    "feb"
+   ],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Primera FEB"
+   ]
+  },
+  {
+   "titulo": "Calendario Liga Endesa 2026-27: Partidos, horarios y todas las jornadas de la temporada regular",
+   "enlace": "https://www.gigantes.com/liga-endesa/calendario-liga-endesa-2026-27-partidos-horarios-jornadas-temporada-regular/",
+   "medio": "Gigantes del Basket",
+   "resumen": "",
+   "publicada": "2026-12-24T17:53+00:00",
+   "enlace_es_google": false,
+   "id": "eb249b8f054e",
+   "etiquetas": [
+    "acb",
+    "ucam"
+   ],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Gigantes del Basket",
+    "Google Noticias · Liga Endesa",
+    "Google Noticias · UCAM Murcia CB"
+   ]
+  },
+  {
+   "titulo": "Luka Doncic sufre una lesión que genera alarma en los Lakers en plena temporada",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSERvdjNQU0loYkk0dmN6RDA2TnE5TF9zSmsyZE5feE5Ua2ljTUhaN0hGUG16QVlZWFZOdGZyMjhnelZ4LWdFY1FNVWFfWXF2ZjRDaThoOXdzM3BGMzdENkRNNmQyNWpBZnVWVXhwclIxczhwZEhQYlhtdTBmckpianZjQ19SMjdCRWo0eEU4TnlQRVBv?oc=5",
+   "medio": "Mate al Aro",
+   "resumen": "",
+   "publicada": "2026-12-24T17:48+00:00",
+   "enlace_es_google": true,
+   "id": "4ab05436642a",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Euroliga",
+    "Google Noticias · Liga Endesa mercado"
+   ]
+  },
+  {
+   "titulo": "Joel Soriano, con más de 14 puntos y siete rebotes, sostiene al Obradoiro en la ACB",
+   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX0ZBdTBqUENEOUQxZXhfWHpzWnNES2R6S1VOTzhBMk9McFVwUXZFVHRlQWd1a1h3bzI5VkxVemdabXJVaGxEREprdnhPNGcyZG1KVjF1T3UwQlZTbm9oWkpuMDlTLXlwSm9qQjc3TVNac1o5NkpJNUpDTmF3aDd4X0s3MU9xazJ1UnpnUGRpLWljYXZvTmpqV05lZy1qUQ?oc=5",
+   "medio": "Mate al Aro",
+   "resumen": "",
+   "publicada": "2026-12-24T17:48+00:00",
+   "enlace_es_google": true,
+   "id": "ca973a8a3ba0",
+   "etiquetas": [
+    "acb"
+   ],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Euroliga"
+   ]
+  },
+  {
+   "titulo": "Calendario Euroliga 2026-27: Partidos, horarios y todas las jornadas de la temporada regular",
+   "enlace": "https://www.gigantes.com/euroliga/calendario-euroliga-2026-27-partidos-horarios-jornadas/",
+   "medio": "Gigantes del Basket",
+   "resumen": "",
+   "publicada": "2026-12-24T16:58+00:00",
+   "enlace_es_google": false,
+   "id": "6397556531a4",
+   "etiquetas": [
+    "euroliga"
+   ],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Gigantes del Basket",
+    "Google Noticias · Liga Endesa"
+   ]
+  },
+  {
+   "titulo": "Leandro Bolmaro, ex del Barça: \"Fue un momento aterrador, pero afortunadamente estoy bien\"",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQXBhM1VJUXpQd3ZGbGsydi1WN01FdFoyNkQ1emJKNWo4eEhaUVVvblRjTVdaRE81UHZGQ3FZS1FEVDdvdWtvRk4xUW5kVE1Ka2FvOEJFM2syRWRRX3JxWlVvTm02eWMtSHJrV3hwUHJ4UWw3dUhpTEVQUXRSZkJVbXpLbkZWZE9idDhyZy0wWGhnbFBmX2lXcTJXUTlvOFRJR2ZBYUFDbTlZMDJ3LVhZTE9HZjB6TDlxOFFZQVNtQkoteDl5Wkh1ZTBsSnlnYUnSAdwBQVVfeXFMT1NPVG55V2J1clQybHVBMU03d1piVDZVWnRzTlFYT0ZMcnFzZGJmMTVnNVpXM1BVTGFPOUh5NEo4dmhSYlBaR25tN2RLM0FrVFRoRjNrOS1yazY2c2NjZkN5OS1nTmc4M0VsMXV1NTBXbmlLNDA3cUROTk5rd1FFREFNY291NG45QlM2dTQtOWd4ck9CaWJBa2w0eU11ZjZia1RmRjRVelJ2Z2pKUEx2S01NYnR5MkVKUG9PVlQzeFdPbk01WE1VaGZ3ZFJLaFl3WnkzZHVjaUhZLWI3Mg?oc=5",
+   "medio": "Mundo Deportivo",
+   "resumen": "",
+   "publicada": "2026-12-24T16:58+00:00",
+   "enlace_es_google": true,
+   "id": "e1dd8bb79ff2",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Euroliga"
+   ]
+  },
+  {
+   "titulo": "Leandro Bolmaro recibe el alta médica tras caer de cabeza en un partido de Euroliga: \"Fue un momento aterrador, pero estoy bien\"",
+   "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNdWdWeXpmNXZVS0JFZ1JtdzlnNXhxanBKaDJZYjd4NGRUMVR0VHduN2djclctUEJlSFlUZ1RFYXZiY3FMamxQam1Ld3FZLUR1SGtTOW43WThnM05wUGtYZm40Ui1PbGx6bWZYSDRaeW5rRTJnZGRYSEQxSkROZ2Z3dWZqZHFYNmdSeDdYLVJ2WWdWZEI1b2lQZmhoQ3B4bGk3Qy0wQ1NwNC02ZDZNQ3RIRmF0c1VjTDQzNUhpN2dJVUtKb0lzSlZJejBsYjV3dXFKeEN5VUhqckcyMTAtdUtsUFY0a1JZbnVDbFRjRFc4N294WlJpWHJ5c0NXaUMzVWlYQmc?oc=5",
+   "medio": "20 Minutos",
+   "resumen": "",
+   "publicada": "2026-12-24T16:55+00:00",
+   "enlace_es_google": true,
+   "id": "2c61e91c23dd",
+   "etiquetas": [
+    "euroliga"
+   ],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Euroliga"
+   ]
+  },
+  {
+   "titulo": "Real Madrid confirmó la gravedad de la lesión de Facundo Campazzo: cuándo podrá volver a jugar",
+   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcG1fSDUxQlhqWGpta3pzQUhoTkl6SkxGbm13Slpfb1Z4LVZ5TEVGeV9MWFlkVU1XQWUycUNUdDlnZnBmdWtLQXJJTGgyeDhDVl9LSTR3QnRZdXZTRDFDb01VMEhzQkdrTmtSOVJldHVkVzNxc20wM0ZZR0FKTUYxTUdLYVFkWjlIS2hpdEFxM2Y3R1lWTzhJajlqMUtvSG1hZW1qZ1h0UDFNcHZXT0NPbnZFWlh3Qk5DMEZYNlNnb2ZIamJCYng1cTh3LTF5amkyNm9LMFVGWmxhWHhyTnFwctIB6AFBVV95cUxOUDV0VnA5MTM3R3F1czg2ekY3bU1SYl9qSVgwWGotbE85UnItSEljLXVuTFJuNUVoaGlYTzM2MzJ5eU5rZmhSYXFPOTE3Q2o0MWxvMTNKTXZfLUxmdHpJSDc4V2hwS21adUNNbTZRbDZxNV9PS2FCTnNvYnY4eVpqclo5cnE0enZuTnB5aWdjVk4xeFJYMmR5MEkwQUtfdXdEV1VjbW4td1NOeFJpbzBJdTBIYlVrZDhIQURacDNBM2ZoYUpsQUVsNlRsTWhxSnh5WFVPVW56cFdlMkdwcEp6NF81d0E0WTVa?oc=5",
+   "medio": "Diario Río Negro",
+   "resumen": "",
+   "publicada": "2026-12-24T16:47+00:00",
+   "enlace_es_google": true,
+   "id": "939130556f4c",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Liga Endesa mercado"
+   ]
+  },
+  {
+   "titulo": "Real Madrid de baloncesto: próximo partido, resultados, lesiones y noticias",
+   "enlace": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUa3dhVTVoZng1SjVPN1ZnaURMZnRBUm10MXRGYVJXYklURHVsQ1NTTGc0ZVdBYWIzeFlLYTA4T1JBdVFEQ1J6cVU5bVVMTzhXV05QWDZZTVR2NFdyVVE?oc=5",
+   "medio": "Solobasket",
+   "resumen": "",
+   "publicada": "2026-12-24T16:46+00:00",
+   "enlace_es_google": true,
+   "id": "1b13fa05393b",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Euroliga",
+    "Google Noticias · Liga Endesa"
+   ]
+  },
+  {
+   "titulo": "Campazzo sufre una fractura en la décima costilla izquierda",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY0ZIVXZVU1ptdEpTU05IVE1kRW1Gb29xTG90R0RlWDN0bVdkanpLYWtWOWhnOHduSXJrbDVLWDBtenpVckpINUNKVldmT2xEMGpIdlA0cEc3Uk8wT0w2cVJFTWRzX0xiMDFKMWZ4WEtnV3FFYWJKV0NmYUNNb1ZLTVVWNGREMGtxdUtET2EwRk5jYzZSWUhuNVJ6YV9DYldvdEVjclNFZ1ZieVlzSkhub1E4Y9IBxwFBVV95cUxPTFdydzFjWmtsRTRZdkcwazlReU16QmxfTm1lWGtVdkZDbDRoazgwZnBMVXlxdHRlOGZldDhyTlR1bUxjN3RTWWZzcXJtMW1ja2dMYlQ5eXhjT2VOMXRSdHBTZmlORUxNbWs0NExPb1htSy1ZWVBmNWJqWEV0VEZWV2FsYnBfTk9ZSVBmXzBsOTFicHd2X3J2T2x4UEJmNWYxcXZWWW81QklOdTRfNGhhUEY1RDJfS3I2ZVFvTlhLSk0xeDZQN2RJ?oc=5",
+   "medio": "Cadena SER",
+   "resumen": "",
+   "publicada": "2026-12-24T16:43+00:00",
+   "enlace_es_google": true,
+   "id": "d82a4038547d",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Euroliga"
+   ]
+  },
+  {
+   "titulo": "Dónde ver NBA en España en TV y streaming: Precios, horarios y partidos de Prime Video y DAZN",
+   "enlace": "https://www.gigantes.com/nba/donde-ver-nba-espana-tv-streaming-prime-video-dazn/",
+   "medio": "Gigantes del Basket",
+   "resumen": "Actualizado el 24/12/2026: dónde ver la NBA en España en Prime Video y DAZN, con los partidos de Navidad del 25 de diciembre en DAZN y el Oklahoma City Thunder-Houston Rockets del domingo 27 en Prime Video. La entrada Dónde ver NBA en España en TV y streaming: Precios, horarios y partidos de Prime V",
+   "publicada": "2026-12-24T16:43+00:00",
+   "enlace_es_google": false,
+   "id": "029ed1195a98",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Gigantes del Basket"
+   ]
+  },
+  {
+   "titulo": "Dónde ver Euroliga en TV y streaming online en la temporada 2026-27: Horarios, partidos y canales",
+   "enlace": "https://www.gigantes.com/euroliga/donde-ver-euroliga-tv-streaming-online-horarios-partidos/",
+   "medio": "Gigantes del Basket",
+   "resumen": "Actualizado el 24/12/2026: dónde ver la Euroliga en Movistar Plus+ en la jornada 20, el martes 29 y el miércoles 30 de diciembre, con Baskonia-Valencia, Real Madrid-Dubai y Efes-Barça. La entrada Dónde ver Euroliga en TV y streaming online en la temporada 2026-27: Horarios, partidos y canales se pub",
+   "publicada": "2026-12-24T16:42+00:00",
+   "enlace_es_google": false,
+   "id": "732ab7e4ce5b",
+   "etiquetas": [
+    "euroliga"
+   ],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Gigantes del Basket"
+   ]
+  },
+  {
+   "titulo": "Cuándo juega el Real Madrid de baloncesto el domingo 27: hora y TV vs Barça",
+   "enlace": "https://www.gigantes.com/euroliga/cuando-juega-real-madrid/",
+   "medio": "Gigantes del Basket",
+   "resumen": "Actualizado el 24/12/2026: el próximo partido del Real Madrid es el Clásico contra el Barça el domingo 27 de diciembre a las 21:00h en el Palau Blaugrana, por DAZN. La entrada Cuándo juega el Real Madrid de baloncesto el domingo 27: hora y TV vs Barça se publicó primero en Gigantes del Basket .",
+   "publicada": "2026-12-24T16:41+00:00",
+   "enlace_es_google": false,
+   "id": "e6e06c7c4e48",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Gigantes del Basket"
+   ]
+  },
+  {
+   "titulo": "La pelea por la Copa del Rey: Así está la situación a 4 jornadas del corte",
+   "enlace": "https://www.gigantes.com/liga-endesa/cuentas-copa-rey-2027-liga-endesa/",
+   "medio": "Gigantes del Basket",
+   "resumen": "Actualizado el 24/12/2026: cuentas de la Copa del Rey 2027 tras la jornada 13 de Liga Endesa, a 4 jornadas del corte, con la jornada 14 el domingo 27 de diciembre y el Clásico Barça-Real Madrid. La entrada La pelea por la Copa del Rey: Así está la situación a 4 jornadas del corte se publicó primero ",
+   "publicada": "2026-12-24T16:40+00:00",
+   "enlace_es_google": false,
+   "id": "5ca0d01f1604",
+   "etiquetas": [
+    "acb"
+   ],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Gigantes del Basket"
+   ]
+  },
+  {
+   "titulo": "Bria Hartley llega al Casademont Zaragoza con una pista clara: 16 puntos en EuroCup",
+   "enlace": "https://www.solobasket.com/liga-endesa-femenina/bria-hartley-fichaje-casademont-zaragoza-eurocup",
+   "medio": "Solobasket",
+   "resumen": "",
+   "publicada": "2026-12-24T16:38+00:00",
+   "enlace_es_google": false,
+   "id": "ba01e805d207",
+   "etiquetas": [
+    "eurocup"
+   ],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · EuroCup",
+    "Google Noticias · Liga Endesa",
+    "Google Noticias · Liga Endesa mercado",
+    "Solobasket"
+   ]
+  },
+  {
+   "titulo": "La Euroliga firma el mayor contrato comercial de la historia en Grecia por 230 millones € - EFE Sport business",
+   "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBKWVN3M3J6U2RuVGQwRW9pbzNNSFB5SFA2bkJwOEFRcndtOG8zbWRFUnluMVFrOUFndVdv?oc=5",
+   "medio": "Howl.link",
+   "resumen": "",
+   "publicada": "2026-12-24T16:18+00:00",
+   "enlace_es_google": true,
+   "id": "d1e09298c66f",
+   "etiquetas": [
+    "euroliga"
+   ],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Euroliga"
+   ]
+  },
+  {
+   "titulo": "NBA Navidad 2026: horarios, dónde ver y los cinco partidos",
+   "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PRUlCWll6YjBLZnQ5UWlwYUhLTHJ5MjNNWTQ2UEhUeHJJdm9aak9HbGZHSkdPUFRoZXRDTTBGZmU4YUhBdFJDeUM3S0h4eFJsSGlKZE44cU5SSUpqTlpzRWhZZkQtZHlXUzN3YkZRWG90YllqeUxPZGtkdw?oc=5",
+   "medio": "piratasdelbasket",
+   "resumen": "",
+   "publicada": "2026-12-24T16:01+00:00",
+   "enlace_es_google": true,
+   "id": "feccacb4e169",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Primera FEB"
+   ]
+  },
+  {
+   "titulo": "Campazzo se rompe una costilla dos días después de su expulsión en Bolonia: el Real Madrid llega al Clásico con cinco bajas y el 13-0 en juego",
+   "enlace": "https://www.solobasket.com/liga-endesa/campazzo-fractura-costilla-clasico-real-madrid-bajas",
+   "medio": "Solobasket",
+   "resumen": "",
+   "publicada": "2026-12-24T15:52+00:00",
+   "enlace_es_google": false,
+   "id": "6f879a3fc63b",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Euroliga",
+    "Google Noticias · Liga Endesa",
+    "Google Noticias · Liga Endesa mercado",
+    "Solobasket"
+   ]
+  },
+  {
+   "titulo": "Real Madrid: Facundo Campazzo se pierde el Clásico ante el Barça",
+   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbW5XMUFyNXJObS1pZXNoNzgyaXFLNkZIVzAtMlRHcGhYQWRhZEVVZTRBYXo5R1c3TS13RmdGSFBfUGVyMnB2NlJzVWQwZmdxQUVlS3lCWklIM2JtbXBmbFNuZmc1akxXMzVaNnBTVmd6bmxoeVl5MmtmSm9lWV9qRUhtN3QzdDRQampYckFPVDZ1Mjh5Zmh0WjNnQWNBdUxyaDZuS1JnaVROT2tzQld2V2lPMEx1QTZjREVMNjNBMFhtM1hHQ2lqT2hDTHVZRVM4V1HSAdcBQVVfeXFMTlhhQ1RfRGpDMVlDUW1RQ3FxdmhTS2hkaTVmTEM3dnZxdWMzVWxwbXNVLURHN0R4YUVGRnNzTjJLZmZaY0JUbHlfVEdsM0k2Z1BBdzdIc0F5X0FBMnZOakZmOXRFVUhPODcwMmMxX0FxWEVJa3QzMzN2ZHhITDV1WDZ2aW5USWRGdWhxMERmdlR3V2dSWlFNRjVsVHA0MXg3TW8yR1A3Njk5aDBoQnozMVVjaFdnQThRblE1YTJYMWt2VDgzWVVTdkVTNHp0azJ3Z0pEa0Z3RGc?oc=5",
+   "medio": "Meridiano.net",
+   "resumen": "",
+   "publicada": "2026-12-24T15:51+00:00",
+   "enlace_es_google": true,
+   "id": "f46630b02d7e",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Liga Endesa mercado"
+   ]
+  },
+  {
+   "titulo": "Bruno Savignani regresa a Sevilla al frente del principal aspirante al ascenso",
+   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVF8wVG5ET3h4WDFTSHVkeklkcktyVDdvUjZHVi1LZWNlVmpyVm9VM0ZUZi1RbWZWWlFkNVlseWg2MEdiNGlBZHRVbmxkclZOLXdSbXl3S0d2X01oS3BIaFFNTExlV25Od1JfQnNoSHp0YkswLUZUZW8xbXRnTEd3S0hzbDJ1bkVsNHN3SFNpc29SUEpRcnk0S0FLRWxmbW4yWFo4aUJRdmJmcUVfS2ZqRTN6S2xOcUpnZHVv?oc=5",
+   "medio": "Muchodeporte",
+   "resumen": "",
+   "publicada": "2026-12-24T15:37+00:00",
+   "enlace_es_google": true,
+   "id": "ab6db4bf80e8",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Primera FEB"
+   ]
+  },
+  {
+   "titulo": "Facundo Campazzo sufrió una fractura en una costilla y se perderá el clásico ante Barcelona",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU1dtTDExWUlxRHoybmxKUy1sRVlSblBBN1pJcTEzV1U1Uzd5VFVaRVlSWjVnZXQweGhjU0o5RmxlUUMtdlFlYWRqNTZhaFpubDBxUEc4dHBIMGh1QkNVSDMyMEhUVDdIaXp2T21wZXpZSW9DVGNLTGN1bktoeEd2VGxUbnRoZjBvOFRLVGJZeHRQcERQRFJEbkZVX3lla0RJMzY4QjVZMXdEd0ttemZ1QlVpVXp5YUo5by1qOGVEX0NHWW54NGZWYXV1UkY5WXQ3aGl1U1F2eUE?oc=5",
+   "medio": "Diario de Cuyo",
+   "resumen": "",
+   "publicada": "2026-12-24T15:19+00:00",
+   "enlace_es_google": true,
+   "id": "41102a6ef14d",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Liga Endesa mercado"
+   ]
+  },
+  {
+   "titulo": "El Real Madrid pierde a Campazzo para el Clásico",
+   "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HanFaREZWbGJMaERtVHZULUVnQ19zZ3ZtUjVfSktyNGc2c1JVNlRwRTJJRGRHWGpxcFU1d21Zc1VacXZOak5YQW8tQV9DVnFBUHp1eDZLTVVkRGhiVnM0elZ3b2ItZFJpMktaQmt1bw?oc=5",
+   "medio": "BeritaJejaring.co.id",
+   "resumen": "",
+   "publicada": "2026-12-24T15:08+00:00",
+   "enlace_es_google": true,
+   "id": "4153c073b71e",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Liga Endesa mercado"
+   ]
+  },
+  {
+   "titulo": "Euroliga a mitad de camino: el +94 que distingue al Real Madrid en un empate a cinco",
+   "enlace": "https://www.solobasket.com/euroliga/euroliga-primera-vuelta-real-madrid-empate-cinco-equipos",
+   "medio": "Solobasket",
+   "resumen": "",
+   "publicada": "2026-12-24T15:06+00:00",
+   "enlace_es_google": false,
+   "id": "19082c8f043f",
+   "etiquetas": [
+    "euroliga"
+   ],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Euroliga",
+    "Solobasket"
+   ]
+  },
+  {
+   "titulo": "Bria Hartley ficha por el Casademont Zaragoza y llega con 16 puntos en EuroCup",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOVJ3d1lCaHhub2VuR0ljZkF2dHA1LWMxY05OQ1hiT1ZraUlhaG1nWmctbWlyWG5CdE4xQjk1SDNmcU1UQVhoZ3JuczdCNkNaV0JHYVVmMUd4RVZCRERZRHVVV1c1azJ5bkV0NWNhYTc0SF9VZzNhbmt3NFcwcDFxaU1aNWdlbTJ5ZGZ2VlRrNldjX1NEVi1yc0ZKRHhUUmJL?oc=5",
+   "medio": "Mate al Aro",
+   "resumen": "",
+   "publicada": "2026-12-24T14:48+00:00",
+   "enlace_es_google": true,
+   "id": "218642d46bef",
+   "etiquetas": [
+    "eurocup"
+   ],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Euroliga"
+   ]
+  },
   {
    "titulo": "Facundo Campazzo se fracturó una costilla y será baja para el Real Madrid en la Euroliga",
    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZHBlZ1lZU1BBT1NHcHloSGxxQUZfNnlMenVwY3h1dlllbl8zZVg1Qm5mYTJYOVJvb0tPM2c3VmQxbTZsWVBQSTlJaVZLRkE2blFuR3ZpODRiMlFBbWt5T1VNek5aTlJMX1BzcGpWa24zSWdLTVRkdk04SHZkaWNYLTh1QWo1YXpIOThzR0dCaUxObUF5MlZBLUZmcEluT2FtWGlEQlEwd2lJMkdNdU94TUt6Ym9IN2JURlVpb1FYSV80Z3Y0V1lpWTBTY3JCanlEOGFWY0RGMEpwNU45dzd2bGJn0gHnAUFVX3lxTFBwNlZqRGlBaFgwLVpuVDA3eDRmWGQwU2lwdm1ndjh1YzdBbnVpd01HZnVyYnhZYk1zZC1sR0tPRzF1RXpJTTdEU0JfRkpLTUk0T3NfZnNkREFnSnc3aDNFbXVxMDVwbEVFVy1oRUkyaHFXaTdPNExkeU42VVRXdEdsR08tUW05bnUtY1o1dDliWnpnbWlLZVBLQThYQU00Z1dpVTY3MUZwa0xiakRvTXcyR3ZJVFFSanV0M3JWNWJmM1lfV25ZVTFvV05pdDlzUm5fTUdQRk5kR29GNV80NTdLdENablQtNA?oc=5",
@@ -38,6 +497,34 @@
     "Google Noticias · EuroCup",
     "Google Noticias · Euroliga",
     "Google Noticias · Liga Endesa"
+   ]
+  },
+  {
+   "titulo": "Vídeos y noticias de Josh Asselin",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcU95ZU5vUTczeVJQb2QxT085WXJuZ3IzdTRXcmhabmFOX1hzckFNZ01HTGZmd0JsSzI4TjlDV09mMVVVOUE5T3NGX2ZpdU4yMWxJR2dVa21Ydzl4alR4cjlMU3lxRWh2dXJzb1QtVnVjSVY4TVhqTlRNcWVObTB2MDNYc2Q0WlFFWjc4OHJ2Nk9HZHBIZGl3bGJZbzIzazg?oc=5",
+   "medio": "ACB",
+   "resumen": "",
+   "publicada": "2026-12-24T14:30+00:00",
+   "enlace_es_google": true,
+   "id": "2491b7218df6",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Liga Endesa"
+   ]
+  },
+  {
+   "titulo": "Facundo Campazzo sufrió una fractura en una de sus costillas y se perderá el clásico frente al Barcelona",
+   "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWTdGbVdBWWd0TEtMWmpMRVlxZGI5bXRXNXg0TDlPbE9nd2RDVTBySGZpaWgyWWxTby0zMzgyR0FKTmR4Q1FRa2Rpc2pYb2c5RVJ0dlpNV01aSUJqb1FjOUNoXzdoQmhBclBLcGtNOF9PRVhLWmxYVHp2NkFVMlUzYlRUcWN5V29VLVJCWTA2dEZaN2ltNHpBZHpsMWtoZVNGaUxaM2tKRG1RMzlLMHMzWjY1Uktvb3JGQWNZaWRTYXh3YmlYaHhlV1F5YlpWcWc4ZDc5N3BEcm5vY2ZpWlpjUjQxaXVGQkdHaEHSAf4BQVVfeXFMUE5wbFZpY2Q1LWJ4LXpZai1jNENOeC1xVVN5Q1V6cVdVb0xRWlRrVmJyT2p6VlVGR1U0V3dlcklqWDZGMDdRY3gtTmNoZ0J6VFpfWFNwN25paENUNldoX21HRDJodXBGWW04b0dsdFl0NFVFQTU5TGsxNENtRDMxbnJGRmNwN0tZOEJ2NzZvYVkyRENwZjVBbmxuQ0lISnkwTHB2czNNMXYxYkxhajJNZDlGVnpycXZDRmtIVndDVFNFczVJSzhodzU1QndUSGtHYzI1UGcteGFQb3F0Q1REeC0yZjJyOFRkcWFNMFF3cU1qLVgyR2M5U095ZnBsZUE?oc=5",
+   "medio": "TN",
+   "resumen": "",
+   "publicada": "2026-12-24T14:21+00:00",
+   "enlace_es_google": true,
+   "id": "911edf822dfe",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Liga Endesa mercado"
    ]
   },
   {
@@ -81,6 +568,39 @@
    "detectada": "2026-12-24T15:06+00:00",
    "vias": [
     "Google Noticias · Primera FEB"
+   ]
+  },
+  {
+   "titulo": "Nick Smith Jr. suena en la Euroliga con poco tiempo de juego en el Real Madrid",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTEJycVBaMjVLMVphcHlHZF90WWZWZWxjS05NX25wNUxpdjJXWVY0WHZQTlRzNlQ0WUdyX0M4V0RjOVVIV19KTmxTMHhsZVdncnBJWXRId1FQeFhKNjFsZ0hQWC0ydnhvMHNmdko3Q0MxV1UtZnAwSmZjSlZSS2ZFNGFhNFY5aTZ3N0R4dkVnNjhzcVZNLTZRdWs1NHMzZWFzY2pwUFlvNkRMUnNWUGVtbGFlSlVUTER2UVlmbQ?oc=5",
+   "medio": "Mate al Aro",
+   "resumen": "",
+   "publicada": "2026-12-24T13:52+00:00",
+   "enlace_es_google": true,
+   "id": "07b14a9d8fa1",
+   "etiquetas": [
+    "euroliga",
+    "posible_rumor"
+   ],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Euroliga"
+   ]
+  },
+  {
+   "titulo": "SKAI Media Group se hace con los derechos de la Euroliga en Grecia por más de 230 millones",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOelVZYXFheGFmakFtNXYwUTg2WjhqRWF1NnRjeE05cHJEdWROUFRCUXF0ZGo1dlIxM1l2S183MkJBSUdSa1pmNC1wT3NMaG9LOXhjWDJZTml1ZUFGdEZGUmxyUlBYbnFwajRDQmE5WlZGQkhPeHhHaW9jUm9jX3Z6WHo3cDQ1VUtHcWdmM19nOHBFY1A1clRDakVvZ1RMcHE1d1FfYndEZ0VWWjJPS1RvUXRsRQ?oc=5",
+   "medio": "Mate al Aro",
+   "resumen": "",
+   "publicada": "2026-12-24T13:48+00:00",
+   "enlace_es_google": true,
+   "id": "5d144006902c",
+   "etiquetas": [
+    "euroliga"
+   ],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Euroliga"
    ]
   },
   {
@@ -243,7 +763,23 @@
    "etiquetas": [],
    "detectada": "2026-12-24T15:06+00:00",
    "vias": [
-    "Google Noticias · Liga Endesa"
+    "Google Noticias · Euroliga",
+    "Google Noticias · Liga Endesa",
+    "Google Noticias · Liga Endesa mercado"
+   ]
+  },
+  {
+   "titulo": "El Baskonia, aferrado a una hazaña: 14 victorias en 19 jornadas",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeUJoRUEyNjk1c0ZZRWV4VVJpZmVLUTM3VUJFdm8xNWhScXkyY3ExRGQySU9pNHB2WDlBWk9CNWpLQlhfZ0V6YUtPenlET2JUYzhPbUJZcHoyb0RPaWM4bk82blNXa1RFX1NVUUVHSTRsUkJiaGtiaHN0bW9EN2tCR2RUWUJRNWJTYm5PUGRNc3VNN3JJaTZ5eWFYWGlCMkl6eTQtd3R0MGhkX3hrTW05OHVtZkZHcGx6SGhVStIBwgFBVV95cUxNUUtsT2xmWEVqaVJSbkx6NUlOX25wMnNJX3lQelZsdDZfZDFNTFUxcUFrRHdqSmpKaGJBTndEVmFhbElVZV8wRFptZUxwd29OVkNmSU1GTmZkSkhWRHRQWVhZckU3OUpieGx6VjY4TDJ5cmJxQi0xVkg2SjdIc2FwLXJsMkR1a29fMmxUemJfSGgzMDhMb3VqblJBMWlFRHU1QWsweE1FaVNTNXF0ME1QOEw1OERoVDZib3FGVFJxaTlFUQ?oc=5",
+   "medio": "El Correo",
+   "resumen": "",
+   "publicada": "2026-12-24T13:01+00:00",
+   "enlace_es_google": true,
+   "id": "ab2959f31171",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Euroliga"
    ]
   },
   {
@@ -258,6 +794,20 @@
    "detectada": "2026-12-24T15:06+00:00",
    "vias": [
     "Google Noticias · Liga Endesa"
+   ]
+  },
+  {
+   "titulo": "Campazzo sufre una fractura de una costilla",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbThQcEp4b19xT2g2aDVTaWpSdVcwZ0R6NnJ1OFV0QXNQbkhMSFZrSlQ0QUtjQ2dSSWwzdExhSUd3N0w4cVliZnNJOVMxTXc4WDFURERvd04tM1F0M3JsMzEzRm5fVTRDNExRWjdtRjFWNmd5MnZOa2RrTEpWM3U4SXdNQm5sZTNUazY3Q2V1WjlpTVlwTUlqVUdQTjFqajBoSC1hdUZtbWROTWQ0UEQxdmpfQQ?oc=5",
+   "medio": "Europa Press",
+   "resumen": "",
+   "publicada": "2026-12-24T12:47+00:00",
+   "enlace_es_google": true,
+   "id": "1b4506c41b54",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Liga Endesa mercado"
    ]
   },
   {
@@ -337,6 +887,23 @@
    ]
   },
   {
+   "titulo": "Sito Alonso llega a 350 partidos en Murcia con 190 victorias al frente de un equipo antes perdedor",
+   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ3VVU1VVN1ViMEpweDhHOFJEd3pVMDBaODlKSGtHeW1tbUx2amRKWlp5WmxXWm1CeGw2VTg3a1VoYjQ5ZmpncE5tNHU4enZoMm1IaHh3ZGVpczdVZk1EeGxPbnNUZTdMaW1OZl9XWU9iT1RSYjFnbmstaHRYeTJrcDV6T2Zod1EteE8ySFREVkx4QmpuZFFkRkZRVWx0NkhvWG5pVGx5YWlBS2NnTloybm84U0pTdDFGOFRkc3RoOEw4bDROR1BKLWxBY1cyQl80Ul9kUFJIY3dScmVtLVM4RVdB?oc=5",
+   "medio": "Murcia Plaza",
+   "resumen": "",
+   "publicada": "2026-12-24T12:24+00:00",
+   "enlace_es_google": true,
+   "id": "ad7ca1be4f38",
+   "etiquetas": [
+    "ucam"
+   ],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · UCAM CB",
+    "Google Noticias · UCAM Murcia CB"
+   ]
+  },
+  {
    "titulo": "Sito Alonso llega a 350 partidos en Murcia con 190 victorias en un equipo que antes era perdedor",
    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ3VVU1VVN1ViMEpweDhHOFJEd3pVMDBaODlKSGtHeW1tbUx2amRKWlp5WmxXWm1CeGw2VTg3a1VoYjQ5ZmpncE5tNHU4enZoMm1IaHh3ZGVpczdVZk1EeGxPbnNUZTdMaW1OZl9XWU9iT1RSYjFnbmstaHRYeTJrcDV6T2Zod1EteE8ySFREVkx4QmpuZFFkRkZRVWx0NkhvWG5pVGx5YWlBS2NnTloybm84U0pTdDFGOFRkc3RoOEw4bDROR1BKLWxBY1cyQl80Ul9kUFJIY3dScmVtLVM4RVdB?oc=5",
    "medio": "Murcia Plaza",
@@ -395,6 +962,20 @@
     "euroliga"
    ],
    "detectada": "2026-12-24T15:06+00:00",
+   "vias": [
+    "Google Noticias · Euroliga"
+   ]
+  },
+  {
+   "titulo": "LeBron James seguirá con Nike a pesar de la ruptura de Durant",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYzNlTk5aaWprWUJnbHRzeUJ0LWtHMnBfRFRGbHd1WmRuRmswQ19memcxOGo5VWdkam5XaFZvSXl5eHBtWGZURElCMWkyRW9jQ1IyM25JWjJoNVZvcTgwQzBIMkFsMDNTc0dzSHU2WWxmVWJWdlA3OUZjYVhETnFSNU5QOUduY0pXV0RfMnFvNWNQS0ZDY05OT1VnMjBTRW9C0gGgAUFVX3lxTE84X2NBUTUzNHUzdkt0T29pZWNaZlhueWF2a0szYkN5bldNS0hsSVBfZjRpbkNxeUtBNzY2SW1NNFU5cXZzU2ZjeEN6dkdvY2dObGk0ZU15dkZoSENqUGRBX1RTeWhmbG9PUjdRNFFoT3RFbTRLXzVTZ000MjNQODdmLVJiZUN3M3lVVkhzVGIwQ2lrS3RBM0FudDlISVJpYVQ?oc=5",
+   "medio": "MARCA",
+   "resumen": "",
+   "publicada": "2026-12-24T12:16+00:00",
+   "enlace_es_google": true,
+   "id": "821d637f6f43",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
    "vias": [
     "Google Noticias · Euroliga"
    ]
@@ -677,12 +1258,15 @@
    "publicada": "2026-12-24T10:59+00:00",
    "enlace_es_google": true,
    "id": "7f931b671814",
-   "etiquetas": [],
+   "etiquetas": [
+    "ucam"
+   ],
    "detectada": "2026-12-24T15:06+00:00",
    "vias": [
     "Google Noticias · EuroCup",
     "Google Noticias · Liga Endesa mercado",
-    "Google Noticias · Primera FEB"
+    "Google Noticias · Primera FEB",
+    "Google Noticias · UCAM Murcia CB"
    ]
   },
   {
@@ -789,6 +1373,22 @@
     "euroliga"
    ],
    "detectada": "2026-12-24T15:06+00:00",
+   "vias": [
+    "Google Noticias · Euroliga"
+   ]
+  },
+  {
+   "titulo": "La Euroliga triplica el valor de sus derechos de TV en Grecia: SKAI pagará 48 millones al año",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVjZIQkdEbG9iZ08zc0lDNHZlTldlNkwySXJGbXQ4bHJ2NGpfNXZIY1N4dWV0OGtFVVl3eXFSdzBqUk45dFdPNUx5MG1LSEtuVWdMNVVra1JQSVN1bHJkUnJxN0ZwRHhaWmpYVU1FYzlvQWNaRGE4S011S2YxNkNBRERkUTh5SkRnLUZXOGFpOXBEWnAwYXpHMEFnTnlyMFlPYUhoYmEtZVl2bGR5WlY3UWF6NDFMbXNEcy1Rc0h3SjNWd9IBxwFBVV95cUxNUnhsVjJHRl9obEt1MzlaLUU2NEktc2pnRV9hR2tEZkZUMGdHZFdGeEVIR2dEcFNIS2lQS3pvZXlnTHJnLUh0NUl0dEF3bWRIdmNXS3VmcEpuSVJwSWN4NU52NlFCa2c4S1MzcC12Yk9pTGFGbktrcjR6MmNZZGl6UDRvQU94Rjd1NlFMZlI1dElOMWZkY3Y2aEZ5NzJHVVlhZFhlMDR5OF9HbE9rRFpWQlczTjJwR3I2U3NmTktfY1NlNDFiLUlJ?oc=5",
+   "medio": "2Playbook",
+   "resumen": "",
+   "publicada": "2026-12-24T10:30+00:00",
+   "enlace_es_google": true,
+   "id": "99cc9f5d5cfc",
+   "etiquetas": [
+    "euroliga"
+   ],
+   "detectada": "2026-12-24T20:35+00:00",
    "vias": [
     "Google Noticias · Euroliga"
    ]
@@ -1169,6 +1769,7 @@
    ],
    "detectada": "2026-12-24T15:06+00:00",
    "vias": [
+    "Google Noticias · Euroliga",
     "Google Noticias · Liga Endesa",
     "Solobasket"
    ]
@@ -1595,6 +2196,22 @@
    ]
   },
   {
+   "titulo": "Trayectoria Jorge Garbajosa | Jugador acb | acb.com",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT240cXB4MDhDTWF6Rk1ZQnp2N3NRWnV0dER5Um1xSVkzLUZQR0pNeXBQczJRWm5aWkdNT21iSTZKZUtEcEZ5RFJMTXF2ek1LaFh1dlA2M1BpQVk1ZVhTQ2NhM290X01RNmlieUttcng0N2RaRzNCUUI1eXRickI4RFNHRzdvUHJDR0NsTHlZQXEzUVozNzlmam9PRGRDODFRdFNzVjRWaTVCbjc0TGxWSjdXUnFhQVFxLW85VHRn?oc=5",
+   "medio": "ACB",
+   "resumen": "",
+   "publicada": "2026-12-24T05:15+00:00",
+   "enlace_es_google": true,
+   "id": "189efc00f3ab",
+   "etiquetas": [
+    "acb"
+   ],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Liga Endesa"
+   ]
+  },
+  {
    "titulo": "Xavi Albert iguala el 13-6 de Pedro Martínez: los triples de Cárdenas y Saint-Supéry que salvaron en Kaunas una ventaja de 17 puntos",
    "enlace": "https://www.solobasket.com/euroliga/valencia-basket-zalgiris-albert-iguala-13-6-pedro-martinez",
    "medio": "Solobasket",
@@ -1625,7 +2242,8 @@
    ],
    "detectada": "2026-12-24T07:31+00:00",
    "vias": [
-    "Google Noticias · Jaime Nadal"
+    "Google Noticias · Jaime Nadal",
+    "Google Noticias · UCAM CB"
    ]
   },
   {
@@ -1719,6 +2337,36 @@
    ]
   },
   {
+   "titulo": "Estad. Avanzada Joaquín Arcega",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOHhCdFdFLTNPdVNpb19JZDlsWDN6djFnS0Q3ak9rLU5qWnVVYTFvMXJxVGk1TnJDa0hJYVJsT1hibTBWcDU4X2F1OVNwdVI1ZDB4anRuTkNKalM5dWlJX2ZzSGE5WnIyNGJkRGpWOHZxZk5VUmZ2dkU4RmNqdkhYbkhzeGI5LXMzZG5SalZFV2tqdXdsc1NCM29ZaXpDWnhCZ0VUV3VIbldOMkVUZnJvYVNpWDBUdHpYTDZpNFBZOXdUWjBVMUttcXE2WQ?oc=5",
+   "medio": "ACB",
+   "resumen": "",
+   "publicada": "2026-12-24T04:02+00:00",
+   "enlace_es_google": true,
+   "id": "fb13b9310217",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Liga Endesa"
+   ]
+  },
+  {
+   "titulo": "Trayectoria Juanan Morales | Jugador acb | acb.com",
+   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdzVhd3dvRF9wQmNTRXp0cnYxTWFyUGh0dWstLTNXbXMwN1YyMUJLQTY4ZU1jYlN4d3gtZzk0d21rWDRlcnhZODBiWkhRSjhSR1g3V0c3NEVHeE45emxiRHE1WUVIWEZRRGM0Y0h3SDlhT0xpUkVycV8yN3hXR0FMU3I5Q0R2RGdo?oc=5",
+   "medio": "ACB",
+   "resumen": "",
+   "publicada": "2026-12-24T04:01+00:00",
+   "enlace_es_google": true,
+   "id": "b1a901c1e67b",
+   "etiquetas": [
+    "acb"
+   ],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Liga Endesa"
+   ]
+  },
+  {
    "titulo": "Aday Mara firma su récord en la NBA con 25 puntos y cero pérdidas, 24 horas después de perder seis balones",
    "enlace": "https://www.solobasket.com/nba/aday-mara-record-25-puntos-thunder-pelicans",
    "medio": "Solobasket",
@@ -1731,6 +2379,20 @@
    "vias": [
     "Google Noticias · Euroliga",
     "Solobasket"
+   ]
+  },
+  {
+   "titulo": "Vídeos y noticias de Joaquín Rodríguez",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVkxrRGI0OEZhaW82dWxYem1OR1JEODUxblRtLXRWU01oUFpGeXBNaVlRdEJYQi02TzF5LV83ZzlfbTU5RHVIV0pPV2dtazJ0UEI0R0xSN2lFU1QtNVViLVJhanhORUdLcmRMd3AzNWc4WFFselJHTDVXWHZNeXBiSF9rZUl2cVlqdnlzWlVWT2Q1NlF4LW01VUlUQXlZV2tvckVfUXc2NG9vdEJNNmdlc0UwMHQzbzEt?oc=5",
+   "medio": "ACB",
+   "resumen": "",
+   "publicada": "2026-12-24T03:37+00:00",
+   "enlace_es_google": true,
+   "id": "635b0396ea49",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Liga Endesa"
    ]
   },
   {
@@ -1747,6 +2409,20 @@
    "detectada": "2026-12-24T15:06+00:00",
    "vias": [
     "Google Noticias · Euroliga"
+   ]
+  },
+  {
+   "titulo": "Estad. Avanzada Oscar Revuelto",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZXh5RHpjZEp1OTY3Z2pPNER2b1FxZXg0QWtraU5hV3lGWklCa01yYTFvc2VnMHRNdnFjc3cyeGpIN3EycGk3eWNNeUVWRWc1Z1MtQnh1eWRzZHY1aFZ2aThNcHNFcExnSDdnbWdCMXJFOEZob1VvOXJVRWQ3Yl9CSEYxc1FQZ1VseEJ5aDdXSWJSWURxUG5oSzNqUUVJYjktdlZmOHIwVXBsbExGeWZRV3A1cVk?oc=5",
+   "medio": "ACB",
+   "resumen": "",
+   "publicada": "2026-12-24T03:36+00:00",
+   "enlace_es_google": true,
+   "id": "58f435144d5d",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Liga Endesa"
    ]
   },
   {
@@ -1781,6 +2457,20 @@
    ]
   },
   {
+   "titulo": "Zonas de tiro Olle Lundqvist",
+   "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS0JWcXBwaG9JS1lPX1kyZ2Q0S2U0ZndveEFPR3FEMy1zVzcxRHdmTURuR05sRV95WGxETmhzbE93a0VDcVBUQ2c4WnUzQXdtcFJ5SGYxQmhqNUZySThPeTU1RTNpVVdEM1IzUnhPdmN6NmR4YkZ2YWtzQ205UDlieGJSM0tiSWdpMXQyUllUUnZLdw?oc=5",
+   "medio": "ACB",
+   "resumen": "",
+   "publicada": "2026-12-24T03:04+00:00",
+   "enlace_es_google": true,
+   "id": "5e55b5c18272",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Liga Endesa"
+   ]
+  },
+  {
    "titulo": "Partidos Goran Sobin",
    "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbC1VelF5YnBZNkszMTgxVFFNbTg1d3M0SFRNcEVGLWtjTWxRTkJmSjkyME9lYUJicnk4OHFwcjlpVnR6YmVTRmxxVkFtbWtybDgxaFpkM0loVmxvNFhVM0VqVmpMTVFsZ0p0MGpXcXl1MV90RHBGQmdDNm0wWkExYjg0a0cwVmcwZWY1am4wRXBuTkl6ZmtLRXhIRGJOUQ?oc=5",
    "medio": "ACB",
@@ -1794,6 +2484,36 @@
    "detectada": "2026-12-24T15:06+00:00",
    "vias": [
     "Google Noticias · UCAM Murcia CB"
+   ]
+  },
+  {
+   "titulo": "Mike Smith",
+   "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOFpya196bGJwVDZjOUlPUXZaZ2NsSTB4VWVnaTUtcmJOVHhVR3VPeWNscEp6MGt0eXBxMmZpQXY4c1d6V0tFekMwWHZJNm4yVFV2RlFTZWhYWHpFZ2NpOWJmUmt1UGlPa3lqMnJ2d1EyOFRmNDRfWUFmNEdtWHl1aXpDN2FJaDRLZWJ3clZVNVBmZw?oc=5",
+   "medio": "ACB",
+   "resumen": "",
+   "publicada": "2026-12-24T03:01+00:00",
+   "enlace_es_google": true,
+   "id": "ac40bff9442d",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Liga Endesa"
+   ]
+  },
+  {
+   "titulo": "Trayectoria Pedro Martínez | Entrenador acb | acb.com",
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZ1lmWHFMVHh4Mk0xUi12T2FiZ01MNzhUUTlxdk1IVHZEdklmZTBoWlphcl9GeE16OHVIMTBhb2ZWZjBIQzRLN1RvNVU2V3pHTW1NeEpXV3RrZkVvc3JUdXJXaGJmSEtaVkthOEN6M19ucnEtMkh1U0NjcjZ3b3FmdmhjdWlHRnNLNHd0a29FX1pVM201SUtkOTZveV9NTlhhTWRFRUtvTUJ0dFlobTREZTU3SlhJTThfSmNyWEIwY0MwT2dVS0E?oc=5",
+   "medio": "ACB",
+   "resumen": "",
+   "publicada": "2026-12-24T01:31+00:00",
+   "enlace_es_google": true,
+   "id": "3350cbbee70b",
+   "etiquetas": [
+    "acb"
+   ],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Liga Endesa"
    ]
   },
   {
@@ -2113,21 +2833,6 @@
    ]
   },
   {
-   "titulo": "Perasovic pedía 85 puntos para ganar en Belgrado: el Baskonia se quedó en 73 y Moneke cortó su racha de nueve victorias",
-   "enlace": "https://www.solobasket.com/euroliga/estrella-roja-baskonia-moneke-perasovic-euroliga",
-   "medio": "Solobasket",
-   "resumen": "",
-   "publicada": "2026-12-23T22:04+00:00",
-   "enlace_es_google": false,
-   "id": "3fe762bafe1e",
-   "etiquetas": [],
-   "detectada": "2026-12-24T01:19+00:00",
-   "vias": [
-    "Google Noticias · Euroliga",
-    "Solobasket"
-   ]
-  },
-  {
    "titulo": "El Unicaja cierra la primera fase de la BCL con pleno de triunfos (89-88)",
    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQWh0WEpUUWM1LXg5WDBCQWlKM2NSSFJZcVFtN3hWQTMxOXBqU2RnR2l3V1VzdExlRzFNMGVhQUhtejM5MEJteFpZcmtUejNTb242WHZIeFV2VmRPcU9LNHllbXRwNEk1Y0UyYV9VRUN4MTd6RTE0SzhkMUlyWDZHeFZ6Mm1QMktTVktRdEV1VER6TmMyV3Q5TGt0ejh3c1RWdmZNLTBnWXFaQ1pEaVpwZkhLZHo0OC1Ba2FTT1U0WUFYMGt4VW1sWGVYRVdGUzA0U1NxeFBCWkJ6ZnNE?oc=5",
    "medio": "DXT Campeón",
@@ -2141,6 +2846,21 @@
    "detectada": "2026-12-24T01:19+00:00",
    "vias": [
     "Google Noticias · BCL"
+   ]
+  },
+  {
+   "titulo": "Perasovic pedía 85 puntos para ganar en Belgrado: el Baskonia se quedó en 73 y Moneke cortó su racha de nueve victorias",
+   "enlace": "https://www.solobasket.com/euroliga/estrella-roja-baskonia-moneke-perasovic-euroliga",
+   "medio": "Solobasket",
+   "resumen": "",
+   "publicada": "2026-12-23T22:04+00:00",
+   "enlace_es_google": false,
+   "id": "3fe762bafe1e",
+   "etiquetas": [],
+   "detectada": "2026-12-24T01:19+00:00",
+   "vias": [
+    "Google Noticias · Euroliga",
+    "Solobasket"
    ]
   },
   {
@@ -2361,6 +3081,20 @@
    ]
   },
   {
+   "titulo": "Unicaja - Juventus (89-88): Perry cierra el 6-0 desde la línea",
+   "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BZlVRdTNqMGR0UHJhdEVwNmtYUXF0bDRkc25tNnlNTEtzRG0tLTVUSGp1eW5idjZveXVOZVJ6R3R5eXJiRGdMQzNzNTUtMGZMT1NPejVyNmdKUEJTcnBSOEtHS0FBeW1LVGJGUEEtTkk?oc=5",
+   "medio": "piratasdelbasket",
+   "resumen": "",
+   "publicada": "2026-12-23T21:30+00:00",
+   "enlace_es_google": true,
+   "id": "86be6def51af",
+   "etiquetas": [],
+   "detectada": "2026-12-24T01:19+00:00",
+   "vias": [
+    "Google Noticias · Primera FEB"
+   ]
+  },
+  {
    "titulo": "Kosner Baskonia pierde 82-73 ante Estrella Roja jornada 19 Euroliga",
    "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxON1RBdEQ0djVQblFsTnhZakV5eklBNW9vV0U1SzNCRlJlb1BsNlhmb08yMTUyN0p0ZnFYQ3ZmQVJhRmZrOHRKRVBSQzJmMS1FbG1sSVlnOVYtYVZWSFdNSnQyUmhjajdNQWRBMzF1MnNPUTJCb2J2ZXdoN2JtbGNGYW81UDB5TDROWnJ2RDVGcm0wdmNCdThQTzRTdjBJTnh2NlIwcEVhVTB6aXVTSnB3NjlYbEFSMTM0eXRxQTluZTc1Qm5oSW9JdXBQMkpzdkU?oc=5",
    "medio": "kirolakeitb.eus",
@@ -2374,20 +3108,6 @@
    "detectada": "2026-12-24T01:19+00:00",
    "vias": [
     "Google Noticias · Euroliga"
-   ]
-  },
-  {
-   "titulo": "Unicaja - Juventus (89-88): Perry cierra el 6-0 desde la línea",
-   "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BZlVRdTNqMGR0UHJhdEVwNmtYUXF0bDRkc25tNnlNTEtzRG0tLTVUSGp1eW5idjZveXVOZVJ6R3R5eXJiRGdMQzNzNTUtMGZMT1NPejVyNmdKUEJTcnBSOEtHS0FBeW1LVGJGUEEtTkk?oc=5",
-   "medio": "piratasdelbasket",
-   "resumen": "",
-   "publicada": "2026-12-23T21:30+00:00",
-   "enlace_es_google": true,
-   "id": "86be6def51af",
-   "etiquetas": [],
-   "detectada": "2026-12-24T01:19+00:00",
-   "vias": [
-    "Google Noticias · Primera FEB"
    ]
   },
   {
@@ -2435,20 +3155,6 @@
    ]
   },
   {
-   "titulo": "El Baskonia dice adiós a su racha europea ante un Estrella Roja eléctrico y el Valencia vence en Kaunas",
-   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOR2dtaVliaTViR0VrOE9xY3V2T0REeGJ1UHRkeDZXRnhjVkpScHJVSmlfV0Vmbk5ONGRyTEZqMTJLN0dYNE1xNVB6SEE1cWRVUlhQcFR4NXpKN1p0dVAwNVViR3RNak1sMmM0NFlqU3BmZWNpU1FwZGRHRVYtYmI4bWtGb0lZRDk5bzBVTHVYYy04X1NtYkJ2Ui14X01TcmdnbDU1TzV4U2dTdmE4RnlZVmhfdjd2NjNJX1pCdG5CVDI1QXE4UEd2eWFYdDl1YUVBeVBRdTRZU29ETnRyMDJHMG1NRXptQTJsc2J1ZXBHUdIBgwJBVV95cUxQRlpnVVBORko4U3MtOWRmVm93TEtYdl92bkZHZGhUdlhQYUYxSTUxRTRwS0xvWGt1UXM1R0J4RDZLVzJHcENISURxZ3FSd045el9PdS1zTG5vazZubjVWRlgwR0VQN0RzSUFuZGZRcXNib016dmVua25LMkJYNVRhY1BBakNxelg3T0E3WXhQY1lHV2VHTWVWekJaNy13OVhTVGcxQWhkT1pvVVp0YTd5dWZhQWl0SEVWdHpETmF3dmJNNmtOLW8tSXhQM3htTGxQRzM4TFhBcnpkSkdxUVJjZTZjbUh2T3lOd1VzSTJoNC1xa0pMWW5MY3hsY0xEd2ttblIw?oc=5",
-   "medio": "EL PAÍS",
-   "resumen": "",
-   "publicada": "2026-12-23T21:21+00:00",
-   "enlace_es_google": true,
-   "id": "108cf442a4d4",
-   "etiquetas": [],
-   "detectada": "2026-12-24T01:19+00:00",
-   "vias": [
-    "Google Noticias · Euroliga"
-   ]
-  },
-  {
    "titulo": "Bolmaro sufre una conmoción cerebral en el Milán-Paris",
    "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOHA1UGN0T1BnRmJocnJFTlBlTVNEMDdMSjZ1T2tpdXlReDVqY3VGdjZWV1ROOHJtUnFtS05wNzJvQ2dFSHVMOGFITjlDX19Ld1NVX01CckU5aXZuUkdEbTNGS253UllXbVRUWEl0M2g1a053V0ZRTVl4MFZWR0dDdjBR?oc=5",
    "medio": "piratasdelbasket",
@@ -2461,6 +3167,20 @@
    "vias": [
     "Google Noticias · EuroCup",
     "Google Noticias · Primera FEB"
+   ]
+  },
+  {
+   "titulo": "El Baskonia dice adiós a su racha europea ante un Estrella Roja eléctrico y el Valencia vence en Kaunas",
+   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOR2dtaVliaTViR0VrOE9xY3V2T0REeGJ1UHRkeDZXRnhjVkpScHJVSmlfV0Vmbk5ONGRyTEZqMTJLN0dYNE1xNVB6SEE1cWRVUlhQcFR4NXpKN1p0dVAwNVViR3RNak1sMmM0NFlqU3BmZWNpU1FwZGRHRVYtYmI4bWtGb0lZRDk5bzBVTHVYYy04X1NtYkJ2Ui14X01TcmdnbDU1TzV4U2dTdmE4RnlZVmhfdjd2NjNJX1pCdG5CVDI1QXE4UEd2eWFYdDl1YUVBeVBRdTRZU29ETnRyMDJHMG1NRXptQTJsc2J1ZXBHUdIBgwJBVV95cUxQRlpnVVBORko4U3MtOWRmVm93TEtYdl92bkZHZGhUdlhQYUYxSTUxRTRwS0xvWGt1UXM1R0J4RDZLVzJHcENISURxZ3FSd045el9PdS1zTG5vazZubjVWRlgwR0VQN0RzSUFuZGZRcXNib016dmVua25LMkJYNVRhY1BBakNxelg3T0E3WXhQY1lHV2VHTWVWekJaNy13OVhTVGcxQWhkT1pvVVp0YTd5dWZhQWl0SEVWdHpETmF3dmJNNmtOLW8tSXhQM3htTGxQRzM4TFhBcnpkSkdxUVJjZTZjbUh2T3lOd1VzSTJoNC1xa0pMWW5MY3hsY0xEd2ttblIw?oc=5",
+   "medio": "EL PAÍS",
+   "resumen": "",
+   "publicada": "2026-12-23T21:21+00:00",
+   "enlace_es_google": true,
+   "id": "108cf442a4d4",
+   "etiquetas": [],
+   "detectada": "2026-12-24T01:19+00:00",
+   "vias": [
+    "Google Noticias · Euroliga"
    ]
   },
   {
@@ -3203,6 +3923,20 @@
    ]
   },
   {
+   "titulo": "El Kids&Us Manresa denuncia un caso de acoso sexual a un jugador antes de su viaje a Roma",
+   "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObl9oSnFIZ3FjUWxJRkJlX1k0OTVyOVg3V1Q2Qk9CalI0V09mNjZ6dzM5SWg0MF9KdUFuWjRqWWZrZHVQZU9WcjR4QTRTS28zNGhsYVlENVVvczBlNXJLZWV5SEpDLTVhUVdsM2d4X3M1SEdSN25qbjZieHBCd3h1SzJVQ1k?oc=5",
+   "medio": "Gigantes del Basket",
+   "resumen": "",
+   "publicada": "2026-12-23T19:08+00:00",
+   "enlace_es_google": true,
+   "id": "24ca934d9463",
+   "etiquetas": [],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · EuroCup"
+   ]
+  },
+  {
    "titulo": "Tavares: “Nunca vi a nadie meter tantas canastas seguidas como a Carroll”",
    "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUjZ3bXQxaEo5alZ1Q2tRLUVYMUVTV3IwY3dudlAxMWRyQUp6akRhZUZuSll2NnJnTUd3OGNaRUJxSjU3TGdEN21acS1MZ19BNkNnak1YNFpyQV9ZUTZ4MkhEYVVpM1dEYWZXdzUySE0zeGR2ekNYZWFpWk0yaW92TzhxNkxQVW05dUtDVVhDUlVOeXExX0tSM0t0dUdTeTJYYmVyaU5hYjdpaFY2bldSb1lZdjY1NTDSAcsBQVVfeXFMT0hYY2V1ai1LMzhuRklXWlU0ajlNRUtrV0NjT28teG1WZFFOOHNhYWJMWmczVWVfdkw5b2g2RjBqYnd3N2lyZWZGV3BEa1RkM01YVnVyYng5ZEhkNmY4bmhCQjJsbFBRdG9KX0ZHYjdWNGVKOWprMnFmR3lhR1NfbFVTNTBQQVpTVlNTQmRMRzM5dHlTM2hfVDFEZ1lpamFmMDJaaEhKYVYtRnpZNUl3NE1jS1RuYllDVmRfNjZHaVNQbE90UXhpRU5KR2s?oc=5",
    "medio": "Diario AS",
@@ -3575,6 +4309,22 @@
    "detectada": "2026-12-23T20:53+00:00",
    "vias": [
     "Google Noticias · EuroCup"
+   ]
+  },
+  {
+   "titulo": "Foro acb: Veinticinco años de Cinema Paradiso",
+   "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWlBoeU9nWXM2RkxHZ1A0WVg5SnBWTmlfX2o0TjVubkFXRlp3SWJCWXk2TnhJM01YR2k4MnhQY2Z5ZGZtWFBRNlpNWEtaQ0hTT19VVDNZUjlRX2c1bDg2dUNXbGNCMzBJN3BWNnZ0SEc3NzhKc09CNTJob2JZMDVuZUpRQjlJYzlkSUxVWQ?oc=5",
+   "medio": "ACB",
+   "resumen": "",
+   "publicada": "2026-12-23T16:55+00:00",
+   "enlace_es_google": true,
+   "id": "48faaef2c03f",
+   "etiquetas": [
+    "acb"
+   ],
+   "detectada": "2026-12-24T20:35+00:00",
+   "vias": [
+    "Google Noticias · Liga Endesa"
    ]
   },
   {
@@ -4375,166 +5125,6 @@
    ]
   },
   {
-   "titulo": "DAZN emitirá gratis los partidos del 27 y 30 de diciembre, incluido el Clásico Barça - Real Madrid",
-   "enlace": "https://www.gigantes.com/liga-endesa/dazn-navidad-27-30-diciembre-2026/",
-   "medio": "Gigantes del Basket",
-   "resumen": "",
-   "publicada": "2026-12-23T12:22+00:00",
-   "enlace_es_google": false,
-   "id": "925c2e30b0b4",
-   "etiquetas": [],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Gigantes del Basket",
-    "Google Noticias · Euroliga",
-    "Google Noticias · Liga Endesa"
-   ]
-  },
-  {
-   "titulo": "Las palabras de Astou Ndour en su presentación con Casademont Zaragoza",
-   "enlace": "https://www.gigantes.com/liga-femenina/astou-ndour-casademont-zaragoza-presentacion/",
-   "medio": "Gigantes del Basket",
-   "resumen": "",
-   "publicada": "2026-12-23T12:18+00:00",
-   "enlace_es_google": false,
-   "id": "5b846843664e",
-   "etiquetas": [],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Gigantes del Basket",
-    "Google Noticias · Euroliga",
-    "Google Noticias · Liga Endesa"
-   ]
-  },
-  {
-   "titulo": "Manresa basketball player reports alleged sexual harassment at Barcelona airport",
-   "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdUZvenppdjhGZi01dkNKTjJvbzRRcVVkSmJTd3lwRXVkeHNFckNqNktBNGVrcDZSMThKUTZFR185ZUVjQkd1Nl91TFA4MXNjUXZQdFdpOGc1MjJ2VVJRREhrRHprTDhLR1RkUWV3OEdYNWk4ejFFUExRQXFQMVE1SUNIaW1teG5oR0VBUU94cnhLM2haOUE00gGcAUFVX3lxTE1DbkF2UHg3a0h0d1lWaUFhWTVINGN6VTF2dU9XTGhKb3RBYlR0QWRQVHAyZHhVVDV5a3dSODN6bEFIb0tNR2F1em1XZUk3TXFrbllkVGpabTMtMVU2MDFxMnpKY09OaWNDRHZuX0d0cHF5SHpCMDFwQTVUeTRScWNlNmEyY1ZDZTNVR0dKVXJDMkVJeU9vYkhkR1lnMA?oc=5",
-   "medio": "todoalicante.es",
-   "resumen": "",
-   "publicada": "2026-12-23T12:15+00:00",
-   "enlace_es_google": true,
-   "id": "f5361f78b9e9",
-   "etiquetas": [],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Google Noticias · EuroCup"
-   ]
-  },
-  {
-   "titulo": "Un jugador del Manresa denuncia haber sufrido acoso sexual en el aeropuerto de El Prat",
-   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYmpZVlhHMGVseERteFJfT2NSUTBlYzNUX3hrV2hONk5tb2dNek9lMndaSkRaYnM0UFN3c09Ta2I5QlEwSmZBR1ViWWdzb2xsNDRXWHZCM2x1MlZrdF9JU3Z5aGloNkliQUtkejlGOEZCcEdQanNxa0Z2RWk3ZzdOSTFLWWJRMkVPSnZWenhEUHBvZnhwbzZRVXIzVElTcU5OR3VQLXI0WWFXOTc4UHVqOFVSQlphSGdmUjVCa2Rn0gHDAUFVX3lxTE9MNnpZSFBkWmtLUUVjaFBvSHFXcERxS0xpVEhRVllmYnBPdG5PNlhkd3hCcUNITXlabGI3Q3FJZ19oNGl6ckIycWxZSjNPejdXdXpRalU4X0F4M1pFMVFoVkEzTVJwdWI3ZlhLVTRpaEJRQmxsek14elBWYnpzYWN4TkprakZISS1vbnUyZE1vNTFZU0M0TmhqWFlOZ3d2SXJnTzVvWXQ4bTR3V3ZSN1NORWFBaDhObXFtNUpqamN3Tk4yMA?oc=5",
-   "medio": "El Correo",
-   "resumen": "",
-   "publicada": "2026-12-23T12:11+00:00",
-   "enlace_es_google": true,
-   "id": "5093f4a24a3d",
-   "etiquetas": [],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Google Noticias · EuroCup"
-   ]
-  },
-  {
-   "titulo": "El baloncesto protagoniza el carrusel deportivo de ‘Punt a Punt’",
-   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSUlGQkczY2ZRRExJQ2ZTM1QxOVQtSzhRYUJxSHYtbE5OaHJ4TWhkU3hhUUNHZXpQOW1icHRmUDUwMjdENUgxQjI2VXZDQnpQSklvX0ljeWthS2V2VS1HSVBJZ3VRM1VsWkFNRTNBRkF0TkVTWnVNVXlDdU1YWHFuT0xNZlpGZE9TVVZ1ZWdHSnNxYWU0d2V1WktNR0FpMWI3d0FjYUE0My1BVFU1d1dMQ2MtT1JkelBLcVRJZ2Z4dm5BOTFoM05LXw?oc=5",
-   "medio": "Plaza Deportiva",
-   "resumen": "",
-   "publicada": "2026-12-23T12:10+00:00",
-   "enlace_es_google": true,
-   "id": "0363eaab584c",
-   "etiquetas": [],
-   "detectada": "2026-12-23T20:53+00:00",
-   "vias": [
-    "Google Noticias · Euroliga"
-   ]
-  },
-  {
-   "titulo": "FIATC Girona – Valencia Basket: ficha y horario | Liga Endesa 2026-27",
-   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV3pzTU9EZXNWM2w2UWFQdUs3MGZPUUhNb3oyUXlaUXJHVy1xSHE3WjhxNEQ2Qzl3Z2pnSE45dG9icmZRX3F3RGZ3RzF0UHJhTXFaYWR5dlFyc0UwRWp4SDJIT2l3REtRc2lVSjV0d0F3SHZQUjlYbzY2a2dsVTVGVnJOS0lON3NMRlZzX2VOWjNsNzlrRV9qSQ?oc=5",
-   "medio": "Gigantes del Basket",
-   "resumen": "",
-   "publicada": "2026-12-23T12:08+00:00",
-   "enlace_es_google": true,
-   "id": "0872be14ff8a",
-   "etiquetas": [
-    "acb"
-   ],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Google Noticias · Liga Endesa"
-   ]
-  },
-  {
-   "titulo": "Consigue entradas gratis para el partido del Talis Menorca contra el Movistar Estudiantes",
-   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZTdvREVKWVlhbmhfX1ZiWEthZzJTQnIwZF9ZdUJCM3ItbG1DcUVQSldTSVNvZklueFI4N3Azdko4X0g0enV1TjRFT2FWYnI3aE5pWl9BdzFsUE91TTJUZFZMTnU2dTlCWTY0a3pHcUtGVVJmWVJsa3RISTRRb1ZmZnZydHg0VG1EWDlZcGo3WkQ3a25IQUQ3UlhJMFl3YkR3YW1RUXRZZjlGb1hDR0RXUHBMVU5JWVJ3b2M2a0ZnY0FJQVpoVm5QOUpib0tRTk03SmNEZ25YMEhmVFZGZ1hHUUc0WlF5WGhB0gHoAUFVX3lxTFBtdVUwSG8xNDA2eEFLZS1Ed0xQaUQzcmxieHNzRHVLaUVkYTZlZXlGZGxCWjFfajB3YUFYbTVwbE9ZOUFwOHVPODluWFNfNVY5Z3UxUUVkZGdKckRwMWROTmNtdnlhN2lrczVjaldzeTkxV1hOT0o2VlBtTlpJczRJX05xQ1dtWHEzc0tZV2hLSFNoX1lBXzFTR2pZb3lWWWFacDloeXpYbEh5VlpzYXp6NVgxaVgzV2RYSF9PTWJLZUFwa3dkR29hLTlFV0F6R1hJWjE2NFFoMnd1clNxVGlIV2pLQ0ltenc?oc=5",
-   "medio": "Menorca - Es diari",
-   "resumen": "",
-   "publicada": "2026-12-23T12:03+00:00",
-   "enlace_es_google": true,
-   "id": "50c8151567fe",
-   "etiquetas": [],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Google Noticias · Primera FEB"
-   ]
-  },
-  {
-   "titulo": "Jordi Juste, nuevo entrenador del Askatuak Gipuzkoa Basket: «Me ha tocado la lotería»",
-   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUzJGN0F1d2tsZnp2aEtmQ0tYdDFRUEM1N0ZXREx5RHpZRmQ2bDBjaFhzanlOeDlKZjdHNmdBTE5OZG9xYjNkcHNzVnhEbDBmbEtmeWFYakJwM00zMnBKWG1aT1NnZTdMdWJ0R2ZnSmJVM3diMFRPX0ZYSjV5bWFvRGY5NzBGOVk4UGNCLVJiMTA3UWpVSmc0NG10OVMzWDZNdlU1SDlaOHk4MHBsN2t6U0VLc0g2NVNndWFWblp2Z25XdV9iYnJrX9IBzgFBVV95cUxOSzhDRF94VzhDNTJ2NGtPYWQ0SXl4MHluNFhIa3REY2RnSC1tOUlSaTFMUkdpS1NxN01sUmhrOFdvNkYzc3RTWXV5aWh3UGcyVkhkYzZnQmxialN3RmltVWswZU9paThuR3ZJblJwaDhNNEg3Q3BhTU1ReXozVTE3MXItaWp5Z0pCTGxIazY5T3JkdXc1QUhTMDZMc0hQbUo0U1VSUVl3bHQ0b09FSkxlU1BiSUYtVjIyRTBLcG5tY1I4T3ZBTVhSZ1ktbklfQQ?oc=5",
-   "medio": "El Diario Vasco",
-   "resumen": "",
-   "publicada": "2026-12-23T12:02+00:00",
-   "enlace_es_google": true,
-   "id": "eaf3ccd61451",
-   "etiquetas": [],
-   "detectada": "2026-12-24T01:19+00:00",
-   "vias": [
-    "Google Noticias · Primera FEB"
-   ]
-  },
-  {
-   "titulo": "Jordi Juste, nuevo entrenador del Askatuak Gipuzkoa Basket",
-   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUzJGN0F1d2tsZnp2aEtmQ0tYdDFRUEM1N0ZXREx5RHpZRmQ2bDBjaFhzanlOeDlKZjdHNmdBTE5OZG9xYjNkcHNzVnhEbDBmbEtmeWFYakJwM00zMnBKWG1aT1NnZTdMdWJ0R2ZnSmJVM3diMFRPX0ZYSjV5bWFvRGY5NzBGOVk4UGNCLVJiMTA3UWpVSmc0NG10OVMzWDZNdlU1SDlaOHk4MHBsN2t6U0VLc0g2NVNndWFWblp2Z25XdV9iYnJrX9IBzgFBVV95cUxOSzhDRF94VzhDNTJ2NGtPYWQ0SXl4MHluNFhIa3REY2RnSC1tOUlSaTFMUkdpS1NxN01sUmhrOFdvNkYzc3RTWXV5aWh3UGcyVkhkYzZnQmxialN3RmltVWswZU9paThuR3ZJblJwaDhNNEg3Q3BhTU1ReXozVTE3MXItaWp5Z0pCTGxIazY5T3JkdXc1QUhTMDZMc0hQbUo0U1VSUVl3bHQ0b09FSkxlU1BiSUYtVjIyRTBLcG5tY1I4T3ZBTVhSZ1ktbklfQQ?oc=5",
-   "medio": "El Diario Vasco",
-   "resumen": "",
-   "publicada": "2026-12-23T12:02+00:00",
-   "enlace_es_google": true,
-   "id": "857a6c7f1b53",
-   "etiquetas": [],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Google Noticias · Primera FEB"
-   ]
-  },
-  {
-   "titulo": "Sorteamos 5 entradas dobles para el partido de Talis Menorca contra el Movistar Estudiantes",
-   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZndOYXNqLW8xZUJaZmlmRVJfdkVFdjFJNllrdnlqM1JTY1pmcVU2Q1pyWXUxN2RTOFRMN0FzNkszWFJPc211Mkh5MXJYQ2plRWdESU9UN29ndGdqSkE0eVIzVmlOZS1jSnBMQWhTRHZjRi1Ea0hLcWY1Z25iT2p2ekZlVjVyZkNkbHpoMXAwbVRIYlNsVHh5QmRFa295cDF6bDFHNUpvYlpWTHUzQjFzLTNzdWtaRFdKVnc?oc=5",
-   "medio": "Menorca - Es diari",
-   "resumen": "",
-   "publicada": "2026-12-23T11:48+00:00",
-   "enlace_es_google": true,
-   "id": "21c66c2fc3e3",
-   "etiquetas": [],
-   "detectada": "2026-12-24T01:19+00:00",
-   "vias": [
-    "Google Noticias · Primera FEB"
-   ]
-  },
-  {
-   "titulo": "El Clásico de baloncesto Barça vs Real Madrid, gratis en DAZN: cómo y dónde ver de manera gratuita en TV y online",
-   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYnl0N0lRMTVaakhhcVYzTm0tV0VZU0MwN3QySEx2cDVzZnA4S2w0NWVVVnRLUEtTWU1pVC0tYVFwMUtfZVAtUUs2aFFVenpNWERzeElFal9ITlVkdmRQc0xjeGhvZ0pQeU1FcHRHZ1gxNktfY2hvNzhxT3lCSU0waW9aeThGVklxRTVNaWZYSFhydWVQc2JoMTc4eWdXVnA1cWxXMmZXZ2FpM212RzFEN1FlNEVMWTlXTlZGQlA3My1rWUo2NVRwRGlaNWVGUnIzNFMzcy1RSGNXb1B1QURMMTlRbC1yalB1MzNleE4tOHM?oc=5",
-   "medio": "DAZN",
-   "resumen": "",
-   "publicada": "2026-12-23T11:47+00:00",
-   "enlace_es_google": true,
-   "id": "5d5d6ae7690e",
-   "etiquetas": [],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Google Noticias · Liga Endesa"
-   ]
-  },
-  {
    "titulo": "Baloncesto: La Laguna Tenerife contra UCAM Murcia",
    "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeE91eGZBSThSdWlVSEJVWDVKX1A2WjUyZ2RmVG0yV091ZUM0a0ZuRElVRjJrendTTGxFZXhQU18yWEl6U0M4b3dEanZpdm9vOFB2LXhVOTBET0E2WVRxQnFOeWI0MEJyQTQzMExkeXdURWY5aWZ6Y2lKcTF0aWR4M1RQV0pzQ0FoNHMxMlFxblAyOWxVRHJyeGpFOA?oc=5",
    "medio": "Teneriffa News",
@@ -4569,36 +5159,6 @@
    ]
   },
   {
-   "titulo": "La Liga Endesa emitirá gratis la jornada 14 y 15 con motivos navideños",
-   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQzlqd3MtUmpQeEtnWUdRaFFSQzhOMU4yS0phaVh1ZGZlQnVMZnZxUzFxTF84X3dfWjZCcVhUQm9ITEJsbFlPM3oxUXVBdlZWQkVvNVA3M1JTNzRNdkNabi1EUkJhMHhmNHpoOHpxX3Z0cXJIZnh2Y3d3aVRwTUctS2VOOGI2NUdvTnJ1aGh6Z1loMFZmRFRvTFczRkE4NTV6Nm9V?oc=5",
-   "medio": "101TV",
-   "resumen": "",
-   "publicada": "2026-12-23T11:35+00:00",
-   "enlace_es_google": true,
-   "id": "4aec56e64c47",
-   "etiquetas": [
-    "acb"
-   ],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Google Noticias · Liga Endesa"
-   ]
-  },
-  {
-   "titulo": "Scariolo empieza a tope",
-   "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6WkZyZ2dsR25sQk1OSkdtUnA0dGZaQ2N3Q3FTMEd3Um5wN0VuUFdndjdNbG8tUGtmRHJjaEF6czhIbmJoY2RrRUNIb2JvbmJwOTdFOW01TTJMLXllWlVMX0V1SWhONm5wMDNwdmRKMWNlZG5Lb201cNIBjAFBVV95cUxOdHNzcV95TF9hei1Yci15VjI2YkItSnNUWm5GWlFMOG1BZTFoUkVyZEF4cTlYVlVZZmY5MjhaYWhRUmZ0UEp3QjFKNFBaTTllYWNWc0JlbWtxMTBscDBqNm1FZUtRYk8wN2dyVGFPUE1MVG1ZZTdjcjlOaVBJRGxEM0RtQVFXRE5GemRaUQ?oc=5",
-   "medio": "Diario AS",
-   "resumen": "",
-   "publicada": "2026-12-23T11:34+00:00",
-   "enlace_es_google": true,
-   "id": "606c08f8f84d",
-   "etiquetas": [],
-   "detectada": "2026-12-23T20:53+00:00",
-   "vias": [
-    "Google Noticias · Euroliga"
-   ]
-  },
-  {
    "titulo": "El Antwerp belga, rival que eliminó al UCAM CB en 2019 y contra el que habrá ánimo de revancha",
    "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaHViQVhOWHhHcjRXUmY5YkltWk1GX3A0eUVTUjF6S0FYcDFwejBmdzhKV1l0ektad0dQTEhqUE5GbjhsM1FFMkNWc2RMbHREUmkySkptNVd1OEhwdUc1NHNJTzYxb3k1MU1tNDZNQXVadVpLVTJkZ1dDbHVJby1IQk9lMXlXbjNDYVRLUHFZWTBsUVpvT0UtMEVoVzB0Nl8tMUV2MVplZHp3R3lTOU8xTEZFa3RrZ0lTT09XeE1QMi11NkJfYk9xTjBITUstU1JVOU5ZLTNwR2JyMXM2Smc?oc=5",
    "medio": "Murcia Plaza",
@@ -4613,96 +5173,6 @@
    "vias": [
     "Google Noticias · UCAM CB",
     "Google Noticias · UCAM Murcia CB"
-   ]
-  },
-  {
-   "titulo": "Marc Gasol, Juan Carlos Navarro, Jorge Garbajosa y Amaya Valdemoro, entre las leyendas europeas en la lista del Salón de la Fama",
-   "enlace": "https://www.eurohoops.net/es/nba-news-es/2054281/marc-gasol-juan-carlos-navarro-jorge-garbajosa-y-amaya-valdemoro-entre-las-leyendas-europeas-en-la-lista-del-salon-de-la-fama/",
-   "medio": "Eurohoops (español)",
-   "resumen": "Estrellas y entrenadores europeos, protagonistas de los candidatos para la promoción de 2027 del Naismith Memorial Basketball Hall of Fame The post Marc Gasol, Juan Carlos Navarro, Jorge Garbajosa y Amaya Valdemoro, entre las leyendas europeas en la lista del Salón de la Fama appeared first on Euroh",
-   "publicada": "2026-12-23T11:25+00:00",
-   "enlace_es_google": false,
-   "id": "7b412099122c",
-   "etiquetas": [],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Eurohoops (español)"
-   ]
-  },
-  {
-   "titulo": "Recoletas Salud San Pablo Burgos – Casademont Zaragoza: ficha y horario | Liga Endesa 2026-27",
-   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbDlncDRKTGRZNTJLS0NPUmk3aTRfYURwNnB1S1FHWUMzQUVDN1VjMmp4NVNWU2h2bXY1ZGJ6RW5qYmQxbG5IZ3ZRcm5DY3pHUEUwN0hJblNkUUFYZXM3UkhvdFV6cFZrUjVEdWIwMXcwS0tUYWVndW05SEthZFdoS2hIMFl1RFB6SXM2Vkc1YzFmdk1ORUFsaVVpbV94a3NQU25iQi1ON1RiVFBkdUdHYjhnTzM0LUs0?oc=5",
-   "medio": "Gigantes del Basket",
-   "resumen": "",
-   "publicada": "2026-12-23T11:24+00:00",
-   "enlace_es_google": true,
-   "id": "7db797f97f63",
-   "etiquetas": [
-    "acb"
-   ],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Google Noticias · Liga Endesa"
-   ]
-  },
-  {
-   "titulo": "Resumen de la NBA: Sergio de Larrea vuelve a la convocatoria pero aún no juega; Aday Mara sigue brillando",
-   "enlace": "https://www.eurohoops.net/es/nba-news-es/2054283/resumen-de-la-nba-sergio-de-larrea-vuelve-a-la-convocatoria-pero-aun-no-juega-aday-mara-sigue-brillando/",
-   "medio": "Eurohoops (español)",
-   "resumen": "El base español formó parte de la convocatoria de los Dallas Mavericks pero se quedó sin jugar The post Resumen de la NBA: Sergio de Larrea vuelve a la convocatoria pero aún no juega; Aday Mara sigue brillando appeared first on Eurohoops .",
-   "publicada": "2026-12-23T11:23+00:00",
-   "enlace_es_google": false,
-   "id": "115c5a51e1fa",
-   "etiquetas": [],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Eurohoops (español)"
-   ]
-  },
-  {
-   "titulo": "La NBA se expande oficialmente a Las Vegas y otorga una franquicia a los Laurie: “Un honor tremendo”",
-   "enlace": "https://www.eurohoops.net/es/nba-news-es/2054284/la-nba-se-expande-oficialmente-a-las-vegas-y-otorga-una-franquicia-a-los-laurie-un-honor-tremendo/",
-   "medio": "Eurohoops (español)",
-   "resumen": "Las Vegas obtiene un equipo de expansión tras la aprobación de la Junta de Gobernadores de la NBA The post La NBA se expande oficialmente a Las Vegas y otorga una franquicia a los Laurie: “Un honor tremendo” appeared first on Eurohoops .",
-   "publicada": "2026-12-23T11:20+00:00",
-   "enlace_es_google": false,
-   "id": "ec83af223d13",
-   "etiquetas": [],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Eurohoops (español)"
-   ]
-  },
-  {
-   "titulo": "Primera FEB J13: Vuelta a casa por Navidad (27 diciembre, 12:00h)",
-   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNalhkQ0pyY29kcndpVTB4TS05MFhEaVY2dEZHb1FFUlczOEoyVVNSYnRPXzM3S1BLdVprVy13bzBwZnVoZUQ4a0tJZTJyOVFEQ3R4MUQ5RENrNUVMWGhDdlZHTlZBTGctaDBxenhZQ0sxNmlDS2ZITnJKOUpad1JndUxaRTQ4UnFQdFlkaGEtMkhEZllWX253N0lfQXFzN01aRS1VWmx0aGtPQkU?oc=5",
-   "medio": "Movistar Estudiantes",
-   "resumen": "",
-   "publicada": "2026-12-23T11:18+00:00",
-   "enlace_es_google": true,
-   "id": "41669f0eeca8",
-   "etiquetas": [
-    "feb"
-   ],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Google Noticias · Primera FEB"
-   ]
-  },
-  {
-   "titulo": "Un jugador del Kids&Us Manresa denuncia un presunto caso de acoso sexual en los lavabos del aeropuerto",
-   "enlace": "https://www.eurohoops.net/es/eurocup-es/2054292/un-jugador-del-kidsus-manresa-denuncia-un-presunto-caso-de-acoso-sexual-en-los-lavabos-del-aeropuerto/",
-   "medio": "Eurohoops (español)",
-   "resumen": "Diego Ocampo desveló que su equipo tuvo que afrontar un desagradable e inesperado contratiempo justo antes del partido en la Eurocup The post Un jugador del Kids&Us Manresa denuncia un presunto caso de acoso sexual en los lavabos del aeropuerto appeared first on Eurohoops .",
-   "publicada": "2026-12-23T11:18+00:00",
-   "enlace_es_google": false,
-   "id": "c955aba5c744",
-   "etiquetas": [
-    "eurocup"
-   ],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Eurohoops (español)"
    ]
   },
   {
@@ -4786,298 +5256,6 @@
    "detectada": "2026-12-23T15:40+00:00",
    "vias": [
     "Google Noticias · Covirán Granada",
-    "Google Noticias · Primera FEB"
-   ]
-  },
-  {
-   "titulo": "Amaya Valdemoro: \"De Godella recuerdo ganar una Euroliga con 16 años y pasar mucho miedo con el crimen de las niñas de Alcàsser\"",
-   "enlace": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOX2NvM3gtYW8temxMa3M0TTh5Zjg5YndBX05lQUJmUDRYMlBRMlVLSVZLWFZEWGtUbEs0THl0ai1oUkRXQlRvaFExdjdTdVZzdnpfWkZXcTlDdnJkYUo4S3JqNDNNbTducTUtVG9OSWFmb3RnRVE5cHFzTmJ0RWg3VHo2cTRmcncwSWVxZ09OR3NobWFfbDNhd2Z0dk5KOEFWTkpHaXJLZk5iU3lRRWg1WnA1WTB2S0xFbUVuTERzRGMxbGM1UE1aYkVKY1BPV3pzOWJSdGFhTXVRbGJTTkxCVGdjLVBGYjBSYktXZEJVUmlsS0x3bDUzd2VpaVNLa3BpSXF6T0tSUkdLdHZJdERpNTFUNjlJdWNfQlZaY25NcGjSAbQCQVVfeXFMUExzX3VaenZBN1lidUg4WVZpNVNaQ1dtUG9UYkFVZ0VFZWR1SVRTSFpvaHlpVlB0WnhKQzc0c2xlalJxcWpIdU9FYldHclMyMkluUDhPYWd5TzI3ZDByRnBpY1lJSHVCbVFmd29tdERLSi1IMVFBWFQ5SGhsZUZsWEd4VHdoTkxISklQVmhHNmctREhFWFdvM3BCY1BPRHh4djZnb1Z5c0NqUkJmc2RkREhRZk9ZdVlSVXdoZjZLSEVtUFlzWFBLY256UC16RmEtRGlsOTBRU1QwSG40TWNlRHBPYktudEZwb213R3djWm5ZZmtNY0lSOVVQWnJNWWx4NXhIcWV5QTJqWVVqLUwtMXVySDdrQVZzLWVFbVlFNE92X2RDQ1JIUDJZcHVqTmtzZjM5Uzg?oc=5",
-   "medio": "Cadena SER",
-   "resumen": "",
-   "publicada": "2026-12-23T10:59+00:00",
-   "enlace_es_google": true,
-   "id": "b7728f7e94f4",
-   "etiquetas": [
-    "euroliga"
-   ],
-   "detectada": "2026-12-23T20:53+00:00",
-   "vias": [
-    "Google Noticias · Euroliga"
-   ]
-  },
-  {
-   "titulo": "Estrella Roja - Baskonia: horario, dónde ver hoy en TV y canal del partido de Euroliga",
-   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNUJoNDhKdUQ4cWliQzNmWmlsQlV3MnZGNkg0NmNYLV9Bb0d6NzQxbl94cTZMNmJYUHZCQlREWkhrd2hudHlaY0VfRDItanQwaC16VmZXZVdDLU1WT2lidzVRNHNZQzlTb3ZPbzctNkVXbGVrWHNoNFdmVzk1bUtJODR3NlVGM3dpb1JGS3R4bVZUZHRvZmxjUHMwOXVfRUU3RWJWYXRLMVk4WWI1ODU3eE4wakwwMDNZYUZOYVQzRdIBvwFBVV95cUxPR1lnT1NkOVRlU2RaNS1lU1QwQmdHYWtPSG53MG5CZW5pY1F6M3hENTFnWGxuTkJmMmJvS19UVTVKUmNKX0xFa3RYeHdXMG1ncEpMbHR6b2htaERLMzlRZ0ZsZlBOVy1xY0hzcGVaZ0xCd093RjBqQ1ZiUDRkYXV0bml1OWZpY0U2SFZqOFZhRjZHVFhfUm5kRGZFWHlLZWs3S2t6Vm9rTV9ucGFFVF9ER0NxcEI3WjFrTmRVQkd3RQ?oc=5",
-   "medio": "MARCA",
-   "resumen": "",
-   "publicada": "2026-12-23T10:52+00:00",
-   "enlace_es_google": true,
-   "id": "0240ccace67c",
-   "etiquetas": [
-    "euroliga"
-   ],
-   "detectada": "2026-12-23T20:53+00:00",
-   "vias": [
-    "Google Noticias · Euroliga"
-   ]
-  },
-  {
-   "titulo": "Joan Creus defiende a Aleksander Sekulic tras siete derrotas seguidas del Barça",
-   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM0V4Y3NONGhyTXAxTC03RU4xUFhqSi1QN3lvTUxFMmJwU0UwdTkxNnFfMEV6ZnpFRmZJYkZsVy0wVTM3Z2lhbTRMa0VQVTdCRHNpMDhnX21fX2U3ckh2NlhuWkFvdnJ6RDRwNWo3ZkFlLW84NnZ0R0Ywbldpckl2MVdqWklPMXozZDVFOEhWVmNpSEQxSUJtQk1xODRLNFlo?oc=5",
-   "medio": "Mate al Aro",
-   "resumen": "",
-   "publicada": "2026-12-23T10:51+00:00",
-   "enlace_es_google": true,
-   "id": "cb785f854780",
-   "etiquetas": [],
-   "detectada": "2026-12-23T20:53+00:00",
-   "vias": [
-    "Google Noticias · Euroliga"
-   ]
-  },
-  {
-   "titulo": "Los Bucks despiden a Jon Horst tras la sanción de la NBA por eludir el límite salarial",
-   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWmNpa0Z5ZDlqTzg4bHRKWUxBX1hRRnBxckEtNlhxSUJrV09NYmdUdm54NDc1bjVUbDJwUnU2VVFqWnBsU1lNbnJDaGJDc2RfMWdEWW1OUmxYOUNKS2dIeFh6R3BpSFJRdlJMbmdVbnZoX2VWNHF3RExlZmVrOGpsYUpmc0dUVFVVcjN1dmVHS0NiaGtaYXJWTkgzWG92cXdZenlkN2dyR3ppaEdxTGc?oc=5",
-   "medio": "Mate al Aro",
-   "resumen": "",
-   "publicada": "2026-12-23T10:49+00:00",
-   "enlace_es_google": true,
-   "id": "b8d644514a43",
-   "etiquetas": [],
-   "detectada": "2026-12-23T20:53+00:00",
-   "vias": [
-    "Google Noticias · Euroliga"
-   ]
-  },
-  {
-   "titulo": "Aplazado J.9: El Sevilla Cajasol busca el liderato perdido en la gran batalla del Olimpic de Badalona",
-   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT3FIcGt2MnIzUkNqYzNwdU1jSGpSRThPNWJvUkdkcjR0RzQxczlLdEdHSF9VbXpteTBpZ24xRTROYjdOTHhmQWJ2Tm9mb0VYTWwxTFBoT1VVN05UMEFjSGpOQ2RGMDdmQTk1R1EwSTlrV1JaWFNlRHJ3UjgtYTYtemJZbU1qc3pZWWxhSUdITWpfRkc3Ykk0bGUyMDMzbndpTURadXEyamxpRkJfX3V6TF9QZFlYMmdZOTU4WUprV29pRTdDRC1BSnp1Zk5GLWs?oc=5",
-   "medio": "Federación Española de Baloncesto",
-   "resumen": "",
-   "publicada": "2026-12-23T10:47+00:00",
-   "enlace_es_google": true,
-   "id": "470fc5a2cc96",
-   "etiquetas": [],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Google Noticias · Primera FEB"
-   ]
-  },
-  {
-   "titulo": "DAZN abre gratis 14 partidos de la Liga Endesa en Navidad, incluido el Barça-Real Madrid",
-   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUmJKeFRrVk9PZThhUWlTTjhYSEJfMW5xa1poUFhITzd0dmx3bkNmUEFheWhkMjNkNkxqUzFMeVVhMHZZZHliQzZfRlc1MDN1UFpyelppXzRrQVdxcDU1RzlldXFPdVNaUUFoM2xtY0ZGNFJRLU05bEJ2UHdTbVVMVGJCcThTR1cxYmQxWkZTUU9ENFpYWWJhV1o5Y3BsUkFEMkFvZHBDeWNYN0hFcTF2N09PSHVVNi1zb0FDcDVZZG5LdmhaMzNmbnUxN0VQZw?oc=5",
-   "medio": "Revista Capital",
-   "resumen": "",
-   "publicada": "2026-12-23T10:47+00:00",
-   "enlace_es_google": true,
-   "id": "39afa37f0dfc",
-   "etiquetas": [
-    "acb"
-   ],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Google Noticias · Liga Endesa"
-   ]
-  },
-  {
-   "titulo": "Zalgiris - Valencia Basket: horario, dónde ver hoy en TV y canal del partido de Euroliga",
-   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd3JPOEcyZzJWQWxVRDFXc2RfUjZ3eDUweFdwc1NEbXNaM081TEVOTEJ6QmVPdWdOSV9HMTFiWVo1YVRDbTVzd3RVM1JHQjhXYjhtbDRjTHl6Yzl3UnVKTUpyVkhIWGktQVVLY0QwSmhXU0RrT1NualdaeWEwSkEyRDgyVkY2ellNOF9RcVZma2VNMFRFVTJlSlNKM2ZRbElqTWRHY3BCa2tDanNBbEptUGx0d3k1ak9Ga2FxeEpYOVd6UdIBwgFBVV95cUxOSl9BQ2g5MWN4b3B6am9aSENmeG0zc2tGY3RnSmMyTDZBSUpwcnRRclJtdjhhd2tRZVFoSjBONV9Qa2h5Z3F0YzVJTnA1WE1YUU9ZdVZHaHFNRC1EUEY1eWVsRXdmUFJFMHkzbExiUGRxQWRMcTJZeUw5R3VPcGNuMDNKNHN6UG8yYlFUNS1jaThKS0g1MWgtaldhR0tNMjE2MDV3ZWZMWTViY2l1TVlSa25qYWdqZWJueDVBRWtmUkVXUQ?oc=5",
-   "medio": "MARCA",
-   "resumen": "",
-   "publicada": "2026-12-23T10:45+00:00",
-   "enlace_es_google": true,
-   "id": "9f6ae77dc662",
-   "etiquetas": [
-    "euroliga"
-   ],
-   "detectada": "2026-12-23T20:53+00:00",
-   "vias": [
-    "Google Noticias · Euroliga"
-   ]
-  },
-  {
-   "titulo": "El gran problema de Aleksander Sekulic en el Barça de basket: el secreto de su mayor dependencia",
-   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTGNxaE1CNWtleW1Wd3pYT3VCZkxYQ2tJTE1aSC1mTWtRamNfcUFaOW5mVEgzSjdFVGp1bDkyUzE4T3NmQUE2V3k5RnRwUWJPc1FnSWtrZktFRUNGT0xxM2lHSXVUcnJWNzE0azhObXRvOXdsWlEwTWMxSXZxSU1zRlFMYVhjMldBMnhKbzNuVjREZlQtNDI3UXd1VDVGTElpeVVtZkpQQlk1YnJ6UGhFaFFZSEtidzdPYzk5azIzSTUwcjNSZDNpdkplOVZ3c1c0azZ4QnpYclVOdk9xN0pn0gHkAUFVX3lxTE9UXzNDX0lzRXJLMkUtZ1NxQUtxYVF6X3B1RzRnVGk4bFpXaC1VLVVaQlFUT1E4MzdWTHhJdjR5Zzd6WVhDX2laZUxwaVViaVAxU2dpUU5tQjY4UEpIMmJiTzRkdGdsUVpKSHZVcnhDMzRCTjBLMXpYWE92ZGd4SFVZU3Fuc2NZdXpHZERJb1lZbEljRkZMbUxZX2FIQUdaM1BHa1dTQnoxTW16UW1FUU9jTFZhQWlfTjFObS10TGd0Y1ZDbGt3NGk1emR3YTUxNkVSZ1VXN09DRnpDLTZFcDgweEtPUQ?oc=5",
-   "medio": "Crónica Global",
-   "resumen": "",
-   "publicada": "2026-12-23T10:43+00:00",
-   "enlace_es_google": true,
-   "id": "157ff616841a",
-   "etiquetas": [],
-   "detectada": "2026-12-23T20:53+00:00",
-   "vias": [
-    "Google Noticias · Euroliga"
-   ]
-  },
-  {
-   "titulo": "DAZN regala Unicaja y Liga Endesa por Navidad: ¿Qué hay que hacer para ver todos los partidos en directo y gratis?",
-   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZE9CQVNtNUk0Z1l1d0wtRko3cVlwaUduUl9NRzdISEc2bEFycDJsTkp1LXAyNUtSbHpYcUwtNXU1ZmNjWjBWY2kwdFBVNEVjUkJZZTFqX3Y2QzAwOWtzYjdLM3JHcXNpcE1ZT0k2Q1B2NFZwczhabHRvd0poMEJNYVdYRXdTejBDZkI4NEpIRWpIRmUtYVpNQlUtdG1lVngzcm9DVGU3WGNEUdIBrwFBVV95cUxPNkhoSFdzSjZaaUMtQ2VZVFExSWt4Z3R2UHpXQ2R3cjVOcmUzaGNGS0hiRGo2U21FWkU4VjZMelBWeFZQb2RaM0VBMVNfRTY1Q25uSy1jaXVrZENUWWN6VTdtMUR2NUNkS3RqNDJqYWJqc252aGpPQ3Z5Ty12RnRJck9Hd3RfdlRBOEF2TFBlRkJ5X2NFakNOZEFYVlh5akNoRUc0LUt6QmtER2FhSVZF?oc=5",
-   "medio": "La Opinión de Málaga",
-   "resumen": "",
-   "publicada": "2026-12-23T10:35+00:00",
-   "enlace_es_google": true,
-   "id": "7f7ad101e471",
-   "etiquetas": [
-    "acb"
-   ],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Google Noticias · Liga Endesa"
-   ]
-  },
-  {
-   "titulo": "El Mirai Euskotren gana al Inversus Gernika Bizkaia en el derbi de Maloste (73-77), y el Kutxabank Araski no puede ante el Casademont Zaragoza (72-93)",
-   "enlace": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQOFo3ZVNDSGJ2ZGl1aEZzLUhId200QnVhZTROd0prbGZmTDkwTmlScDZreWh4UTFMUXExMEpwV29vTFZ3REVpTW5GTTFrdVpLRUxjcU16WkxKVUJjT2tpeWtIVDdXN2gxcEQzU0p3dThCeHkyNVo2R0Z4eU0wT2ktYllLay1lRlVfWnBoZldnSG5jMVhOTVJ0Q2N4TXFoaDdaYWlJZG5xdjVqY0FDTW85cFFHVUxXQ2xEM3NoREZTdTV1cUhKdUV5NEllRGM3ZFhrMlY5SGZpeWd2RkxBRDdMN3lqclNDNnkzMW9xZlllY3pZSzRlWEJnTW52cUhUVllhbUtZSXJSa3VYZlViTThMWTRVXzc2T0NndkYtblZzM3dzaUtkRXlZZ1FtMjRsYUJU?oc=5",
-   "medio": "kirolakeitb.eus",
-   "resumen": "",
-   "publicada": "2026-12-23T10:29+00:00",
-   "enlace_es_google": true,
-   "id": "5470b084599e",
-   "etiquetas": [],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Google Noticias · Liga Endesa mercado"
-   ]
-  },
-  {
-   "titulo": "Waterpolo: España - Hungría, en directo | Christmas Cup",
-   "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdlotM09ZXzIwekQta3ZnYjI4OUgtaUpJbDBtaUM4bk5aU3JraWtneEQwazA0VTMwcmZmTUxIaHJvUE9rdUMzaEs3S29Xd1J4dEZQelZJN2F2Z2plVXNwalJUNFhkQWwtWkk1MXZuQU1JdmlXMEEyV2RpVjBnNkNTZnk2OTlKRnM0UGtKanJwVFk1NFU?oc=5",
-   "medio": "RTVE.es",
-   "resumen": "",
-   "publicada": "2026-12-23T10:24+00:00",
-   "enlace_es_google": true,
-   "id": "20f93c55f37b",
-   "etiquetas": [],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Google Noticias · BCL"
-   ]
-  },
-  {
-   "titulo": "Ryan Vincent, el niño que ya hace historia en el KIDS&US Manresa",
-   "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYnBSNk9jMVE5OFBUWUZUckVVM015VkdIRGpSY2p0by1kRkhrQmlueFl0LUtia0F5aDB0SzZFWDl6cmZpcGdvOHJLejFzYkpTSGVoQk1fMW4wREhPeDBqRFVZdUNROW5VaThJQTRVNFJ2V0wtZmUtd2N6SjlGTUJZdlZSNzAtR1pBQXFDTmlB0gGOAUFVX3lxTE1KVFZpaVlQczNWanNqcVdESU1WNWl6alF5TzN2bzJLUDJDckF3QkpISzh4Z3h0YXJ1ZllfOXRYSEJ6aG14dWpydW9MUENocUxSa2NQcHlNbjFvZDZfMjRkSGpyXzloRUd6Zkt4LVRnMG1LUnRxd2QwbXFXRW9wY2NnX0FrYThPdFpxSnZQYVE?oc=5",
-   "medio": "SPORT",
-   "resumen": "",
-   "publicada": "2026-12-23T10:22+00:00",
-   "enlace_es_google": true,
-   "id": "83cfd9021d15",
-   "etiquetas": [],
-   "detectada": "2026-12-23T20:53+00:00",
-   "vias": [
-    "Google Noticias · Euroliga"
-   ]
-  },
-  {
-   "titulo": "Un jugador del Manresa sufrió un presunto caso de acoso sexual",
-   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTXQzV3p0SjMyZEJKa0lfSmU0NTlqdDBTYVVHcGtRMlJ6SlAxRENLbEdBSmNfcFlKa19JSVdobGg4UkRvM1Z5SndzWjhqbEJPQmpBaGp6YzhMQUxRdm5OY2hSdnktNExfd2hHYi1SQWtRTk9oVDN5MmtIcU1ObzFBUWxLODU5cUpnZll0SjUteWZBVk54SGNGSVVSNG9paWhDVVlfU9IBpAFBVV95cUxNOWFrd1VzVmwyMDJtdHI2cG5aNkJvcVhuRzVyeFh0RS1aQzVQWWxFcUg4NDE0UDNmdDlxaERSTVMwZC1JcHZISG0zSmxIT2tJNFlyUWhzWW5sWFRZNUduSi10TzFBUG9IclV2RGUycGo3Y09MOW5zRHpRQkFQbk5JN0RrTHBkbUhJeUxjRDBfZnpTaWhBcE5BOFJaMllhVXhua25oYg?oc=5",
-   "medio": "MARCA",
-   "resumen": "",
-   "publicada": "2026-12-23T10:21+00:00",
-   "enlace_es_google": true,
-   "id": "6ef53ed0a63d",
-   "etiquetas": [],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Google Noticias · EuroCup"
-   ]
-  },
-  {
-   "titulo": "Nacional y Millonarios se pelean por un nuevo fichaje clave para 2027",
-   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXZvRE1NeTdrT2RlUEhQYjFQWWYxT2pMeWdPcmZyOEp3R3A3YUtkWDBQN1J6R1pTOEZ3LW5RSEh2cGhudGJqOTZtM3AxU0tOeXdFSktXSkN0VmU3RjFNMk9pY3Z4TFVqVTQzZW5KV21rajgxVG5vckxNckRWSHMtNXlDTGZBWmdISUlUOWFiWEo1TlFXVlNPMdIBmAFBVV95cUxOandvR0JoaTMxUm1SZ1RsTU0taWwxN1FqSXFIQ0ZwY2NQQ1VoSXJJQllLSmZRVjBXNE9XbkV4WWxLZnNVZkl5dnNyckstUkpLVm8yUnNycDJnYnozYmE2WEVMQ2VSRlJoY1VtM3BjNW12ODBoR3RZRDRHSXJwRkZqanNpLXpUSEd0ZGJNN0ZwNDRIZUYyN2FmNQ?oc=5",
-   "medio": "MARCA",
-   "resumen": "",
-   "publicada": "2026-12-23T10:17+00:00",
-   "enlace_es_google": true,
-   "id": "0900329a5bc4",
-   "etiquetas": [],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Google Noticias · Liga Endesa mercado"
-   ]
-  },
-  {
-   "titulo": "Detenido un hombre por grabar imágenes de carácter sexual a un jugador de baloncesto del Manresa",
-   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOXhadURYeENoamVVWkZZOTE5NkpIejVENkFDQVFvdjVRWGo2T2tFdHNlNWEyRHJ3RWdZdVRFM3dqSUZ0bEtCU1VQYVlqdWNkdlllclZUSUZEZVNLc3BNVy1zREhZVG9kNFpqajB5MGl4c1FLZkFTdVFaMGlKUGl0bUV5TFpkS1ZZQ0hDXzBZZU1VVjRTTXliNWlHX1h3SXVFNGd1dHNUbXdTQ0J1YmZXMnZvNHR4VGhYZ3hPQlV2bzhIWUJUcFAzbzM5M1d4Z0ZNQ29iMTVadXBwTXNLOUU3QjBna07SAfgBQVVfeXFMTy1tSGNRYkZVNkRxbHhxXzdfWnhBNkRUSEdkRmppNnhETUNlRHkwT3ptV19QblI2R1ZJNXVQaEl4bk1QQ1JfZm5oZDU1QWRrNDZJUkVURXVEMUdieDFOU2FjQjBxWVZSQjc0MFc5YjJhdGthZl80M0tzdGd1aTJqcVlzMS13TW1qcTVPSkRlOEhTZmpGMHdZZHlfT1FjLTNBTGF1SDFlbjF1NGVIUURHNHBiMUhYLU5CUnBUSTNSNGtYSjVkaHlGNHNpSEI4UzFVandBM2N0ZTVoSWxhTWVocEJCTC1MZTA1RlY4OWg2Z0hLYzZWQjdaRGY?oc=5",
-   "medio": "Cadena SER",
-   "resumen": "",
-   "publicada": "2026-12-23T10:12+00:00",
-   "enlace_es_google": true,
-   "id": "07f591247f50",
-   "etiquetas": [],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Google Noticias · EuroCup"
-   ]
-  },
-  {
-   "titulo": "Voleibol: Andalucía - Heidelberg, en directo | Supercopa (f)",
-   "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb2NVZGhoaGs0TExUbXVtVTJ1UnRDWEl3LXZkSkVBSTdFdEtzWE1fZ2JkOG1KYkFpOUpqd2U3SWUtQlhHRDZfLWNpOXg3bzg5VklWM25FZVdVTzM0eWU5WmwtSkxSZjVENTkwMUQwamtYdHNUbFUzSFpjRlBaOGtCd3BacUQzaEdoUVplQUpseTRyb2M?oc=5",
-   "medio": "RTVE.es",
-   "resumen": "",
-   "publicada": "2026-12-23T10:07+00:00",
-   "enlace_es_google": true,
-   "id": "def638add4a3",
-   "etiquetas": [],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Google Noticias · BCL"
-   ]
-  },
-  {
-   "titulo": "Un jugador del Manresa denuncia haber sufrido acoso sexual en el aeropuerto de Barcelona",
-   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVDZhVkVCdlZLVnI1cE81eUxYM3NPU3pkLXdadkhqX0M1RWJ6a2d3M3dQOXVERHEzV1pIdHN6V0hxUFhiYkVJUmxoX095WHlXbWtZaE5xMHUtSkZ4RlRuTGhaOS1nR2Mwa01JdTlHcXhNN2VlcEtYOThEQVp3RFNFaG80NXpZTjVnbmZqMnZEaGNyUUxESGt6ZWJ3ONIBmwFBVV95cUxPby1oc2hBdjNqTGhPcHdnaG1IOXd0eDFLNmhYemJ0SjUwQkcwb1lJM09jZHRhYVBuXzRPWC1VUUlBcFE5bnJoVHJmcWwtUDJCb2oyQ1A1S3U2Y0tmUlFNUGtxQnBxcDBjZVBZM1BkVnZCd3o3cDh1b3VLOERuZXlHZ3dSUlo0bnpyRzRSWTkydjlZdHFkUFlELXR6WQ?oc=5",
-   "medio": "El Mundo",
-   "resumen": "",
-   "publicada": "2026-12-23T10:06+00:00",
-   "enlace_es_google": true,
-   "id": "17190ee1cf28",
-   "etiquetas": [],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Google Noticias · EuroCup",
-    "Google Noticias · Liga Endesa"
-   ]
-  },
-  {
-   "titulo": "Un jugador del Bàsquet Manresa denuncia un caso de acoso sexual en los lavabos del aeropuerto de El Prat",
-   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYnVCM0p6QUlaVHNyOVBDX0NiYjF5VXpVdVV3RXJsbGRncmdSbE40RkFnLVlzRW1RalN0MUhTUlY3WXBGMG9GNjZFZlVleTN6TDIyeDFkeUxFWWhUQVBQYzlwRE93dU1MamNJYjlnMjhsY19samhVT0Nkbi15ZWR2WVBjVU1EYlJ1c2Jqc3RkM1M0cDgwTUE2MnFOV3JDNi1XS2RUUDI3emxpWUN3cHhkLXdsOTJCY1B0WU9aeE5OTTNoU0RRbmdXQ1BDOThDbnEzdEoySlp6cUJjVFFK0gHiAUFVX3lxTE1oVDJsTFFPOEJXWTFzLVAyb01ZUUljMnAxb1hOS1ozdVVWeDlQMk5VdWhZTk1EYlVrQWdfdzFYeUJUWjdkczJmUUN1WDRmTlBmam9PaExPOVprSGs0ZzJ1RThyUzRWWFM4X09Fb1hqWENaalBrbEtJbnM1QkpMRWdWWnRhVXZiMTRkdHNzakRCR1N5d21oR0RzTFd0OTVlTkxqVWt0MldJVmpPTHhiU0FUdUJCTkoxRjFyNjlpeHJRbEcwMGkzN2pmajR0NHZyT2RMNzFuRWVfTUExWVFXWDZnaVE?oc=5",
-   "medio": "La Vanguardia",
-   "resumen": "",
-   "publicada": "2026-12-23T09:50+00:00",
-   "enlace_es_google": true,
-   "id": "7635c4599690",
-   "etiquetas": [],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Google Noticias · EuroCup"
-   ]
-  },
-  {
-   "titulo": "Doncic y Jokic, primer cara a cara de la temporada: los Lakers ya ganaron en Denver sin el esloveno",
-   "enlace": "https://www.solobasket.com/nba/doncic-jokic-primer-duelo-lakers-nuggets",
-   "medio": "Solobasket",
-   "resumen": "Doncic y Jokic se miden por primera vez esta temporada. Los Lakers ya ganaron en Denver sin el esloveno, que llega con 36,5 puntos de media ante unos Nuggets con 4-6 en diez partidos.",
-   "publicada": "2026-12-23T09:48+00:00",
-   "enlace_es_google": false,
-   "id": "f31182b0fd68",
-   "etiquetas": [],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
-    "Google Noticias · Euroliga",
-    "Solobasket"
-   ]
-  },
-  {
-   "titulo": "El Movistar Estudiantes busca un nuevo regalo de Navidad ante sus ex del Fuenlabrada",
-   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTGRualNJX09iOXloaXM4MjIyVi0weWNSRlBJYXhuSTNKLS1oUXozSWdDclhsWGladDRjZlVGTjVyWDNheVcyVll4MVcwbHZmSEVpT3VvX2lZcUNwM0NUa0hPOEI4Mm5IN19rdjhxYms3Y09VMVNQZWFCU0FTTnYwUnQ0dE92QkRRSVJyMUxmQ0ZXcXBsbUxrdUZVQk94eF84dFEzcjJvbnBVbFZneE93WUtOYVZKaDFxXzhtWk1n0gG-AUFVX3lxTFBHWWs3VGN2LUpyUTZnRjkyUjNVb01YOEJoWnhjbU0tY3U2MkhKbGpPVlRBVGlIUmRONTg4ckl6dURTeVNINW9FWHJXNTBuSlVvMzc3X1B3OHRwM2NCdm5CbFc0dlgtbVd1SHY3WmNTZHJPMWExbHd0bzRlajE3SHdNLTBWMHlQdWtLT2dyd3JiS29SZldnQ2hhVXVuZmFqd3N2SlNnT1MzR243X3lMODlKZUkyRElEdjVBUnNTSXc?oc=5",
-   "medio": "MARCA",
-   "resumen": "",
-   "publicada": "2026-12-23T09:47+00:00",
-   "enlace_es_google": true,
-   "id": "f5e8fe1a0e57",
-   "etiquetas": [],
-   "detectada": "2026-12-23T15:40+00:00",
-   "vias": [
     "Google Noticias · Primera FEB"
    ]
   },
@@ -5520,6 +5698,22 @@
    ]
   },
   {
+   "titulo": "El médico personal de Maradona, condenado a 10 años de prisión por la muerte del exfutbolista",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNW5sUDdwLXJ6VEF0eWlnQ0RBUmY3QVZEUWo1VDlZRzF1WWR1QnZhTUkxTmRaM25OSmY0SnJudS1OaWFadmdqQXlab1dVVmstR2JXUzdZelJyUDhELWhqMnZfQTFGX3ltTjRVcFpXN2hPZng3Z2JlZkVxQ29FNDM2dEtKd1R0dkR3T1lKbU9oOTZiYk5TcFZPRU52QndDN1lqa1pSRmU0cXYzWEtSMTJLc3puTlRKaVHSAbwBQVVfeXFMTm1fZnoyZWcyaUZBSGtKbWJqZnUzRTYzS2g2ZFFXQnFhTWZ2Sm5pZHBUQUpmVTB1a1ZKYVgtZDdVUml2bEFSaTI1TzMtS0s0ZEhQQ1BxQXNzcE9TRlN4SldJa3AzSC11MzJpMzVYWFBIczNSdXk5RW92OHlVSm9ZQWtKakd4TmtGby1WNml5Z0ljMk1KRDVFaVVWTzhadkMzcjI2Z3BOanFVMl94MFo0dUFBV2ljdjBqbmtkRkk?oc=5",
+   "medio": "La Verdad",
+   "resumen": "",
+   "publicada": "2026-12-22T18:45+00:00",
+   "enlace_es_google": true,
+   "id": "fcd2ad23f04d",
+   "etiquetas": [
+    "ucam"
+   ],
+   "detectada": "2026-12-22T21:35+00:00",
+   "vias": [
+    "Google Noticias · UCAM CB"
+   ]
+  },
+  {
    "titulo": "La acb muestra sus condolencias por el fallecimiento de Francisco Javier Fajardo",
    "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOVRodnREQ0NhbDJkbTROWGJRQnFLVjR3NUplV0xnWFZablF0WHJyeXhiWmdnSmRPYkZhSXQ4UXRsUEZacEx4THlUMVhIVVNjaUxuTkFjOGM3M3p1MzhMZ2JTTG1EcFA4XzVyODZwRWZ1SDRyZTRCTThvQUtYUzgtVl9aTXdlYlpPdVhoRG1XOUo2bFlkTWVMcFhmc1REa2FQTjBCWTBiTEk4V0d3U29ocjN4S0dWVXEtM2dxMQ?oc=5",
    "medio": "ACB",
@@ -5535,22 +5729,6 @@
    "vias": [
     "Google Noticias · Liga Endesa",
     "Google Noticias · UCAM Murcia CB"
-   ]
-  },
-  {
-   "titulo": "El médico personal de Maradona, condenado a 10 años de prisión por la muerte del exfutbolista",
-   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNW5sUDdwLXJ6VEF0eWlnQ0RBUmY3QVZEUWo1VDlZRzF1WWR1QnZhTUkxTmRaM25OSmY0SnJudS1OaWFadmdqQXlab1dVVmstR2JXUzdZelJyUDhELWhqMnZfQTFGX3ltTjRVcFpXN2hPZng3Z2JlZkVxQ29FNDM2dEtKd1R0dkR3T1lKbU9oOTZiYk5TcFZPRU52QndDN1lqa1pSRmU0cXYzWEtSMTJLc3puTlRKaVHSAbwBQVVfeXFMTm1fZnoyZWcyaUZBSGtKbWJqZnUzRTYzS2g2ZFFXQnFhTWZ2Sm5pZHBUQUpmVTB1a1ZKYVgtZDdVUml2bEFSaTI1TzMtS0s0ZEhQQ1BxQXNzcE9TRlN4SldJa3AzSC11MzJpMzVYWFBIczNSdXk5RW92OHlVSm9ZQWtKakd4TmtGby1WNml5Z0ljMk1KRDVFaVVWTzhadkMzcjI2Z3BOanFVMl94MFo0dUFBV2ljdjBqbmtkRkk?oc=5",
-   "medio": "La Verdad",
-   "resumen": "",
-   "publicada": "2026-12-22T18:45+00:00",
-   "enlace_es_google": true,
-   "id": "fcd2ad23f04d",
-   "etiquetas": [
-    "ucam"
-   ],
-   "detectada": "2026-12-22T21:35+00:00",
-   "vias": [
-    "Google Noticias · UCAM CB"
    ]
   },
   {
@@ -5739,6 +5917,22 @@
    ]
   },
   {
+   "titulo": "Fran Serrejón, director general de ElPozo Murcia: \"La liga regular la hemos tirado casi en casa\"",
+   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYll0MUZ4UlVUSjVHVDY2Vy1Hbi13Tm1kTXNGMXZkMWpEZWNyTE9WUEwtbVpuVWs2R3hNZXNtSUljU3pZQmtZWUJnS2ZNRWx6UUViZmpHU2pPQ21Cakt1anI3OGJJcjdlUkhjUldaelJIQ1oxWk11TklhZzExc2oybE5mUFh2ckRhRUZXbXVuQXJLZWllZlVZVWNlRzRSVWxiTmE3U0duWUxhUy1HeHB6MDd2dHhmaTJ2UnFRMkl1TDlibnY1NVdwMlhDNVhoLV9OZnFBalFFT3ZGeUxz?oc=5",
+   "medio": "Murcia Plaza",
+   "resumen": "",
+   "publicada": "2026-12-22T13:04+00:00",
+   "enlace_es_google": true,
+   "id": "6e81c0343b30",
+   "etiquetas": [
+    "ucam"
+   ],
+   "detectada": "2026-12-23T01:45+00:00",
+   "vias": [
+    "Google Noticias · UCAM CB"
+   ]
+  },
+  {
    "titulo": "El Cajasol Coto Córdoba prepara el desplazamiento de sus aficionados para el partido en Granada",
    "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaDZzekN4ZjFwbXBaWTIteEZYcVFBamxVSHFWRDkxNVcyQjBwVHVZWWtGN1FFd052UDJQMjhZTWxwenQ1OU9FdldwSjZEcTI1cEY1bW8zSlF5djBtdWc1X2NSOV9BZlBBb3FQeDhzeXRRWExBVlowLXV2UVFOXzJYdTY5blZVZl91ZVMyLTdKV3hRMmtzd242UTExMHEzeEs1ZHhoVldRWU1zSW5CQ1RJdDJEOUZDT3dyWFVuTHNWdlBabjdsTFpB?oc=5",
    "medio": "El Día de Córdoba",
@@ -5753,22 +5947,6 @@
    "vias": [
     "Google Noticias · Covirán Granada",
     "Google Noticias · Primera FEB"
-   ]
-  },
-  {
-   "titulo": "Fran Serrejón, director general de ElPozo Murcia: \"La liga regular la hemos tirado casi en casa\"",
-   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYll0MUZ4UlVUSjVHVDY2Vy1Hbi13Tm1kTXNGMXZkMWpEZWNyTE9WUEwtbVpuVWs2R3hNZXNtSUljU3pZQmtZWUJnS2ZNRWx6UUViZmpHU2pPQ21Cakt1anI3OGJJcjdlUkhjUldaelJIQ1oxWk11TklhZzExc2oybE5mUFh2ckRhRUZXbXVuQXJLZWllZlVZVWNlRzRSVWxiTmE3U0duWUxhUy1HeHB6MDd2dHhmaTJ2UnFRMkl1TDlibnY1NVdwMlhDNVhoLV9OZnFBalFFT3ZGeUxz?oc=5",
-   "medio": "Murcia Plaza",
-   "resumen": "",
-   "publicada": "2026-12-22T13:04+00:00",
-   "enlace_es_google": true,
-   "id": "6e81c0343b30",
-   "etiquetas": [
-    "ucam"
-   ],
-   "detectada": "2026-12-23T01:45+00:00",
-   "vias": [
-    "Google Noticias · UCAM CB"
    ]
   },
   {
@@ -6029,184 +6207,19 @@
    ]
   },
   {
-   "titulo": "La ausencia de Dejan Kravic, otro problema añadido para el Covirán",
-   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMkhSdUxkaDhUQ1VVTElNUm91Nk5QZjlWRVRJUkhwbkFpX092czA0QmNIcjA5QkxhWXVaVnk2SGpVNlJhTVdVMXhCR0RENEFEUEoxSG9UU2IxMk9RQVFPdjJLRlFRSTNpTnRmVlZ3UjZlbFlSXzZ5dTJHdVJkUldxOGpya2U3TlJ1Nnk2aGp5RnVaVXdrdkhpdXJuajczckI4QTJ2RWRiWFRzd1hTanFFV3lFYjRMMzFMb2fSAb8BQVVfeXFMTndMLXR4Mnh6QVFrQ19MZjRnNnpQNXRQY1VELWJUc0pGVFM5eWFkYW8xY01BUVFwMkVaVWZLSGZsaXEwUWgxY21nSVV6RWpqMjVuYzBSZ3hvT1JBYkltM245T2V1TVNRbVZ0eEF6ZDFkejgxOEd5WjZ3MVRnTENVRjdTMXFOMkhXWVVHU2RJQThRR3VlTEhyWG9CdWthVVk5eGh0bldPU243UFN5em45TURuNXJWdzRaU0tCb2NUdEk?oc=5",
-   "medio": "Ideal",
+   "titulo": "Javier Sánchez",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ0thSWtMMXQ4ZXVqZ3NQQlpUdmFyX21jSEFsZ1lPd1RkV2FUV3RLcmZHUnF0MnBlNGRvdWNFME1FNm9YcHZCTHZVQ0dxMTFmb2ptS3FfRUdjLWhsaEY4ZExjbWVtQXh6cFpBdkZzeUY0OGMydFFKblRkUXZtY0d4NXdHVFRnOS1qd1g5eERxemRBaTFyRTg5VWVBTnNGT2cwbnFIS1FJUjVGNWdpbHVQTHhMTE5IYnZyYmI2UWM0QQ?oc=5",
+   "medio": "ACB",
    "resumen": "",
-   "publicada": "2026-12-21T19:43+00:00",
+   "publicada": "2026-12-21T20:39+00:00",
    "enlace_es_google": true,
-   "id": "9c713a419ad6",
-   "etiquetas": [
-    "granada"
-   ],
-   "detectada": "2026-12-22T01:52+00:00",
-   "vias": [
-    "Google Noticias · Covirán Granada",
-    "Google Noticias · Primera FEB"
-   ]
-  },
-  {
-   "titulo": "El UCAM Murcia CB se juega el segundo puesto de la BCL en la cancha de un Varese en racha",
-   "enlace": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPRDEtR0hVZXZpQlJHQTBSQVNwZ2lMZ2E0TmZQSmRHSzQyT3RndHEwcXVFblA2WUZYZnBQajNKMi1zTGRGYkMwMkhQNmhfWnpQcG9OXy1kODlIaVE4eW1ZeWtOMkY3aXNQVGl2TU1BdTg2bXpHVEotQ0pLd2ZSMXNYTkh0LVRzb1ZCaDVYRHpRamdUV2F4bmVzZVVQZVRsY29ZdUNwaGJWX3JwT2EtTnY5ZlBJMWJTV3htZy1xV2VEdS1IX09HUTRNMUVPODhoVXFrc01oaFRQaENUQ3pMT28zUjJEVTFOcDBwdUdXSXZ4SlRWenU0UC1xb2Z6WDkycjFQdEJXLTczWVdXMlZLcWlDRWluaHpwZURvb3M0T3VOT3LSAaYCQVVfeXFMT2ZkV1czRVBmWkk1cjROUTc3eHF6WkRoaWpKUEMzenh4eE85b0R1TzlHWEt1X0Z5RWpZaFJ5Vlg2UFRRTTJYLUxuNmNiMWJ4OWhQcmo2UTE1NGhFVEw4ZmI2SEEzd3Fkai1ucEFJRjZ4ZzBvaW5kbHR1R2ZlYnRvY2FwVHBYQThpZVEycEJiTEZOSkJqeFBEekl5dnBjU0ZsTlZYYmFJLW5vVzdrYU5DQWYwdk5OTG02RVZiVUROVUpwRWRfbzlTSWNyb0dxaFZIOUlweUhoU25MbTRtQXVveVBkdlRqZVJmZzlWeHhlbFhrU3lLMlpvTzhVeWFlZHduSnRORkZzX0RYZkF1ZEhOUjJwRkc2MEhZMmRPZWdoTG1uTjBQVmF3?oc=5",
-   "medio": "COPE",
-   "resumen": "",
-   "publicada": "2026-12-21T18:53+00:00",
-   "enlace_es_google": true,
-   "id": "460cde60a6f0",
-   "etiquetas": [
-    "bcl",
-    "ucam"
-   ],
-   "detectada": "2026-12-22T01:52+00:00",
-   "vias": [
-    "Google Noticias · UCAM CB",
-    "Google Noticias · UCAM Murcia CB"
-   ]
-  },
-  {
-   "titulo": "El Covirán repite errores y muestra las mismas carencias",
-   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOenhQTG94MUlZampLeFhtZ0gzNGVQNi1mYmpOMzBYZS1EQmxKVVM4LXdYOTEyZl9STFJ0a0xybDNwWjJiQVdqYnFWR1JzdUltMWx3aTBmX2hKOS12ZUk0MlN5UXIycXk5TkRDWFVBWW1PR0hZM2E2Q08xOGdaR3cxYWcwT0RfTVYxMmdNdkFBb0lsbk1LUUhRUUVrMnlYd2oxSmIxLVB3X21CQXIyQnZqcHh30gG3AUFVX3lxTE5EVEtxOVpOajVCdFRzOGpPVTduWkp2MFNXd1VQSDQybU5sZTk1a2pBYnEtM0psQTlLN2pBOVN4dFNMNVhUcFhGX1hjVFpzREVrUktGdDBXQ1dYaDV2TFlMaV9wRWhaU2Z4dll5TGxfWUhCY2traWZjalFOSGxKQWVBUzFUZmJUVk5iNUVnaGdXZS00XzI1cW04YTFySXY2VnY3Y2JuMGsyV1NuMC1rUmh6UXcybzVpbw?oc=5",
-   "medio": "Ideal",
-   "resumen": "",
-   "publicada": "2026-12-21T17:34+00:00",
-   "enlace_es_google": true,
-   "id": "51751a9082a0",
-   "etiquetas": [
-    "granada"
-   ],
-   "detectada": "2026-12-21T19:28+00:00",
-   "vias": [
-    "Google Noticias · Covirán Granada"
-   ]
-  },
-  {
-   "titulo": "El Covirán Granada prepara su lluvia de peluches",
-   "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fbnhxTHJjOGVSQjdxMkVOUHdMTTZvcnZvcEx1QWZJYjBDSU5KQWRvSG5ManhrWjVhU1QwM3VBUXVCRU0zZ2tQTmRORTM4WFlqTW9HN0g4RUl1MUx4S1duUHRjRi1HSDR1WWRhbHptYzdpbjRyY21UbVpR?oc=5",
-   "medio": "GranadaDigital",
-   "resumen": "",
-   "publicada": "2026-12-21T17:14+00:00",
-   "enlace_es_google": true,
-   "id": "31aa0039f75a",
-   "etiquetas": [
-    "granada"
-   ],
-   "detectada": "2026-12-21T19:28+00:00",
-   "vias": [
-    "Google Noticias · Covirán Granada"
-   ]
-  },
-  {
-   "titulo": "Lluvia de peluches para despedir el año del Covirán Granada",
-   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU21mVEFzM19XbXNKVUt5NmFXRFM0enhXMThKb1F3ZjVrMW44ckxFR25GNjdSY2JucTNFeERMdklyb2VFaTRCTzVSdkI2Z19uY1Btem96eTZoSkxkREk0cF8tVFlOZl9PUHdJSFRhYW9LT3FpN3J0LXRndjBnY21BR0YzZG56YU5Gek9SVm1lcmNQX01hLTFaNnM1MlhIT0JvTFVLc1k5Nks?oc=5",
-   "medio": "Granada Hoy",
-   "resumen": "",
-   "publicada": "2026-12-21T17:09+00:00",
-   "enlace_es_google": true,
-   "id": "d02253c59406",
-   "etiquetas": [
-    "granada"
-   ],
-   "detectada": "2026-12-21T19:28+00:00",
-   "vias": [
-    "Google Noticias · Covirán Granada"
-   ]
-  },
-  {
-   "titulo": "El Gran Canaria pega un puñetazo en el parqué pese al combativo Germán Martínez",
-   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN2JDbkE2em11alAzcy15SGprVDBnbTU1RFJBajZjN0ZfQ1pSb19odjRhX3JkZGtUMjAxbWVwNTRDZ2lMUmVMcXRGczVTU0FUak9nYVo4YzBWaGMxTnZIZHBxSkRiaTRNTkRJZEZOeU9raGl6LXk3QXNOc2EwcHdJbDNoRFNHbFFfamo2eERZRkR6aG10NEJZRnIzamNaYTVVNUFHZ3llc0k2WU9vYnNXczhlX0sybk1pNm5YStIBwgFBVV95cUxQbEJ2aHQ2UWRXM3JFQWlfcmJnZ1dxMW9HQkd5UDc2dGtGbTlvVzVqbWotUXNhMmJzQlA3NmtCU0dJanVFRkhCTlFGdm8xWVpJZ0YtNVhXNGNMbHd1STlLVldoZ2gtUUhrY0M0YU1SNEUtek1Na1BYZzMtMndjSVJSQlNzdlZrOUVlNkQ0YjdacUdrTWRrN2JfX0VUS283TW5pbHZ4NDlXbjJPc0ZndlpKWjZFMldsb2NKLWROZVNFMldzdw?oc=5",
-   "medio": "Ideal",
-   "resumen": "",
-   "publicada": "2026-12-21T16:45+00:00",
-   "enlace_es_google": true,
-   "id": "2d66e1edddd1",
-   "etiquetas": [
-    "granada"
-   ],
-   "detectada": "2026-12-21T19:28+00:00",
-   "vias": [
-    "Google Noticias · Covirán Granada",
-    "Google Noticias · Primera FEB"
-   ]
-  },
-  {
-   "titulo": "Una lluvia de peluches solidaria tomará el parqué del Palacio de Deportes este domingo",
-   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUTdVdmdONHR4bENfRVBydzJuT25SVjNvT2Z3VlVIbzhUN1VHUHJCVVYxajhZcllEWjJTbWswWWdBdFZ2bWpMbzRsSkpBVWFXbG80QVA2SDJzakRPMGx4TzJzQnZxQ0FSUXdnU1lSUW0yanM1NHBUcWFmQlpjeXlWeG1ka3dqSDVsdjBESVFBaU9GRi1yQnJqcVlEVlZTbURIazhwdHNsb0tIaEhOb3NfSW81RzNDcWh3VEEzUF9UamdZQUEwTDdn0gHMAUFVX3lxTE9yelNoLTB2SlhKd3U0TkxVQnNQOGFCSW1zYTczdDl5c2pOUDdXNkNTeTdybHZQa0RpcS1jLWFRNkViM2xrYXZZck5LUWU3ajBGMnFtRDRuYTNYQW5wTzQ5alRTb2NlT3FTdm53TnlkYndhVFpVNFFHSGZjYVJrNEZVWGVITnJGYkFDS2ZRaUVmQThacElGTW5jYnFaVE9JMk9LRkIwdE1nUi1zczF0V3Jkb1Q4Z2czRDE5c0JfX3Boa3VXN0Jib2hSNi0weg?oc=5",
-   "medio": "Ideal",
-   "resumen": "",
-   "publicada": "2026-12-21T16:32+00:00",
-   "enlace_es_google": true,
-   "id": "8554db249b90",
-   "etiquetas": [
-    "granada"
-   ],
-   "detectada": "2026-12-21T19:28+00:00",
-   "vias": [
-    "Google Noticias · Covirán Granada"
-   ]
-  },
-  {
-   "titulo": "El UCAM CB, abocado a la repesca europea, cierra la primera fase visitando al Varese italiano",
-   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZ1Z1Zi0yTllHVktjY200RVZibEVxd0sxY0MydndOb3cwNlVIY2dWTTd5bVRXTGxnZFpjVVlyZll1dHRRT1RHbkxJSGo1d3JpZ0h6RWJFZ2s5SkpYNFhMY2ZfT09wNXNqbFFGbkxsYnBfZzdSOWFyUlNaQmlOTFRZaHpfdHBLNEw2aVNaUkhLYjNSakdYV0pEWXRYU3NwTW00WEFhUHFYcG9rMUE3SzdWZGxkOGZRZjdraTZKaGtzcFlPWmJIRmN5SWwwT2J1X0VndVBxUE9WMTA1UXc?oc=5",
-   "medio": "Murcia Plaza",
-   "resumen": "",
-   "publicada": "2026-12-21T16:15+00:00",
-   "enlace_es_google": true,
-   "id": "c96fd283c7b9",
+   "id": "345769afd956",
    "etiquetas": [
     "ucam"
    ],
-   "detectada": "2026-12-21T19:28+00:00",
+   "detectada": "2026-12-24T20:35+00:00",
    "vias": [
-    "Google Noticias · UCAM CB",
-    "Google Noticias · UCAM Murcia CB"
-   ]
-  },
-  {
-   "titulo": "La lluvia de peluches vuelve el próximo domingo",
-   "enlace": "https://fundacioncbgranada.es/la-lluvia-de-peluches-vuelve-el-proximo-domingo/",
-   "medio": "Fundación CB Granada (web oficial)",
-   "resumen": "La donación, patrocinada por la Fundación Caja Rural Granada, se entregará a Cruz Roja, Fundación Ave María, Alfa, Parroquia San Gregorio Bético y Manos Unidas El Coviran Granada celebrará una nueva lluvia de peluches con el apoyo de Fundación Caja Rural Granada durante el descanso del encuentro del",
-   "publicada": "2026-12-21T16:08+00:00",
-   "enlace_es_google": false,
-   "id": "b79f34bfca2a",
-   "etiquetas": [
-    "granada"
-   ],
-   "detectada": "2026-12-22T01:52+00:00",
-   "vias": [
-    "Fundación CB Granada (web oficial)"
-   ]
-  },
-  {
-   "titulo": "Onda Deportiva Granada, lunes 21/12/2026",
-   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRnBES1h4RnZiTmdudGNhUDJ6OUlxczZWUlI2cVlPbjRNNm5MMmZsNzV2aWRvT2VZVmpOQ0ZsVldzYlRyWl9BNTBZSkRPem9LQTctV21qdFVWRTBNN2JyMDMxNW9KUUFMMkQ0VHMwVkJhYmQ4UzNPeFJwZDRDQTZ6aFA4TmFtOXJqR0VVRXlwWDc3cVZlNXhZa0JHS2c5dHgyMUlWaHJkQUlSQm5XNm9kNFVSdWVnckxESmpUZVlSeG1FcEZ6NGxMdkZfczJzUE16V2RyeXA5ZUJsLUtWMUFvQzEzY2daY3VGRjdDa9IB7AFBVV95cUxNc3pfTThpMUNTQlR5MVliQ3E3Y3NGZ0k3UzlXR1ZUUVhkQ29KT3FiWVZUczN4LXVnQ3pPWlJFb0hUN1hWWTJYbEV3clRCMnJrTnd5TVdka0V0N1h2WUl4a19MbDFyb3haMVNYanpHNEJVRHJ4X0o2SGw4YmpjY0F2SG1BYThaWEtsMHJLdkEyb3RoZTlTRHZld2xQbDRoU3JMeUtsbF9lVEIxT0liRjM3V0VmcHRnSmFMT3Yza2xmU2pINDJUSFFJRnI5WVEtYXFOeFMxWVJYZUdIVWdWaGJxaXZLT09ybHRCS29jXw?oc=5",
-   "medio": "Onda Cero",
-   "resumen": "",
-   "publicada": "2026-12-21T15:30+00:00",
-   "enlace_es_google": true,
-   "id": "2a4726693136",
-   "etiquetas": [
-    "granada"
-   ],
-   "detectada": "2026-12-24T07:31+00:00",
-   "vias": [
-    "Google Noticias · Covirán Granada"
-   ]
-  },
-  {
-   "titulo": "Las razones de la caída en picado del Barcelona",
-   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaXBwNllRSXR0ckNDUm9yazlrVGdCQURLUV90UG1WTFVNdGJsam03amEzNWZtTTczcDlqVVhMRGl5ektOTk9MOUZzcGVKSmRxR1ZXN2tlRnJqbV8yaVQ4T2ZEU2xscWp3aEVNRDFNbHU2cXkzRk9WcHBNVV8wT1NuVmtKc0VwRGVtcHY1ckRuRUZ4bDZFY0ZGTi1pMUk5b1JEbWpZenJRT3VBVzlpa2hBWk03dGl6SzYtUnJDRg?oc=5",
-   "medio": "Flashscore.es",
-   "resumen": "",
-   "publicada": "2026-12-21T06:05+00:00",
-   "enlace_es_google": true,
-   "id": "ba42dc8c535f",
-   "etiquetas": [
-    "ucam"
-   ],
-   "detectada": "2026-12-22T21:35+00:00",
-   "vias": [
-    "Google Noticias · UCAM Murcia CB"
+    "Google Noticias · UCAM CB"
    ]
   }
  ]

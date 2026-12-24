@@ -1,28 +1,29 @@
 {
- "actualizado": "2026-12-24T15:06+00:00",
+ "actualizado": "2026-12-24T20:35+00:00",
  "fuentes": [
   {
    "fuente": "Google Noticias · UCAM Murcia CB",
    "ok": true,
-   "leidas": 43,
-   "guardadas": 43
+   "leidas": 40,
+   "guardadas": 40
   },
   {
    "fuente": "Google Noticias · UCAM CB",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22UCAM+Murcia+CB%22+OR+%22UCAM+CB%22+when%3A3d&hl=es&gl=ES&ceid=ES:es"
+   "ok": true,
+   "leidas": 27,
+   "guardadas": 27
   },
   {
    "fuente": "Fundación CB Granada (web oficial)",
    "ok": true,
    "leidas": 10,
-   "guardadas": 4
+   "guardadas": 3
   },
   {
    "fuente": "Google Noticias · Covirán Granada",
    "ok": true,
-   "leidas": 24,
-   "guardadas": 24
+   "leidas": 16,
+   "guardadas": 16
   },
   {
    "fuente": "Google Noticias · Olga Lorente",
@@ -46,13 +47,13 @@
    "fuente": "Google Noticias · Liga Endesa",
    "ok": true,
    "leidas": 100,
-   "guardadas": 100
+   "guardadas": 99
   },
   {
    "fuente": "Google Noticias · Liga Endesa mercado",
    "ok": true,
-   "leidas": 39,
-   "guardadas": 39
+   "leidas": 48,
+   "guardadas": 48
   },
   {
    "fuente": "Google Noticias · Euroliga",
@@ -63,20 +64,20 @@
   {
    "fuente": "Google Noticias · EuroCup",
    "ok": true,
-   "leidas": 71,
-   "guardadas": 71
+   "leidas": 69,
+   "guardadas": 69
   },
   {
    "fuente": "Google Noticias · BCL",
    "ok": true,
-   "leidas": 46,
-   "guardadas": 46
+   "leidas": 44,
+   "guardadas": 44
   },
   {
    "fuente": "Google Noticias · Primera FEB",
    "ok": true,
-   "leidas": 91,
-   "guardadas": 91
+   "leidas": 86,
+   "guardadas": 86
   },
   {
    "fuente": "Gigantes del Basket",

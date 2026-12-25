@@ -1,23 +1,22 @@
 {
- "actualizado": "2026-12-24T20:35+00:00",
+ "actualizado": "2026-12-25T00:46+00:00",
  "fuentes": [
   {
    "fuente": "Google Noticias · UCAM Murcia CB",
    "ok": true,
-   "leidas": 40,
-   "guardadas": 40
+   "leidas": 37,
+   "guardadas": 37
   },
   {
    "fuente": "Google Noticias · UCAM CB",
    "ok": true,
-   "leidas": 27,
-   "guardadas": 27
+   "leidas": 26,
+   "guardadas": 26
   },
   {
    "fuente": "Fundación CB Granada (web oficial)",
-   "ok": true,
-   "leidas": 10,
-   "guardadas": 3
+   "ok": false,
+   "error": "no es un RSS válido (<unknown>:94:2: mismatched tag)"
   },
   {
    "fuente": "Google Noticias · Covirán Granada",
@@ -33,9 +32,8 @@
   },
   {
    "fuente": "Google Noticias · Jaime Nadal",
-   "ok": true,
-   "leidas": 5,
-   "guardadas": 5
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Jaime+Nadal%22+UCAM+OR+baloncesto+when%3A3d&hl=es&gl=ES&ceid=ES:es"
   },
   {
    "fuente": "Google Noticias · Noelia Gómez Mira",
@@ -47,13 +45,13 @@
    "fuente": "Google Noticias · Liga Endesa",
    "ok": true,
    "leidas": 100,
-   "guardadas": 99
+   "guardadas": 100
   },
   {
    "fuente": "Google Noticias · Liga Endesa mercado",
    "ok": true,
-   "leidas": 48,
-   "guardadas": 48
+   "leidas": 50,
+   "guardadas": 50
   },
   {
    "fuente": "Google Noticias · Euroliga",
@@ -64,20 +62,20 @@
   {
    "fuente": "Google Noticias · EuroCup",
    "ok": true,
-   "leidas": 69,
-   "guardadas": 69
+   "leidas": 66,
+   "guardadas": 66
   },
   {
    "fuente": "Google Noticias · BCL",
    "ok": true,
-   "leidas": 44,
-   "guardadas": 44
+   "leidas": 43,
+   "guardadas": 43
   },
   {
    "fuente": "Google Noticias · Primera FEB",
    "ok": true,
-   "leidas": 86,
-   "guardadas": 86
+   "leidas": 84,
+   "guardadas": 84
   },
   {
    "fuente": "Gigantes del Basket",

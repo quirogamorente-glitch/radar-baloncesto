@@ -1,10 +1,11 @@
 # Radar de baloncesto
 
-Actualizado: 2026-12-24T20:35+00:00 UTC. Avisos sin verificar: comprobar siempre en la fuente. Si no hay enlace, la noticia viene de Google Noticias: buscar el titular.
+Actualizado: 2026-12-25T00:46+00:00 UTC. Avisos sin verificar: comprobar siempre en la fuente. Si no hay enlace, la noticia viene de Google Noticias: buscar el titular.
 
 
-## UCAM Murcia CB (66)
+## UCAM Murcia CB (63)
 
+- 2026-12-24 21:48 UTC · **Unicaja Basket, décimo en la Liga, busca la Copa tras cerrar invicto en Europa** — Mate al Aro
 - 2026-12-24 17:53 UTC · **Calendario Liga Endesa 2026-27: Partidos, horarios y todas las jornadas de la temporada regular** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/calendario-liga-endesa-2026-27-partidos-horarios-jornadas-temporada-regular/
 - 2026-12-24 13:15 UTC · **Broche de oro al deporte de la Región de Murcia** — Asociación Española de la Prensa Deportiva
 - 2026-12-24 12:45 UTC · **Alonso llega a 350 partidos en el Ucam Murcia con 190 victorias** — Infobae
@@ -67,12 +68,8 @@ Actualizado: 2026-12-24T20:35+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-22 05:00 UTC · **El UCAM Murcia lucha por el factor cancha en Italia a la espera de un posible reencuentro en la Champions** — La Opinión de Murcia
 - 2026-12-22 04:35 UTC · **Temporada Nemanja Radovic** — ACB
 - 2026-12-22 01:58 UTC · **Partidos Nemanja Radovic** — ACB
-- 2026-12-21 22:39 UTC · **Previa BCL jornada 6: Bilbao, a una victoria del Top 16** — piratasdelbasket
-- 2026-12-21 21:22 UTC · **Las cinco mejores jugadas de la 13ª jornada de la Liga Endesa** — kirolakeitb.eus
-- 2026-12-21 20:51 UTC · **Bilbao, UCAM y Girona, tres partidos en hora y media: lo que necesita cada español en Europa** — Solobasket · https://www.solobasket.com/internacional/bilbao-ucam-girona-que-necesitan-europa
-- 2026-12-21 20:39 UTC · **Javier Sánchez** — ACB
 
-## Covirán Granada (21)
+## Covirán Granada (20)
 
 - 2026-12-24 12:10 UTC · **Luis Guil prueba con la dupla de manejadores Parham y Kljajic** — Ideal
 - 2026-12-24 03:27 UTC · **Luis Guil fija el regreso a la ACB como gran meta en su presentación con el Covirán Granada** — La Gaceta de Granada
@@ -94,7 +91,6 @@ Actualizado: 2026-12-24T20:35+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-22 09:45 UTC · **La Junta respalda el baloncesto inclusivo del CD Sierra Nevada Natura Ability junto al Covirán Granada** — La Gaceta de Granada
 - 2026-12-22 08:00 UTC · **El Talis Menorca asalta Granada y condena al Covirán a un final cruel (81-83)** — Muchodeporte
 - 2026-12-22 02:59 UTC · **Las claves del cambio de ciclo para el Talis Menorca** — Menorca - Es diari
-- 2026-12-21 22:36 UTC · **La Junta muestra su apoyo al baloncesto inclusivo del CD Sierra Nevada Natura Ability** — Infocosta
 
 ## Periodistas preferentes (6)
 
@@ -105,17 +101,28 @@ Actualizado: 2026-12-24T20:35+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-22 12:57 UTC · **El derbi regional entre Real Murcia y Águilas ya tiene fecha y hora** — MurciaEconomía.com
 - 2026-12-22 05:25 UTC · **El UCAM Murcia pone a prueba su buen momento ante un Varese en racha** — MurciaEconomía.com
 
-## Resto (últimas 12 h) (105)
+## Resto (últimas 12 h) (65)
 
+- 2026-12-24 22:45 UTC · **Watch MoraBanc Andorra - iLERNA Lleida Live Stream Online | DAZN ES** — DAZN
+- 2026-12-24 22:31 UTC · **Trayectoria** — ACB
+- 2026-12-24 22:13 UTC · **La Euroliga firma el mayor contrato comercial de la historia en Grecia por 230 millones de euros** — Diario Libre
+- 2026-12-24 21:40 UTC · **Facundo Campazzo sufrió una fractura de costilla y es baja para el clásico ante Barcelona** — Los Andes
+- 2026-12-24 20:49 UTC · **Pablo Rodríguez y el U22 ayudan al Monbus Obradoiro a ganar el derbi gallego al Leyma** — Mate al Aro
 - 2026-12-24 20:00 UTC · **El Real Madrid llega al Clásico del Palau Blaugrana sin Facundo Campazzo y con cinco bajas para defender su 13-0** — Dxtadaptado
+- 2026-12-24 19:54 UTC · **Cuentas Copa del Rey 2027: la pelea a 4 jornadas del corte** — Gigantes del Basket
 - 2026-12-24 19:51 UTC · **Las pruebas confirman la grave lesión de rodilla de María Eraunzetamurgil** — EITB Radio Televisión Pública Vasca
+- 2026-12-24 19:48 UTC · **Las Vegas tendrá equipo NBA: la liga pasará a 31 franquicias en 2029-2030** — Mate al Aro
 - 2026-12-24 19:37 UTC · **La confesión navideña del entrenador de La Laguna Tenerife: "En esto, quiero que mejorar"** — Cadena SER
 - 2026-12-24 19:17 UTC · **Pelotazo económico de la Euroliga: el mayor acuerdo comercial de su historia con 230 millones en cinco años** — OkDiario
+- 2026-12-24 19:01 UTC · **Euroliga: Impactante golpe sufre argentino Leandro Bolmaro** — Emisoras Unidas
 - 2026-12-24 18:59 UTC · **La primera vuelta de la Euroliga confirma a Valencia Basket y complica a Real Madrid y Barça** — Europa Press
 - 2026-12-24 18:09 UTC · **¡Feliz Navidad y próspero año 2027!** — ACB
+- 2026-12-24 18:07 UTC · **Trayectoria Mikhail Mikhailov | Jugador acb | acb.com** — ACB
 - 2026-12-24 18:07 UTC · **TV: El 2026 se despide con una apasionantes jornada final en Primera FEB, LF Endesa y LF Challenge** — Federación Española de Baloncesto
 - 2026-12-24 17:48 UTC · **Luka Doncic sufre una lesión que genera alarma en los Lakers en plena temporada** — Mate al Aro
 - 2026-12-24 17:48 UTC · **Joel Soriano, con más de 14 puntos y siete rebotes, sostiene al Obradoiro en la ACB** — Mate al Aro
+- 2026-12-24 17:02 UTC · **Van Rossom** — ACB
+- 2026-12-24 17:01 UTC · **Lubos Barton** — ACB
 - 2026-12-24 16:58 UTC · **Calendario Euroliga 2026-27: Partidos, horarios y todas las jornadas de la temporada regular** — Gigantes del Basket · https://www.gigantes.com/euroliga/calendario-euroliga-2026-27-partidos-horarios-jornadas/
 - 2026-12-24 16:58 UTC · **Leandro Bolmaro, ex del Barça: "Fue un momento aterrador, pero afortunadamente estoy bien"** — Mundo Deportivo
 - 2026-12-24 16:55 UTC · **Leandro Bolmaro recibe el alta médica tras caer de cabeza en un partido de Euroliga: "Fue un momento aterrador, pero estoy bien"** — 20 Minutos
@@ -132,6 +139,7 @@ Actualizado: 2026-12-24T20:35+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-24 15:52 UTC · **Campazzo se rompe una costilla dos días después de su expulsión en Bolonia: el Real Madrid llega al Clásico con cinco bajas y el 13-0 en juego** — Solobasket · https://www.solobasket.com/liga-endesa/campazzo-fractura-costilla-clasico-real-madrid-bajas
 - 2026-12-24 15:51 UTC · **Real Madrid: Facundo Campazzo se pierde el Clásico ante el Barça** — Meridiano.net
 - 2026-12-24 15:37 UTC · **Bruno Savignani regresa a Sevilla al frente del principal aspirante al ascenso** — Muchodeporte
+- 2026-12-24 15:26 UTC · **Campazzo se fractura una costilla y peligra para el Clásico** — Madrid Actual
 - 2026-12-24 15:19 UTC · **Facundo Campazzo sufrió una fractura en una costilla y se perderá el clásico ante Barcelona** — Diario de Cuyo
 - 2026-12-24 15:08 UTC · **El Real Madrid pierde a Campazzo para el Clásico** — BeritaJejaring.co.id
 - 2026-12-24 15:06 UTC · **Euroliga a mitad de camino: el +94 que distingue al Real Madrid en un empate a cinco** — Solobasket · https://www.solobasket.com/euroliga/euroliga-primera-vuelta-real-madrid-empate-cinco-equipos
@@ -143,6 +151,7 @@ Actualizado: 2026-12-24T20:35+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-24 14:21 UTC · **Jordi Juste, nuevo entrenador del Inveready Askatua Gipuzkoa** — Federación Española de Baloncesto
 - 2026-12-24 14:15 UTC · **Facundo Campazzo, baja en el Clásico por fractura costal** — KarloBag.eu
 - 2026-12-24 14:10 UTC · **Movistar Estudiantes: parte médico de Iván Aurrecoechea** — Federación Española de Baloncesto
+- 2026-12-24 14:01 UTC · **Adrià Gasol (33 años), hermano de Marc (41 años) y Pau (46 años): "Volví a Barcelona, con 19 años, sin saber escribir catalán muy bien, porque nunca me habían enseñado"** — SPORT
 - 2026-12-24 13:52 UTC · **Nick Smith Jr. suena en la Euroliga con poco tiempo de juego en el Real Madrid** — Mate al Aro [posible rumor]
 - 2026-12-24 13:48 UTC · **SKAI Media Group se hace con los derechos de la Euroliga en Grecia por más de 230 millones** — Mate al Aro
 - 2026-12-24 13:44 UTC · **Leandro Bolmaro, exjugador del CB Canarias, recibe al alta hospitalaria tras dar negativo en las pruebas de conmoción cerebral: “Fue un momento aterrador, pero por suerte estoy bien”** — Cadena SER
@@ -155,60 +164,11 @@ Actualizado: 2026-12-24T20:35+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-24 13:07 UTC · **¡El Madrid pierde a una pieza clave de cara al Clásico!** — SPORT
 - 2026-12-24 13:06 UTC · **Campazzo estará varias semanas de baja por la fractura de una costilla** — MARCA
 - 2026-12-24 13:04 UTC · **Facundo Campazzo se pierde el Clásico** — Diario AS
+- 2026-12-24 13:02 UTC · **Pesadilla antes de Navidad: Luka Doncic enciende las alarmas de los Lakers con posible lesión** — Meridiano.net
 - 2026-12-24 13:01 UTC · **El Baskonia, aferrado a una hazaña: 14 victorias en 19 jornadas** — El Correo
 - 2026-12-24 13:00 UTC · **Toni Naspler** — ACB
 - 2026-12-24 12:47 UTC · **Campazzo sufre una fractura de una costilla** — Europa Press
-- 2026-12-24 12:39 UTC · **Facu Campazzo sufre una fractura en la costilla** — Eurohoops (español) · https://www.eurohoops.net/es/euroleague-es/2054982/facu-campazzo-sufre-una-fractura-en-la-costilla/
-- 2026-12-24 12:37 UTC · **Campazzo se pierde el Clásico: tiene una costilla fracturada y podría estar más de un mes de baja** — OkDiario [posible rumor]
-- 2026-12-24 12:34 UTC · **Leandro Bolmaro recibe el alta hospitalaria tras dar negativo en las pruebas de conmoción cerebral** — Eurohoops (español) · https://www.eurohoops.net/es/euroleague-es/2054969/leandro-bolmaro-recibe-el-alta-hospitalaria-tras-dar-negativo-en-las-pruebas-de-conmocion-cerebral/
-- 2026-12-24 12:32 UTC · **Designaciones arbitrales de la Jornada 14 de la Liga Endesa 2026-27** — ACB
-- 2026-12-24 12:24 UTC · **Las notas de los equipos españoles tras la primera vuelta de la Euroliga: ¿Hay algún suspenso?** — Eurohoops · https://www.eurohoops.net/es/videos-es/2054960/las-notas-de-los-equipos-espanoles-tras-la-primera-vuelta-de-la-euroliga-hay-algun-suspenso/
-- 2026-12-24 12:23 UTC · **Pedro Martínez y el año que lo cambió todo tras su polémico salto al Real Madrid** — VAVEL.com
-- 2026-12-24 12:22 UTC · **La Euroliga firma por 240 millones el mayor contrato de su historia** — Palco23
-- 2026-12-24 12:16 UTC · **LeBron James seguirá con Nike a pesar de la ruptura de Durant** — MARCA
-- 2026-12-24 12:11 UTC · **¡Impacto inmediato! Dain Dainja, MVP de la jornada en la Euroliga** — SPORT
-- 2026-12-24 12:02 UTC · **El Madrid ya escucha ofertas por un decepcionante Nick Smith Jr.** — SPORT
-- 2026-12-24 12:00 UTC · **Dainja (Barça), elegido 'MVP' de la jornada 19 de la Euroliga** — Europa Press
-- 2026-12-24 11:48 UTC · **Aaron Gordon y Max Strus ayudan a los Clippers a cortar ocho derrotas seguidas** — Mate al Aro
-- 2026-12-24 11:48 UTC · **Albert Aliaga admite que los fichajes elevarán el presupuesto del iLERNA Lleida** — Mate al Aro
-- 2026-12-24 11:44 UTC · **Dain Dainja es el MVP de la jornada 19 de Euroliga** — Eurohoops · https://www.eurohoops.net/es/euroleague-es/2054952/dain-dainja-es-el-mvp-de-la-jornada-19-de-euroliga/
-- 2026-12-24 11:40 UTC · **El Casademont Zaragoza encuentra la sustituta de Mariona Ortiz: Bria Hartley, número 7 del draft y con dos títulos NCAA** — Mundo Deportivo
-- 2026-12-24 11:38 UTC · **Acuerdo histórico por los derechos televisivos de la Euroliga: 230 millones** — Superdeporte
-- 2026-12-24 11:35 UTC · **Sonido del Banquillo: ¡Lo mejor del 2026!** — ACB
-- 2026-12-24 11:32 UTC · **El último Clásico del 2026 ya asoma: así llegan Barça y Real Madrid** — Mundo Deportivo
-- 2026-12-24 11:31 UTC · **¡Dain Dainja ya logra su primer MVP en la Euroliga!** — SPORT
-- 2026-12-24 11:31 UTC · **Susto en la Euroliga: el espectacular desplome de Leandro Bolmaro tras un mate en el Milano-Paris Basketball** — Crónica Global
-- 2026-12-24 11:28 UTC · **El Clásico del domingo... ¡en directo también por TV3!** — ACB
-- 2026-12-24 11:23 UTC · **Los Consejos de Luisheel para la Jornada 14** — ACB
-- 2026-12-24 11:13 UTC · **Ofer Yannay, presidente del Hapoel Tel Aviv: "Carlik Jones anota 33 puntos, se lleva todas las decisiones a su favor de los árbitros, no se calla ni un segundo... Bebé llorón"** — Mundo Deportivo
-- 2026-12-24 11:10 UTC · **La Laguna Tenerife vs Surne Bilbao Basket: Los aurinegros buscan despedir el año ante su afición con victoria** — Radio Televisión Canaria
-- 2026-12-24 11:08 UTC · **Esto antes eran números... ¡muy pronto en acb!** — ACB
-- 2026-12-24 10:59 UTC · **Los envenenados besos a domicilio de Valencia Basket en la Euroliga** — COPE
-- 2026-12-24 10:58 UTC · **Conmoción cerebral en la Euroliga: una horrorosa caída de Leandro Bolmaro provoca su salida en camilla** — 20 Minutos
-- 2026-12-24 10:57 UTC · **En Maranello temen "la llegada de otro rey extranjero", con el fichaje de Horner** — MARCA
-- 2026-12-24 10:55 UTC · **Danilo Anđušić ficha por el Avtodor Saratov** — piratasdelbasket
-- 2026-12-24 10:40 UTC · **Luka Doncic cae lesionado ante Denver Nuggets** — bet365 - Apuestas deportivas en la red
-- 2026-12-24 10:34 UTC · **La Euroliga firma el mayor acuerdo comercial de su historia con una cadena televisiva griega** — SPORT
-- 2026-12-24 10:30 UTC · **La Euroliga triplica el valor de sus derechos de TV en Grecia: SKAI pagará 48 millones al año** — 2Playbook
-- 2026-12-24 10:30 UTC · **Euroliga: 230 millones de euros por derechos TV en Grecia** — KarloBag.eu
-- 2026-12-24 10:22 UTC · **El Canarias, a un triunfo de certificar el liderato de la EuroCup** — Radio Marca Tenerife
-- 2026-12-24 10:18 UTC · **Mario Saint-Supéry, un partido muy serio en Euroliga** — Málaga Hoy
-- 2026-12-24 10:12 UTC · **Casademont Zaragoza ficha a Bria Hartley, exjugadora de la WNBA** — Sport Aragón
-- 2026-12-24 10:10 UTC · **Lakovic y la sorpresa que se ha llevado esta primera parte de la temporada en el CB Canarias: "No me lo esperaba"** — Cadena SER
-- 2026-12-24 10:07 UTC · **Bria Hartley refuerza al Casademont Zaragoza** — Aragón Play
-- 2026-12-24 10:06 UTC · **Zalgiris Kaunas contrata como técnico a un histórico del basket lituano** — SPORT
-- 2026-12-24 10:03 UTC · **La Euroliga rompe la banca: 230 millones por sus derechos televisivos** — Diario AS
-- 2026-12-24 10:02 UTC · **Unicaja cierra la fase regular de la BCL ante Juventus sin Hunt** — Dosya Haber
-- 2026-12-24 10:01 UTC · **La Euroliga firma el mayor contrato televisivo de su historia por ¡230 millones!** — MARCA
-- 2026-12-24 09:59 UTC · **Deportivo Cali anuncia a Nicolás Chiesa como su nuevo DT: detalles del fichaje** — MARCA
-- 2026-12-24 09:48 UTC · **Darius Songaila releva a Mantas Sernius en el Zalgiris, décimo en la Euroliga** — Mate al Aro
-- 2026-12-24 09:46 UTC · **Valencia Basket iguala su mejor primera vuelta histórica en Euroliga** — Cadena SER
-- 2026-12-24 09:29 UTC · **Resumen de la NBA: Jokic gana a Doncic, Aday Mara firma su mejor partido en NBA** — Eurohoops (español) · https://www.eurohoops.net/es/nba-news-es/2054892/resumen-de-la-nba-jokic-gana-a-doncic-aday-mara-firma-su-mejor-partido-en-nba/
-- 2026-12-24 09:23 UTC · **Pánico en la Euroliga: Leandro Bolmaro sufre una conmoción cerebral tras caer a plomo desde el aro** — El Debate
-- 2026-12-24 09:22 UTC · **La aterradora caída del ex blaugrana Leandro Bolmaro ante París Basketball** — SPORT
-- 2026-12-24 09:14 UTC · **Dain Dainja, MVP en la Euroliga, coge el relevo del 'azulgrana' Moses Wright** — Mundo Deportivo
-- 2026-12-24 09:09 UTC · **El Obradoiro ganó el derbi sin Childress ni Agada: la consigna de Epifanio y los tres partidos en Sar que le acercan a la Copa** — Solobasket · https://www.solobasket.com/liga-endesa/obradoiro-derbi-sin-childress-agada-copa-sar
-- 2026-12-24 09:01 UTC · **Valencia Basket conquista Kaunas con un triunfo de carácter ante el Zalgiris (89-96)** — SempreValencia.com
-- 2026-12-24 08:55 UTC · **El momento exacto de la lesión de Doncic que enciende todas las alarmas** — MARCA
-- 2026-12-24 08:46 UTC · **Janiah Barker se desvincula de Valencia Basket** — Valencia Basket
-- 2026-12-24 08:39 UTC · **Santi Cañizares reacciona al posible fichaje de su hijo por un histórico del fútbol español: "Es un equipo que me gusta mucho..."** — MARCA
+
+## Fuentes que han fallado
+- Fundación CB Granada (web oficial)
+- Google Noticias · Jaime Nadal

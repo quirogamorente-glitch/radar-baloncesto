@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T00:18+00:00",
+ "actualizado": "2026-12-26T06:17+00:00",
  "fuentes": [
   {
    "fuente": "Google Noticias · UCAM Murcia CB",
@@ -10,14 +10,13 @@
   {
    "fuente": "Google Noticias · UCAM CB",
    "ok": true,
-   "leidas": 10,
-   "guardadas": 10
+   "leidas": 9,
+   "guardadas": 9
   },
   {
    "fuente": "Fundación CB Granada (web oficial)",
-   "ok": true,
-   "leidas": 10,
-   "guardadas": 1
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='fundacioncbgranada.es', port=443): Read timed out. (read timeout=20)"
   },
   {
    "fuente": "Google Noticias · Covirán Granada",
@@ -34,8 +33,8 @@
   {
    "fuente": "Google Noticias · Jaime Nadal",
    "ok": true,
-   "leidas": 3,
-   "guardadas": 3
+   "leidas": 2,
+   "guardadas": 2
   },
   {
    "fuente": "Google Noticias · Noelia Gómez Mira",
@@ -52,8 +51,8 @@
   {
    "fuente": "Google Noticias · Liga Endesa mercado",
    "ok": true,
-   "leidas": 52,
-   "guardadas": 52
+   "leidas": 53,
+   "guardadas": 53
   },
   {
    "fuente": "Google Noticias · Euroliga",
@@ -64,8 +63,8 @@
   {
    "fuente": "Google Noticias · EuroCup",
    "ok": true,
-   "leidas": 54,
-   "guardadas": 54
+   "leidas": 52,
+   "guardadas": 52
   },
   {
    "fuente": "Google Noticias · BCL",
@@ -76,8 +75,8 @@
   {
    "fuente": "Google Noticias · Primera FEB",
    "ok": true,
-   "leidas": 68,
-   "guardadas": 68
+   "leidas": 69,
+   "guardadas": 69
   },
   {
    "fuente": "Gigantes del Basket",

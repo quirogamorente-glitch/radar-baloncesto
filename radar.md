@@ -1,15 +1,17 @@
 # Radar de baloncesto
 
-Actualizado: 2026-12-26T22:11+00:00 UTC. Avisos sin verificar: comprobar siempre en la fuente. Si no hay enlace, la noticia viene de Google Noticias: buscar el titular.
+Actualizado: 2026-12-27T01:42+00:00 UTC. Avisos sin verificar: comprobar siempre en la fuente. Si no hay enlace, la noticia viene de Google Noticias: buscar el titular.
 
 
-## UCAM Murcia CB (65)
+## UCAM Murcia CB (68)
 
+- 2026-12-27 00:03 UTC · **Río Breogán – UCAM Murcia: ficha y horario | Liga Endesa 2026-27** — Gigantes del Basket
 - 2026-12-26 20:01 UTC · **ElPozo apura en Jaén, "el escenario ideal", sus opciones de acceso directo a la Copa** — Murcia Plaza
 - 2026-12-26 20:00 UTC · **El Jimbee, "en el momento de demostrar en la pista", visita al Osasuna tras cuatro jornadas sin ganar** — Murcia Plaza
 - 2026-12-26 18:11 UTC · **El Obradoiro vuelve a llenar de baloncesto la Navidad en Santiago** — El Correo Gallego
 - 2026-12-26 17:27 UTC · **El arma del Monbus Obradoiro para desactivar a un UCAM Murcia en plena forma** — El Correo Gallego
 - 2026-12-26 17:14 UTC · **UCAM Murcia viaja a Santiago con cuatro bajas y la Copa en juego** — Solobasket · https://www.solobasket.com/liga-endesa/ucam-murcia-bajas-diagne-boum-obradoiro-copa
+- 2026-12-26 16:46 UTC · **Partidos Darryl Monroe** — ACB
 - 2026-12-26 16:15 UTC · **Partidos Stevan Jelovac** — ACB
 - 2026-12-26 14:08 UTC · **Un año de contrastes en la izquierda: del auge territorial a la crisis de Podemos e IU** — Murcia Plaza
 - 2026-12-26 14:08 UTC · **PP y Vox alargan los plazos para su pacto programático mientras Abascal mantiene la incógnita de si gobernará con Feijóo** — Murcia Plaza
@@ -22,6 +24,7 @@ Actualizado: 2026-12-26T22:11+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-26 11:41 UTC · **Más lesiones en el UCAM Murcia** — Onda Regional de Murcia | ORM
 - 2026-12-26 11:00 UTC · **El UCAM Murcia pierde a Moussa Diagne y Souley Boum por sendas lesiones musculares** — COPE
 - 2026-12-26 10:34 UTC · **El UCAM viaja en cuadro a Santiago: Diagne y Boum también caen lesionados** — murciaeconomia.com
+- 2026-12-26 10:32 UTC · **Moussa Diagne y Souley Boum serán baja para el encuentro de este domingo frente al Monbus Obradoiro** — ACB
 - 2026-12-26 10:31 UTC · **La enfermería del UCAM Murcia suma a Boum y Diagne antes del choque ante el Obradoiro** — La Opinión de Murcia
 - 2026-12-26 09:57 UTC · **Parte médico** — UCAM Deportes
 - 2026-12-26 09:53 UTC · **El Bono Turístico genera más de 250.000 euros y 1.421 pernoctaciones entre octubre y diciembre** — Murcia Plaza
@@ -64,12 +67,12 @@ Actualizado: 2026-12-26T22:11+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-24 10:34 UTC · **La Liga Endesa, presente en el Pro Basketball Manager 2027** — ACB
 - 2026-12-24 08:00 UTC · **Partidos Ramón Moya** — ACB
 - 2026-12-24 07:29 UTC · **UCAM Murcia vs Antwerp Giants 05/01/2027, Estadísticas individuales** — Flashscore.es
+- 2026-12-24 06:16 UTC · **LIGA U. CASADEMONT ZARAGOZA - OBRADOIRO. 23/12/2026.** — Aragón Play
 - 2026-12-24 05:03 UTC · **Ultracongelados Azarbe apuesta fuerte por la logística con un nuevo almacén en Santomera para 23.000 paletas a -24 grados** — Murcia Plaza
-- 2026-12-24 05:02 UTC · **350 partidos de un Sito Alonso camaleónico: la evolución del UCAM Murcia hasta cotas inéditas** — MurciaEconomía.com
 - 2026-12-24 05:02 UTC · **Pintar de noche y borrar de día: el contrato de 1,8 millones para mantener la señalización de Cartagena** — Murcia Plaza
+- 2026-12-24 05:02 UTC · **350 partidos de un Sito Alonso camaleónico: la evolución del UCAM Murcia hasta cotas inéditas** — MurciaEconomía.com
 - 2026-12-24 04:52 UTC · **Temporada Kenny Atkinson** — ACB
 - 2026-12-24 03:01 UTC · **Partidos Goran Sobin** — ACB
-- 2026-12-23 23:16 UTC · **Qué ha pasado en la BCL: Unicaja cierra la fase como único invicto y la Penya cierra con un 5-1** — Gigantes del Basket · https://www.gigantes.com/bcl/bilbao-ucam-bcl-ultima-jornada-2026/
 
 ## Covirán Granada (15)
 
@@ -95,20 +98,31 @@ Actualizado: 2026-12-26T22:11+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-24 08:17 UTC · **Carlos Alcaraz ultima su puesta a punto en Murcia antes de estrenarse en el Six Kings Slam 2026** — MurciaEconomía.com
 - 2026-12-24 05:02 UTC · **350 partidos de un Sito Alonso camaleónico: la evolución del UCAM Murcia hasta cotas inéditas** — MurciaEconomía.com
 
-## Resto (últimas 12 h) (113)
+## Resto (últimas 12 h) (80)
 
+- 2026-12-26 23:35 UTC · **PREVIA J.15: Los tres últimos billetes a la Copa, en una estelar noche de fin de año** — Federación Española de Baloncesto
+- 2026-12-26 23:32 UTC · **Campazzo se fracturó una costilla y se pierde el clásico Real Madrid-Barcelona** — Primera Página
+- 2026-12-26 23:23 UTC · **Zonas de tiro Frankie Ferrari** — ACB
+- 2026-12-26 23:18 UTC · **Programación de Movistar Deportes del Viernes 01 de Enero del 2027** — ABC
+- 2026-12-26 23:13 UTC · **J.13: El quinto periodo, al habla los entrenadores** — Federación Española de Baloncesto
+- 2026-12-26 23:11 UTC · **Guía del partido Barça-Real Madrid de baloncesto: horario, dónde verlo y cómo llegan los dos equipos?** — Diari ARA
+- 2026-12-26 23:03 UTC · **El Valencia visita a un Girona intratable en casa sin margen de error para seguir segundo** — Plaza Deportiva
+- 2026-12-26 21:45 UTC · **Horario y canal del Barça - Real Madrid: dónde ver por TV el Clásico de la Liga Endesa de baloncesto** — Mundo Deportivo
 - 2026-12-26 21:44 UTC · **Jordi Juste se estrena con una victoria en el Inveready Askatuak Gipuzkoa** — Noticias de Gipuzkoa
+- 2026-12-26 21:20 UTC · **Trayectoria Ondrej Balvin | Jugador acb | acb.com** — ACB
 - 2026-12-26 21:16 UTC · **Héroes de culto del Joventut: Corny Thompson, por delante de Rudy y Ricky** — Solobasket · https://www.solobasket.com/liga-endesa/heroes-de-culto-joventut-badalona-ranking
 - 2026-12-26 21:13 UTC · **El San Pablo Burgos quiere su cuarta victoria en la Liga Endesa** — Revista Forofos
 - 2026-12-26 21:05 UTC · **Matteo Moretto desvela el interés de Florentino Pérez por Michael Olise y su posible fichaje por el Real Madrid: "Está enamorado de él, no le quita el ojo"** — DAZN [posible rumor]
 - 2026-12-26 20:42 UTC · **El Fibwi Mallorca se despide de un 2026 para olvidar con una derrota en San Sebastián** — Diario de Mallorca
 - 2026-12-26 20:38 UTC · **Opinión: el Real Madrid es mejor, pero este es el Clásico en el que el Barça puede romper el 13-0** — Solobasket · https://www.solobasket.com/liga-endesa/opinion-clasico-barca-real-madrid-13-0-rebote
 - 2026-12-26 20:36 UTC · **El Fibwi despide el año con una nueva derrota** — Ultima Hora
+- 2026-12-26 20:10 UTC · **Cuentas Copa del Rey 2027: la pelea a 4 jornadas del corte** — Gigantes del Basket
 - 2026-12-26 20:08 UTC · **La plaga de lesiones pone a prueba el liderato del Real Madrid en el Clásico navideño** — El Periódico de España
 - 2026-12-26 20:06 UTC · **J.13: Balón de oxígeno para un Inveready Gipuzkoa que deja tocado al Fibwi Mallorca** — Federación Española de Baloncesto
 - 2026-12-26 20:00 UTC · **Barcelona - Real Madrid: horario y dónde ver el clásico de la Liga Endesa gratis por TV y en directo** — SPORT
 - 2026-12-26 19:42 UTC · **Horario, canal y dónde ver por TV la jornada 14 de Liga Endesa de baloncesto: partidos de basket** — Mundo Deportivo
 - 2026-12-26 19:34 UTC · **El Alimerka Oviedo busca despedir el 2026 con una victoria** — El Comercio
+- 2026-12-26 19:32 UTC · **El fichaje de Usman Nurmagomedov por UFC, al caer** — MARCA
 - 2026-12-26 19:30 UTC · **La lesión de Campazzo impulsa a Theo Maledon y Feliz: vienen de anotar 72 puntos en dos partidos** — Defensa Central
 - 2026-12-26 19:17 UTC · **Luka Leni Ukić: 16 años, 19 puntos y 10 asistencias en Europa** — piratasdelbasket
 - 2026-12-26 19:06 UTC · **Dimitrijevic, MVP de la jornada en la EuroCup, habla sobre su complicada etapa en el Valencia Basket: «No tengo recuerdos de jugar allí»** — Gigantes del Basket · https://www.gigantes.com/eurocup/dimitrijevic-entrevista-valencia-basket/
@@ -146,11 +160,12 @@ Actualizado: 2026-12-26T22:11+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-26 15:46 UTC · **Sekulic no duda que el Palau empujará al triunfo ante el Madrid: “El equipo está con mucha más confianza”** — SPORT
 - 2026-12-26 15:30 UTC · **El Clásico Barça-Real Madrid se verá gratis en DAZN: horarios de los 14 partidos de Liga Endesa en abierto** — Dxtadaptado
 - 2026-12-26 15:25 UTC · **Real Madrid vs. Dubai Basketball: hora y TV por la Euroliga | Uno Contra Uno** — Uno Contra Uno
-- 2026-12-26 15:24 UTC · **Qué canal transmite Baskonia vs. Valencia Basket por la Euroliga: hora, TV y cómo verlo en vivo** — Uno Contra Uno
+- 2026-12-26 15:24 UTC · **Baskonia vs. Valencia Basket: hora y TV por la Euroliga | Uno Contra Uno** — Uno Contra Uno
 - 2026-12-26 15:24 UTC · **Partizan vs. Zalgiris Kaunas: hora y TV por la Euroliga | Uno Contra Uno** — Uno Contra Uno
+- 2026-12-26 15:24 UTC · **Qué canal transmite Baskonia vs. Valencia Basket por la Euroliga: hora, TV y cómo verlo en vivo** — Uno Contra Uno
 - 2026-12-26 15:04 UTC · **Márcio Santos recae: misma rotura en el gemelo tres semanas después** — Solobasket · https://www.solobasket.com/euroliga/marcio-santos-recae-rotura-gemelo-baskonia
-- 2026-12-26 15:03 UTC · **Horario y dónde ver el partido San Pablo Burgos-Casademont Zaragoza** — Heraldo de Aragón
 - 2026-12-26 15:03 UTC · **El Baskonia despide el año al calor de su afición** — Diario de Noticias de Álava
+- 2026-12-26 15:03 UTC · **Horario y dónde ver el partido San Pablo Burgos-Casademont Zaragoza** — Heraldo de Aragón
 - 2026-12-26 15:00 UTC · **Alonzo Verge Jr amenaza con destrozar la navidad del Unicaja** — Radio Marca Málaga
 - 2026-12-26 14:58 UTC · **Importante compromiso para cerrar el 2026 de Liga Endesa** — San Pablo Burgos
 - 2026-12-26 14:58 UTC · **Previa de la Jornada 14 de Liga Endesa 2026-27** — ACB
@@ -165,48 +180,6 @@ Actualizado: 2026-12-26T22:11+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-26 13:49 UTC · **Bogdanović abre la puerta a volver a Europa** — piratasdelbasket
 - 2026-12-26 13:47 UTC · **El Cajasiete Gran Canaria busca despedir 2026 con su séptima victoria consecutiva** — cbgrancanaria.net
 - 2026-12-26 13:45 UTC · **Estad. Avanzada L. Nea** — ACB
-- 2026-12-26 13:39 UTC · **Sekulic avisa al Madrid: “Todos empiezan a creer más”** — Diario AS
-- 2026-12-26 13:33 UTC · **¡El mejor regalo de Navidad! Llega el Barça – Real Madrid más caliente e importante en mucho tiempo** — Eurohoops (español) · https://www.eurohoops.net/es/videos-es/2054966/el-mejor-regalo-de-navidad-llega-el-barca-real-madrid-mas-caliente-e-importante-en-mucho-tiempo/
-- 2026-12-26 13:22 UTC · **Llull, ante su Clásico 126: “Es como jugar el primero”** — Diario AS
-- 2026-12-26 13:21 UTC · **Olentzero deja un regalo al Surne Bilbao: el fichaje de Kassius Robertson** — Radio Nervión
-- 2026-12-26 13:17 UTC · **Héroes de culto del Unicaja: por qué Alberto Díaz supera a Berni** — Solobasket · https://www.solobasket.com/liga-endesa/heroes-de-culto-unicaja-malaga-ranking
-- 2026-12-26 13:09 UTC · **Novedades y parte médico de la Jornada 14 de la Liga Endesa 2026-27** — ACB
-- 2026-12-26 12:59 UTC · **A terminar el 2026 con la cita más esperada** — Diario Palentino
-- 2026-12-26 12:54 UTC · **Acuerdo para la desvinculación de Kassius Robertson** — ACB
-- 2026-12-26 12:42 UTC · **Nemanja Nedovic viaja con el Unicaja a A Coruña: ¿Reestreno inminente en Liga Endesa?** — La Opinión de Málaga
-- 2026-12-26 12:41 UTC · **Concentrados para el Clásico: nadie se lo quiere perder** — SPORT
-- 2026-12-26 12:39 UTC · **El Clásico de las primeras veces, el último del año** — ACB
-- 2026-12-26 12:38 UTC · **Nico Laprovittola, base del ASISA Joventut, de cara al duelo ante el KIDS&US Manresa: "Toca empezar a recuperarse"** — SPORT
-- 2026-12-26 12:29 UTC · **Nuevo revés para Baskonia: Márcio Santos sufre una lesión en el gemelo** — Eurohoops (español) · https://www.eurohoops.net/es/euroleague-es/2055644/nuevo-reves-para-baskonia-marcio-santos-sufre-una-lesion-en-el-gemelo/
-- 2026-12-26 12:26 UTC · **El clásico navideño, una oportunidad para reivindicarse ante el líder invicto** — HolaNews
-- 2026-12-26 12:22 UTC · **Barça vs Real Madrid: horario y dónde ver gratis el Clásico de la Liga Endesa en DAZN y TV3** — Solobasket · https://www.solobasket.com/liga-endesa/barca-real-madrid-horario-donde-ver-clasico-liga-endesa
-- 2026-12-26 12:15 UTC · **El Asisa Joventut y el Kids&Us Manresa miden sus urgencias en un derbi navideño** — Mundo Deportivo
-- 2026-12-26 12:14 UTC · **El Gran Canaria promociona entre sus abonados el partido ante el Palencia** — 8SPORTS.es
-- 2026-12-26 12:03 UTC · **Márcio Santos recae de una lesión muscular** — El Correo
-- 2026-12-26 12:03 UTC · **Noticias Deportes: El Real Madrid de baloncesto cae ante la Virtus y los Celtics arrollan a los Heat** — Madrid Actual
-- 2026-12-26 12:00 UTC · **El iLerna Lleida busca acercarse a la permanencia en Andorra** — Infobae
-- 2026-12-26 12:00 UTC · **El Talis Menorca quiere celebrar la Navidad con una victoria en el derbi balear ante el Palmer** — Menorca al Dia
-- 2026-12-26 11:58 UTC · **Barça-Real Madrid: La magia del Clásico llega al Palau** — FC Barcelona
-- 2026-12-26 11:52 UTC · **El Caja Rural CB Zamora despide 2026 en el Ángel Nieto ante el Ourense** — Zamora News
-- 2026-12-26 11:45 UTC · **Gonzalo García de Vitoria, entrenador del Casademont Zaragoza: "Nos va a costar la vida ganar en Burgos"** — Heraldo de Aragón
-- 2026-12-26 11:41 UTC · **Kassius Robertson deja el MoraBanc Andorra** — piratasdelbasket
-- 2026-12-26 11:39 UTC · **Por qué las estrellas de la Euroliga fracasan en la NBA: La explicación de Maxime Lefèvre, entrenador del Paris Basketball** — Gigantes del Basket · https://www.gigantes.com/euroliga/estrellas-euroliga-fracasan-nba-maxime-lefevre/
-- 2026-12-26 11:34 UTC · **Derbi balear en Bintaufa para despedir el año 2026** — Fibwi Diario
-- 2026-12-26 11:33 UTC · **Alberto Morales conquista el tercer puesto en la EuroCup Final de WASZP** — lanzarote Deportiva
-- 2026-12-26 11:29 UTC · **‘Overbooking’ en Dubái** — Diario AS
-- 2026-12-26 11:28 UTC · **Kassius Robertson fichaje de Navidad del Bilbao Basket tras romper con el MoraBanc Andorra** — BilbaoHiria
-- 2026-12-26 11:24 UTC · **El HLA Alicante termina el año en Albacete** — Información
-- 2026-12-26 11:19 UTC · **Valencia Basket visita a un FIATC Girona en racha que sigue invicto como local en Liga Endesa** — Valencia Basket
-- 2026-12-26 11:19 UTC · **Talis Menorca quiere despedir 2026 disfrutando de su buen momento ante el Palmer Basket Mallorca Palma** — Bàsquet Menorca
-- 2026-12-26 11:18 UTC · **El Leyma Coruña, 103 dueños a la sombra de Amancio Ortega** — Málaga Hoy
-- 2026-12-26 11:04 UTC · **El Iberolea Palencia en busca del pleno de victorias en el Municipal** — Tribuna de Palencia.
-- 2026-12-26 11:03 UTC · **Rodri, más que un fichaje de éxito** — MARCA
-- 2026-12-26 11:00 UTC · **DAZN emitirá gratis mañana 27 y el 30 de diciembre, incluido el Clásico Barça – Real Madrid** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/dazn-navidad-27-30-diciembre-2026/
-- 2026-12-26 11:00 UTC · **Qué tiene que hacer Unicaja Málaga para jugar la Copa del Rey: Así están sus cuentas** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/cuentas-unicaja-malaga-copa-2027/
-- 2026-12-26 11:00 UTC · **Cuándo juega el Real Madrid de baloncesto mañana domingo 27: hora y TV vs Barça** — Gigantes del Basket · https://www.gigantes.com/euroliga/cuando-juega-real-madrid/
-- 2026-12-26 11:00 UTC · **La pelea por la Copa del Rey: Así está la situación a 4 jornadas del corte** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/cuentas-copa-rey-2027-liga-endesa/
-- 2026-12-26 10:48 UTC · **Nikola Jokic logra un triple-doble en la Bahía y se acerca a Westbrook** — Mate al Aro
-- 2026-12-26 10:44 UTC · **El Palmer Basket Mallorca se mide a la mejor versión del Hestia Menorca en un derbi de máxima exigencia** — Ultima Hora
-- 2026-12-26 10:32 UTC · **Moussa Diagne y Souley Boum serán baja para el encuentro de este domingo frente al Monbus Obradoiro** — ACB
-- 2026-12-26 10:22 UTC · **Previa jornada 14 Liga Endesa: Clásico, horarios y TV** — piratasdelbasket
-- 2026-12-26 10:15 UTC · **El HLA Alicante visita el Pabellón del Parque para medirse al Bueno Arenas Albacete Basket** — Fundación Lucentum Alicante
+
+## Fuentes que han fallado
+- Fundación CB Granada (web oficial)

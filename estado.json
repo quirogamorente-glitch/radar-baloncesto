@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T21:36+00:00",
+ "actualizado": "2026-12-29T04:00+00:00",
  "fuentes": [
   {
    "fuente": "Google Noticias · UCAM Murcia CB",
@@ -9,8 +9,9 @@
   },
   {
    "fuente": "Google Noticias · UCAM CB",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22UCAM+Murcia+CB%22+OR+%22UCAM+CB%22+when%3A3d&hl=es&gl=ES&ceid=ES:es"
+   "ok": true,
+   "leidas": 39,
+   "guardadas": 39
   },
   {
    "fuente": "Fundación CB Granada (web oficial)",
@@ -21,23 +22,26 @@
   {
    "fuente": "Google Noticias · Covirán Granada",
    "ok": true,
-   "leidas": 41,
-   "guardadas": 41
+   "leidas": 40,
+   "guardadas": 40
   },
   {
    "fuente": "Google Noticias · Olga Lorente",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Olga+Lorente%22+baloncesto+when%3A3d&hl=es&gl=ES&ceid=ES:es"
+   "ok": true,
+   "leidas": 0,
+   "guardadas": 0
   },
   {
    "fuente": "Google Noticias · Jaime Nadal",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Jaime+Nadal%22+UCAM+OR+baloncesto+when%3A3d&hl=es&gl=ES&ceid=ES:es"
+   "ok": true,
+   "leidas": 5,
+   "guardadas": 5
   },
   {
    "fuente": "Google Noticias · Noelia Gómez Mira",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Noelia+G%C3%B3mez+Mira%22+when%3A3d&hl=es&gl=ES&ceid=ES:es"
+   "ok": true,
+   "leidas": 1,
+   "guardadas": 1
   },
   {
    "fuente": "Google Noticias · Liga Endesa",
@@ -48,8 +52,8 @@
   {
    "fuente": "Google Noticias · Liga Endesa mercado",
    "ok": true,
-   "leidas": 54,
-   "guardadas": 54
+   "leidas": 53,
+   "guardadas": 53
   },
   {
    "fuente": "Google Noticias · Euroliga",
@@ -60,14 +64,14 @@
   {
    "fuente": "Google Noticias · EuroCup",
    "ok": true,
-   "leidas": 35,
-   "guardadas": 35
+   "leidas": 33,
+   "guardadas": 33
   },
   {
    "fuente": "Google Noticias · BCL",
    "ok": true,
-   "leidas": 22,
-   "guardadas": 22
+   "leidas": 24,
+   "guardadas": 24
   },
   {
    "fuente": "Google Noticias · Primera FEB",

@@ -1,9 +1,9 @@
 # Radar de baloncesto
 
-Actualizado: 2026-12-31T17:30+00:00 UTC. Avisos sin verificar: comprobar siempre en la fuente. Si no hay enlace, la noticia viene de Google Noticias: buscar el titular.
+Actualizado: 2026-12-31T22:51+00:00 UTC. Avisos sin verificar: comprobar siempre en la fuente. Si no hay enlace, la noticia viene de Google Noticias: buscar el titular.
 
 
-## UCAM Murcia CB (82)
+## UCAM Murcia CB (81)
 
 - 2026-12-31 14:44 UTC · **¿Quién está clasificado para la Copa del Rey de baloncesto?** — bet365 - Apuestas deportivas en la red
 - 2026-12-31 13:15 UTC · **El Real Madrid acerca a sus jugadores a los aficionados en su entrenamiento a puerta abierta** — La Verdad
@@ -86,15 +86,15 @@ Actualizado: 2026-12-31T17:30+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-29 07:28 UTC · **Álvaro Soneira: “No veo una diferencia abismal con los jugadores de ACB; me siento preparado”** — Atlántico
 - 2026-12-29 05:05 UTC · **ESP Solutions entra en concurso y el fondo Blantyre intenta 'recomprar' la empresa por un euro** — Murcia Plaza
 - 2026-12-29 05:01 UTC · **La inconsistencia del UCAM Murcia reaparece en el peor momento: sus primeras partes vuelven a pasarle factura** — La Opinión de Murcia
-- 2026-12-28 18:27 UTC · **Una cuenta atrás que necesita calculadora para el UCAM Murcia** — La Verdad
 
-## Covirán Granada (27)
+## Covirán Granada (26)
 
 - 2026-12-31 10:25 UTC · **El Covirán Granada recauda cuatro mil juguetes en la lluvia de peluches** — Granada Hoy
 - 2026-12-31 10:02 UTC · **El Covirán Granada y Andy Van Vliet separan sus caminos** — La Gaceta de Granada
 - 2026-12-30 21:36 UTC · **Luis Guil llega al Covirán Granada con el objetivo de luchar por el ascenso a la Liga ACB: "Hay equipo para conseguirlo"** — La Gaceta de Granada
 - 2026-12-30 21:32 UTC · **Luis Guil mantiene a Jovan Kljajic cuando pide el cambio porque «necesitaba confianza»** — Ideal
 - 2026-12-30 20:43 UTC · **Kamba y McGrew ofrecen su mejor versión con Guil en el banquillo** — Ideal
+- 2026-12-30 16:28 UTC · **Matthieu Gauzin es el nuevo jugador del Fibwi Mallorca Bàsquet Palma** — Fibwi Diario
 - 2026-12-30 16:03 UTC · **El Fibwi Mallorca incorpora talento y polivalencia con el fichaje de Matthieu Gauzi** — Diario de Mallorca
 - 2026-12-30 14:23 UTC · **El Fibwi Mallorca Palma incorpora al base francés Matthieu Gauzin** — Ultima Hora
 - 2026-12-30 14:15 UTC · **El Fibwi Mallorca incorpora al base Matthieu Gauzin** — Ultima Hora
@@ -115,8 +115,6 @@ Actualizado: 2026-12-31T17:30+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-29 02:55 UTC · **El Covirán Granada apuesta por la experiencia de Luis Guil para reconducir su rumbo en liga** — La Gaceta de Granada
 - 2026-12-29 02:32 UTC · **El Covirán Granada encadena su cuarta derrota consecutiva y el Palacio pide cabezas (83-89)** — La Gaceta de Granada
 - 2026-12-29 02:20 UTC · **Arturo Ruiz admite la gravedad de la situación: "Es una situación muy preocupante, pero no me voy a rendir"** — La Gaceta de Granada
-- 2026-12-28 18:00 UTC · **El Covirán quiere empezar a escuchar aplausos en el Palacio de los Deportes** — Ideal
-- 2026-12-28 17:48 UTC · **El HLA Alicante ofrece entradas gratis a los menores de 12 años ante el Coviran Granada** — Información
 
 ## Periodistas preferentes (5)
 
@@ -126,24 +124,50 @@ Actualizado: 2026-12-31T17:30+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-29 14:29 UTC · **Sito Alonso: "Para ganar mañana al Joventut, la clave es recuperar hoy a los jugadores y que el Palacio anime como si no hubiera un mañana"** — MurciaEconomía.com
 - 2026-12-29 09:12 UTC · **Carlos Alcaraz se medirá con Zverev por el tercer puesto del Six Kings Slam** — MurciaEconomía.com
 
-## Resto (últimas 12 h) (107)
+## Resto (últimas 12 h) (89)
 
+- 2026-12-31 22:13 UTC · **Alperen Şengün, elegido mejor jugador europeo de baloncesto de 2026 por la FIBA tras un año destacado en la NBA** — KarloBag.eu
+- 2026-12-31 20:57 UTC · **Ver Dallas Mavericks @ Houston Rockets Online en Directo | DAZN ES** — DAZN
+- 2026-12-31 20:52 UTC · **Wembanyama despide 2026 con 31 y 14 en 28 minutos: los Spurs, 30-6** — Solobasket · https://www.solobasket.com/nba/wembanyama-31-puntos-14-rebotes-spurs-hornets
+- 2026-12-31 19:52 UTC · **Paolo Galbiati será el nuevo entrenador del Barça** — Eurohoops · https://www.eurohoops.net/es/euroleague-es/2058069/paolo-galbiati-sera-el-nuevo-entrenador-del-barca/
+- 2026-12-31 19:42 UTC · **¡Acuerdo cerrado ente Barça y Galbiati!** — SPORT
+- 2026-12-31 19:37 UTC · **Marc Gasol y el Girona: “Adónde llegamos es secundario”, con un 7-1 en Fontajau** — Solobasket · https://www.solobasket.com/liga-endesa/marc-gasol-girona-sostenibilidad-fontajau
+- 2026-12-31 19:07 UTC · **El alemán Daniel Farke renueva como entrenador del Leeds United hasta el verano de 2029** — Teleprensa
+- 2026-12-31 18:49 UTC · **Víctor Baldo** — ACB
+- 2026-12-31 18:48 UTC · **Sekulic, sin veredicto: Galbiati, libre desde que lo echó el Baskonia, y Sfairopoulos** — Solobasket · https://www.solobasket.com/liga-endesa/sekulic-barca-galbiati-sfairopoulos-relevo
+- 2026-12-31 18:37 UTC · **El nuevo Palau Blaugrana va para largo: coste, palcos Vip y el doble de asientos para que el Barça de basket vuelva a ser un equipo top** — Crónica Global
+- 2026-12-31 18:22 UTC · **Watch The Custodian of the Two Holy Mosques Cup Live Stream Online | DAZN ES** — DAZN
+- 2026-12-31 18:21 UTC · **Resumen del año 2026 en el baloncesto: campeones y claves** — piratasdelbasket
+- 2026-12-31 18:17 UTC · **Una lesión muscular pone en riesgo el derbi gallego para el delantero deportivista Zakaria Eddahchouri** — Teleprensa
+- 2026-12-31 18:13 UTC · **Valencia Basket tantea el mercado de Euroliga antes del 3 de marzo** — deportevalenciano.com
+- 2026-12-31 18:12 UTC · **Ver DAZN ONLY - Purdue v Michigan (Big 10) Online en Directo | DAZN ES** — DAZN
+- 2026-12-31 18:05 UTC · **Ver Oregon @ Penn State Online en Directo | DAZN ES** — DAZN
+- 2026-12-31 18:05 UTC · **Ver Bills @ Vikings (Spanish Broadcast) Online en Directo | DAZN ES** — DAZN
+- 2026-12-31 18:04 UTC · **Real Madrid sigue a Johnny Davis: del 10 del draft a 17 puntos en Turquía** — Solobasket [posible rumor] · https://www.solobasket.com/liga-endesa/real-madrid-johnny-davis-escolta-korfez
+- 2026-12-31 18:01 UTC · **El Real Madrid ficha al mediapunta inglés JJ Gabriel para su cantera** — Infobae
+- 2026-12-31 17:29 UTC · **Sekulic ya es historia en el Barça de baloncesto: el esloveno es destituido** — El Nacional.cat
 - 2026-12-31 17:21 UTC · **Real Madrid: 9.092 espectadores en diciembre y un Movistar Arena a medias** — Solobasket · https://www.solobasket.com/liga-endesa/real-madrid-espectadores-movistar-arena-pedro-martinez
+- 2026-12-31 17:13 UTC · **Chris Duarte, elegido MVP de diciembre en la Liga Endesa** — Europa Press
 - 2026-12-31 17:04 UTC · **De la ilusión al desastre: así se hundió el Barça de Sekulic** — SPORT
 - 2026-12-31 17:03 UTC · **El Caja 87 se atasca en un diciembre complejo y revelador** — ABC
+- 2026-12-31 16:54 UTC · **Programación de Movistar Deportes de mañana** — ABC
 - 2026-12-31 16:39 UTC · **NBA en Nochevieja: Doncic y Mara estrenan 2027 y Baba Miller, en duda** — Solobasket · https://www.solobasket.com/nba/nba-nochevieja-horarios-espanoles-doncic-mara-baba-miller
 - 2026-12-31 16:28 UTC · **Martí Vives, director deportivo del Fibwi Mallorca: «Ha sido un año difícil para nosotros»** — Diario de Mallorca
 - 2026-12-31 16:26 UTC · **El Real Madrid se lanza a por Johnny Davis para reforzar su perímetro** — SPORT
 - 2026-12-31 16:25 UTC · **Sekulic, en la rampa de salida del Barça: el club ya piensa en Paolo Galbiati para sustituirle** — Cadena SER
 - 2026-12-31 16:21 UTC · **El brasileño André, nuevo fichaje del Nápoles tras una disputa judicial con el Corinthians** — MARCA
+- 2026-12-31 16:19 UTC · **El Valencia ata el fichaje de Artem Dovbyk: cesión hasta junio y opción de compra** — Howl.Link
 - 2026-12-31 16:09 UTC · **Relevo traumático: el Barça sigue estudiando la destitución de Sekulic** — Mundo Deportivo
+- 2026-12-31 16:09 UTC · **Alexis García, descaro para la ofensiva del Eldense** — MARCA
 - 2026-12-31 16:05 UTC · **El Monbus Obradoiro cierra el año de su ascenso en Primera FEB y regreso a la ACB** — VAVEL.com
 - 2026-12-31 16:01 UTC · **El Roig Arena es el quinto recinto con más público de la Euroliga** — Las Provincias
+- 2026-12-31 16:00 UTC · **Ver Sheffield Sharks - Manchester Basketball Online en Directo | DAZN ES** — DAZN
 - 2026-12-31 15:58 UTC · **La legislación comunitaria retrasa las franquicias de la Euroliga** — Las Provincias
 - 2026-12-31 15:52 UTC · **Copa del Rey 2027: Baskonia puede sellar su billete en el Palau del Barça** — Solobasket · https://www.solobasket.com/liga-endesa/copa-del-rey-2027-jornada-16-opciones-baskonia-barca
 - 2026-12-31 15:43 UTC · **El Real Madrid cierra el fichaje de JJ Gabriel** — MARCA
 - 2026-12-31 15:37 UTC · **Sekulic está sentenciado en el Barça, que ya negocia con Galbiati** — MARCA [posible rumor]
 - 2026-12-31 15:20 UTC · **Cuatro equipos pueden asegurar Copa esta jornada... y ninguno es el Barça** — Mundo Deportivo
+- 2026-12-31 15:19 UTC · **Estad. Avanzada Pablo Aguilar** — ACB
 - 2026-12-31 15:13 UTC · **Marc Gasol fija el rumbo del Girona: "Adónde llegamos es secundario; lo prioritario es la sostenibilidad"** — Mundo Deportivo
 - 2026-12-31 15:09 UTC · **Chris Duarte, MVP del mes de diciembre en la ACB** — Málaga Hoy
 - 2026-12-31 15:08 UTC · **Joventut y Akobundu-Ehiogu: la cesión del Zalgiris que no gasta cupo** — Solobasket [posible rumor] · https://www.solobasket.com/liga-endesa/joventut-akobundu-ehiogu-cesion-zalgiris
@@ -151,10 +175,14 @@ Actualizado: 2026-12-31T17:30+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-31 14:56 UTC · **Zakaria Eddahchouri se pierde el derbi por una lesión muscular** — MARCA
 - 2026-12-31 14:51 UTC · **El Barcelona sentencia a Sekulic y negocia con Paolo Galbiati** — Diario AS [posible rumor]
 - 2026-12-31 14:49 UTC · **Quién es Johnny Davis, el hijo de un exACB que podría llegar a la Liga Endesa** — Gigantes del Basket [posible rumor] · https://www.gigantes.com/liga-endesa/quien-es-johnny-davis-hijo-mark-davis/
+- 2026-12-31 14:27 UTC · **2027: el año de la NBA Europa, por la que apuesta el Unicaja, y del nuevo proyecto de la Euroliga** — La Opinión de Málaga
 - 2026-12-31 14:27 UTC · **El año 2027 determinará la viabilidad de la NBA Europa, por la que apuesta el Unicaja, en medio del nuevo proyecto que ha planteado la Euroliga** — La Opinión de Málaga
 - 2026-12-31 14:24 UTC · **¡El Barça ya negocia con Paolo Galbiati!** — SPORT [posible rumor]
+- 2026-12-31 13:55 UTC · **Temporada Simonas Lukosius** — ACB
+- 2026-12-31 13:49 UTC · **Estad. Avanzada Simonas Lukosius** — ACB
 - 2026-12-31 13:46 UTC · **Ofensiva por la Copa de España: Govern, FBIB, Ajuntament de Palma y Palmer echan el resto** — Ultima Hora
 - 2026-12-31 13:39 UTC · **El Real Madrid sigue de cerca a Johnny Davis** — Eurohoops · https://www.eurohoops.net/es/euroleague-es/2058026/el-real-madrid-sigue-de-cerca-a-johnny-davis/
+- 2026-12-31 13:38 UTC · **Barcelona - Armani Olimpia Milano Partidos relacionados: Actualizaciones en directo de Baloncesto** — Eurosport
 - 2026-12-31 13:32 UTC · **Resurrección del alma atormentada de la NBA: el negocio vía DM de Delonte West** — MARCA
 - 2026-12-31 13:18 UTC · **El Básquet Coruña respira: George Conditt esquiva una lesión grave, pero tiene difícil estar frente al Joventut** — DXT Campeón
 - 2026-12-31 13:05 UTC · **Así ha sido el 2026 del Real Madrid Baloncesto** — madridistaReal
@@ -163,75 +191,31 @@ Actualizado: 2026-12-31T17:30+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-31 12:55 UTC · **George Conditt, duda para el domingo en Badalona** — ACB
 - 2026-12-31 12:43 UTC · **Seis de los últimos siete entrenadores del Barça no acabaron contrato** — Mundo Deportivo
 - 2026-12-31 12:42 UTC · **Chris Duarte, mejor jugador de diciembre de la Liga Endesa** — kirolakeitb.eus
+- 2026-12-31 12:41 UTC · **Zonas de tiro Tosan Evbuomwan** — ACB
 - 2026-12-31 12:41 UTC · **El Madrid de Pedro Martínez reúne más fans, pero sigue lejos de llenar el Movistar Arena** — Mundo Deportivo
+- 2026-12-31 12:38 UTC · **Estad. Avanzada Xavier Thames** — ACB
+- 2026-12-31 12:38 UTC · **Estad. Avanzada Javi Beirán** — ACB
 - 2026-12-31 12:34 UTC · **Chris Duarte, MVP del mes de diciembre ACB** — piratasdelbasket
 - 2026-12-31 12:30 UTC · **Real Madrid y Barça cierran el 2026 de la peor forma posible** — Eurohoops (español) · https://www.eurohoops.net/es/videos-es/2057955/real-madrid-y-barca-cierran-el-2026-de-la-peor-forma-posible/
 - 2026-12-31 12:26 UTC · **Los posibles candidatos para sustituir a Sekulic como entrenador del Barça** — SPORT
 - 2026-12-31 12:25 UTC · **La nueva liga que quiere hacerse un hueco en el baloncesto femenino: ¿Qué es Project B?** — Gigantes del Basket · https://www.gigantes.com/baloncesto-femenino/project-b-que-es-liga-baloncesto-femenino/
+- 2026-12-31 12:24 UTC · **Premio al mágico mes de Chris Duarte con el Baskonia en la acb: MVP** — Flashscore.es
 - 2026-12-31 12:19 UTC · **Los Consejos de Luisheel para la Jornada 16** — ACB
 - 2026-12-31 12:19 UTC · **Las 10 mejores historias de Eurohoops en 2026: de Giannis y Doncic a Ronaldinho** — Eurohoops (español) · https://www.eurohoops.net/es/trademarks-es/2058003/las-10-mejores-historias-de-eurohoops-en-2026-de-giannis-y-doncic-a-ronaldinho/
 - 2026-12-31 12:11 UTC · **El Caja Rural CB Zamora, preparado para empezar 2027 "apretando los dientes" ante Partizán Fuenlabrada** — La Opinión de Zamora
 - 2026-12-31 11:58 UTC · **Del cielo europeo a la reconstrucción: un año de cambios en Valencia Basket** — Onda Cero
 - 2026-12-31 11:51 UTC · **Sasha Vezenkov se lleva el MVP de la jornada 20 y hace historia en la Euroliga** — Eurohoops (español) · https://www.eurohoops.net/es/euroleague-es/2057999/sasha-vezenkov-se-lleva-el-mvp-de-la-jornada-20-y-hace-historia-en-la-euroliga/
+- 2026-12-31 11:48 UTC · **Partidos Matt Costello** — ACB
 - 2026-12-31 11:43 UTC · **Niners Chemnitz pierde 82:89 ante JP Bourg-en-Bresse tras ir 17 arriba y queda 6-6 en el EuroCup** — 懂球帝
 - 2026-12-31 11:40 UTC · **Valencia Basket despide el año con su afición en la Fonteta y da descanso a TJ Shorts** — Plaza Deportiva
 - 2026-12-31 11:30 UTC · **El Asisa Joventut, muy cerca de hacerse con el espectacular 'Kao'** — SPORT
 - 2026-12-31 11:30 UTC · **Los gestos de Courtois tras su leisón: mano a la cara, preocupación de Lunin y mensaje final de Asencio** — MARCA
+- 2026-12-31 11:21 UTC · **El ex azulgrana Joaquim Boumtje Boumtje hace historia en la NCAA** — SPORT
 - 2026-12-31 11:04 UTC · **El Barça de baloncesto toca fondo en Estambul y Sekulic se acerca más que nunca a la destitución** — El Nacional.cat
 - 2026-12-31 10:59 UTC · **Chris Duarte, MVP del mes de diciembre** — ACB
 - 2026-12-31 10:55 UTC · **Kaodirichi, opción de refuerzo para el Asisa Joventut** — Mundo Deportivo
 - 2026-12-31 10:55 UTC · **La nueva humillación en la Euroliga enciende al Barcelona: cumbre para echar ya a Sekulic** — OkDiario
-- 2026-12-31 10:26 UTC · **¡Horas clave con el futuro de Sekulic en el Barça!** — SPORT
-- 2026-12-31 10:25 UTC · **El ascenso imparable de Cooper Flagg, la próxima gran estrella del baloncesto estadounidense** — Gigantes del Basket · https://www.gigantes.com/nba/cooper-flagg-ascenso-estrella-estadounidense/
-- 2026-12-31 10:22 UTC · **Hugo González, del 36% al 27% en triples: el tiro que frena sus minutos** — Solobasket · https://www.solobasket.com/nba/hugo-gonzalez-celtics-triples-minutos-mazzulla
-- 2026-12-31 10:20 UTC · **El Barça, sin margen de error en la carrera por la Copa del Rey** — SPORT
-- 2026-12-31 10:17 UTC · **Vezenkov ya tiene más premios al jugador más valioso en la Euroliga** — БНР Новини
-- 2026-12-31 10:17 UTC · **Copa del Rey 2027: quién puede clasificarse en la jornada 16** — piratasdelbasket
-- 2026-12-31 10:15 UTC · **Segunda FEB J14: Movistar Estudiantes recibe a la Cultural y Deportiva Leonesa (3 enero, 12:30h)** — Movistar Estudiantes
-- 2026-12-31 10:13 UTC · **¡Ojo al mercado de fichajes! Seis jugadores pueden cambiar de equipo en Euroliga y Valencia Basket está atento** — Superdeporte
-- 2026-12-31 10:11 UTC · **El Barça cierra sus 100 años de historia de forma vergonzosa** — Eurohoops (español) · https://www.eurohoops.net/es/trademarks-es/2057758/el-barca-cierra-sus-100-anos-de-historia-de-forma-vergonzosa/
-- 2026-12-31 09:58 UTC · **Michael Forrest se corona como máximo triplista del 2026 en Liga Endesa** — ACB
-- 2026-12-31 09:57 UTC · **¡Courtois se lesiona en el entrenamiento a puerta abierta y estará tres semanas de baja!** — MARCA
-- 2026-12-31 09:47 UTC · **Boumtje Boumtje: 28 puntos con Duke y el 3 de Pau Gasol a la vista** — Solobasket · https://www.solobasket.com/internacional/boumtje-boumtje-28-puntos-duke-georgia-tech-draft-pau-gasol
-- 2026-12-31 09:42 UTC · **El Grupo Alega visita al Palmer Basket Mallorca Palma este domingo** — Ifomo Noticias 24h
-- 2026-12-31 09:36 UTC · **Bilbao Basket factura 4,8 millones y gana 385.000 euros en 25-26 tras ganar su segunda Europe Cup** — 2Playbook
-- 2026-12-31 09:35 UTC · **Primera FEB J14: A abrir el año con buenas sensaciones en Menorca (3 enero, 12:00h)** — Movistar Estudiantes
-- 2026-12-31 09:30 UTC · **Así fue nuestro 2026: ¡otro gran año para el recuerdo!** — CB Canarias
-- 2026-12-31 09:25 UTC · **En oferta: todos los packs con el especial de Larry Bird** — Gigantes del Basket · https://www.gigantes.com/mas-basket/larry-bird-descuento-packs/
-- 2026-12-31 09:24 UTC · **Resumen de la NBA: Sengun falla el tiro para ganar, Anunoby lidera a los Knicks** — Eurohoops (español) · https://www.eurohoops.net/es/nba-news-es/2057945/resumen-de-la-nba-sengun-falla-el-tiro-para-ganar-anunoby-lidera-a-los-knicks/
-- 2026-12-31 09:21 UTC · **Estadísticas Anadolu Efes Istanbul - Zalgiris: Resultados Baloncesto** — Eurosport
-- 2026-12-31 09:20 UTC · **Estadísticas Dubai Basketball - Virtus Bologna: Resultados Baloncesto** — Eurosport
-- 2026-12-31 09:20 UTC · **Ideas para regalar baloncesto en Reyes: regalos para aficionados** — Gigantes del Basket · https://www.gigantes.com/mas-basket/mejores-regalos-baloncesto-navidad/
-- 2026-12-31 09:10 UTC · **Monique Akoa Makani, la subcampeona de la WNBA que ficha por el Casademont Zaragoza** — Enjoy Zaragoza
-- 2026-12-31 09:03 UTC · **Surne Bilbao, 10-5: cinco de cinco Copas cuando llegó a diez victorias** — Solobasket · https://www.solobasket.com/liga-endesa/surne-bilbao-10-5-copa-del-rey-mejor-primera-vuelta-decada
-- 2026-12-31 09:02 UTC · **El Barça de Sekulic toca fondo en Estambul (101-75)** — Món Esport
-- 2026-12-31 08:47 UTC · **Ver Barça - KOSNER Baskonia + La Prórroga Online en Directo | DAZN ES** — DAZN
-- 2026-12-31 08:46 UTC · **Córdoba renueva el patrocinio con Cajasol Coto Córdoba para la temporada 2026-27** — Córdoba Buenas Noticias
-- 2026-12-31 08:43 UTC · **La falta más sucia y peligrosa de la temporada NBA** — MARCA
-- 2026-12-31 08:41 UTC · **Gonzalo Muñoz lleva el nombre de Utrera hasta el baloncesto internacional de Dinamarca a Alemania (Video)** — www.utreraweb.com
-- 2026-12-31 08:40 UTC · **El resumen de la noche NBA: Highlights, resultados y estadísticas. Boston cierra un diciembre perfecto y Booker brilla con 36 puntos** — Gigantes del Basket · https://www.gigantes.com/nba/resumen-nba-hoy-highlights-resultados-estadisticas/
-- 2026-12-31 08:38 UTC · **Doce preguntas para conocer más al técnico del UEMC, David Barrio** — El Norte de Castilla
-- 2026-12-31 08:37 UTC · **Las opciones para la Copa del Rey en la Jornada 16** — ACB
-- 2026-12-31 08:24 UTC · **Sergio Llull, en 2015: los 19 millones de los Rockets que dejó en la mesa** — Solobasket · https://www.solobasket.com/euroliga/sergio-llull-2015-rockets-19-millones-real-madrid
-- 2026-12-31 08:20 UTC · **Las cuentas de la Copa del Rey 2027 tras los partidos del 30 de diciembre** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/cuentas-copa-rey-2027-liga-endesa/
-- 2026-12-31 08:15 UTC · **Qué tiene que hacer el Barça para jugar la Copa del Rey: Así están sus cuentas** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/cuentas-barca-copa-2027/
-- 2026-12-31 08:05 UTC · **DAZN emitió gratis los cinco partidos de la jornada 15: resultados** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/dazn-navidad-27-30-diciembre-2026/
-- 2026-12-31 08:02 UTC · **Dubai Basketball - Virtus Bologna Partidos relacionados: Actualizaciones en directo de Baloncesto** — Eurosport
-- 2026-12-31 08:00 UTC · **Cuándo juega el Barça de baloncesto: domingo 3 vs Baskonia, hora y TV** — Gigantes del Basket · https://www.gigantes.com/euroliga/cuando-juega-barca/
-- 2026-12-31 07:47 UTC · **Zonas de tiro Matt Janning** — ACB
-- 2026-12-31 07:46 UTC · **Partidos Roberto Guerra** — ACB
-- 2026-12-31 07:43 UTC · **Akoa Makani, relevo de Mariona: el fichaje que saca a Sheppard de Europa** — Solobasket · https://www.solobasket.com/liga-endesa-femenina/monique-akoa-makani-casademont-zaragoza-fichaje-sheppard-euroleague
-- 2026-12-31 07:06 UTC · **Aday Mara, ante Giannis y Adebayo: el “sólo relájate” de Shai** — Solobasket · https://www.solobasket.com/nba/aday-mara-thunder-heat-giannis-adebayo-shai-gilgeous-alexander
-- 2026-12-31 07:00 UTC · **Kyle Guy y TJ Bamba pondrán a prueba la defensa del Real Madrid en el primer partido de 2027** — Defensa Central
-- 2026-12-31 06:42 UTC · **Zonas de tiro Marcis Steinbergs** — ACB
-- 2026-12-31 06:28 UTC · **Estad. Avanzada Ferran López** — ACB
-- 2026-12-31 06:22 UTC · **Zonas de tiro Chris Duarte** — ACB
-- 2026-12-31 06:16 UTC · **Ver Leeds United - Everton Online en Directo | DAZN ES** — DAZN
-- 2026-12-31 06:15 UTC · **Ver UConn @ Xavier Online en Directo | DAZN ES** — DAZN
-- 2026-12-31 06:15 UTC · **Ver Cuatro trampolines | Garmisch (Masculino) Online en Directo | DAZN ES** — DAZN
-- 2026-12-31 06:15 UTC · **Ver Cuatro trampolines | Garmisch (Femenino) Online en Directo | DAZN ES** — DAZN
-- 2026-12-31 06:15 UTC · **Ver Kimi Antonelli, ópera prima Online en Directo | DAZN ES** — DAZN
-- 2026-12-31 06:15 UTC · **Ver Cuatro trampolines | Garmisch - Clasificación (masculino) Online en Directo | DAZN ES** — DAZN
-- 2026-12-31 06:15 UTC · **Ver Ravens @ Bengals (Prime Vision with Next Gen Stats) Online en Directo | DAZN ES** — DAZN
-- 2026-12-31 06:05 UTC · **El Barça lo crió, apunta a número 1 de draft y tiene a América loca con sus 2,18: “Lo que vi esta noche es único”** — Mundo Deportivo
-- 2026-12-31 05:37 UTC · **Utah Jazz - New York Knicks 111-115** — Flashscore.pe
+
+## Fuentes que han fallado
+- Google Noticias · UCAM Murcia CB
+- Google Noticias · Primera FEB

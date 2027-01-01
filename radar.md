@@ -1,14 +1,19 @@
 # Radar de baloncesto
 
-Actualizado: 2027-01-01T11:51+00:00 UTC. Avisos sin verificar: comprobar siempre en la fuente. Si no hay enlace, la noticia viene de Google Noticias: buscar el titular.
+Actualizado: 2027-01-01T19:43+00:00 UTC. Avisos sin verificar: comprobar siempre en la fuente. Si no hay enlace, la noticia viene de Google Noticias: buscar el titular.
 
 
-## UCAM Murcia CB (82)
+## UCAM Murcia CB (69)
 
+- 2027-01-01 18:28 UTC · **Jonah Radebaugh llega a 150 partidos** — Región Online Murcia
+- 2027-01-01 15:51 UTC · **Breogán vs UCAM Murcia: la Copa pasa por Lugo para un 2-5 a domicilio** — Solobasket · https://www.solobasket.com/liga-endesa/breogan-ucam-murcia-jornada-16-copa-lugo
+- 2027-01-01 12:41 UTC · **Michael Forrest, del UCAM CB, máximo triplista de la ACB en un 2026 que acaba a lo grande** — Murcia Plaza
 - 2027-01-01 10:10 UTC · **Forrest y Ennis, pólvora de ‘Top 10’: los dos motores que guían al UCAM hacia la Copa** — murciaeconomia.com
 - 2027-01-01 09:33 UTC · **UCAM Murcia firma un 2026 de récord con un Radebaugh histórico** — COPE
 - 2027-01-01 09:00 UTC · **Pronóstico CB Breogan - UCAM Murcia - Liga ACB** — SportyTrader
+- 2026-12-31 18:19 UTC · **Partidos Dairis Bertans** — ACB
 - 2026-12-31 16:52 UTC · **Líderes históricos en partidos jugados - UCAM Murcia** — ACB
+- 2026-12-31 14:48 UTC · **El dominicano Chris Duarte (Kosner Baskonia), mejor jugador de diciembre** — Momento Deportivo RD
 - 2026-12-31 14:44 UTC · **¿Quién está clasificado para la Copa del Rey de baloncesto?** — bet365 - Apuestas deportivas en la red
 - 2026-12-31 13:15 UTC · **El Real Madrid acerca a sus jugadores a los aficionados en su entrenamiento a puerta abierta** — La Verdad
 - 2026-12-31 12:43 UTC · **Jonah Radebaugh llega a 150 partidos con el UCAM Murcia CB** — UCAM Deportes
@@ -22,11 +27,14 @@ Actualizado: 2027-01-01T11:51+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-31 09:39 UTC · **El UCAM Murcia despide un 2026 de récords históricos y consolidación** — murciaeconomia.com
 - 2026-12-31 09:00 UTC · **Sito Alonso presume del carácter del UCAM Murcia para sellar un 2026 "espectacular"** — COPE
 - 2026-12-31 08:56 UTC · **Los rivales por la Copa no fallan: Bilbao Basket, Bàsquet Girona, UCAM Murcia…** — Radio Marca Málaga
+- 2026-12-31 08:37 UTC · **Las opciones para la Copa del Rey en la Jornada 16** — ACB
 - 2026-12-31 05:00 UTC · **Del Arco Noroeste a la fiesta del Mundial: las fotogalerías de 'Murcia Plaza' más vistas en 2026** — Murcia Plaza
+- 2026-12-31 02:27 UTC · **Las opciones para la Copa del Rey en la jornada 16 de la liga acb** — Flashscore.es
 - 2026-12-31 00:18 UTC · **Qué ha pasado en la jornada 15 de la Liga Endesa: UCAM Murcia y Unicaja Málaga suman en la pelea por la Copa del Rey** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/que-ha-pasado-jornada15-liga-endesa-2026/
 - 2026-12-30 23:35 UTC · **Surne Bilbao y FIATC Girona acercan su clasificación para la Copa del Rey de baloncesto** — Uruguay Al Día
 - 2026-12-30 23:20 UTC · **El UCAM Murcia CB tumba al Joventut en un final épico y mantiene vivo el sueño de la Copa del Rey** — COPE
 - 2026-12-30 23:20 UTC · **UCAM Murcia vence al Joventut por 83-78 con 24 puntos de Ennis y Forrest y mantiene viva la lucha por la Copa** — KarloBag.eu
+- 2026-12-30 23:13 UTC · **El UCAM se aferra al sueño de la Copa con una vibrante victoria ante el Joventut** — La Verdad
 - 2026-12-30 23:12 UTC · **Los 11 triples entre Forrest y Ennis lanzan al UCAM Murcia ante el Joventut de Ricky Rubio** — VAVEL.com
 - 2026-12-30 23:08 UTC · **El UCAM Murcia regala una feliz salida de año al Palacio** — UCAM Deportes
 - 2026-12-30 22:57 UTC · **Sito Alonso: "Fue un año espectacular y seguro que 2027 nos trae muchas cosas buenas"** — Murcia Plaza
@@ -50,6 +58,7 @@ Actualizado: 2027-01-01T11:51+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-30 14:11 UTC · **El UCAM Murcia se queda también sin Joe Thomasson** — Onda Regional de Murcia | ORM
 - 2026-12-30 13:25 UTC · **Cartagena iniciará las obras para evitar inundaciones en el campamento festero y renovar alcantarillado en avenida Toreros** — Murcia Plaza
 - 2026-12-30 12:53 UTC · **Los Narejos recibe a los jugadores y técnicos del UCAM Murcia CAR tras el ascenso** — Murcia Actualidad
+- 2026-12-30 12:49 UTC · **El histórico de victorias necesarias para entrar en la Copa del Rey para el Casademont Zaragoza: una, puede; dos, seguro** — El Periódico de Aragón
 - 2026-12-30 12:29 UTC · **Obradoiro vs. UCAM Murcia: el 2-4 a domicilio del octavo y un Obradoiro que ya gana sin Childress** — Solobasket
 - 2026-12-30 12:28 UTC · **Lucha, entrega y garra": la filosofía de la cantera del UCAM Murcia CB ante gigantes como Real Madrid y Barça** — COPE
 - 2026-12-30 12:10 UTC · **El UCAM Murcia CAR recibe el reconocimiento por su ascenso al Grupo A de la Liga U** — UCAM Deportes
@@ -65,32 +74,13 @@ Actualizado: 2027-01-01T11:51+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-30 01:48 UTC · **Partidos Lluís Costa** — ACB
 - 2026-12-30 00:26 UTC · **LIGA FEMENINA ENDESA. CASADEMONT ZARAGOZA - VALENCIA BASKET. 29/12/2026** — Aragón Play
 - 2026-12-29 22:22 UTC · **DAZN emite gratis mañana miércoles 30 de diciembre los cinco partidos de la jornada 15** — Gigantes del Basket
-- 2026-12-29 19:22 UTC · **La Euroliga y la acb, en directo: Madrid, Barça, Valencia y Baskonia** — Flashscore.es
-- 2026-12-29 17:15 UTC · **El Obradoiro, próximo rival del Unicaja, iguala el mejor arranque de su historia en ACB** — La Opinión de Málaga
-- 2026-12-29 17:01 UTC · **El UCAM Murcia y Maite crean su propia “Fábrica de Roscones”** — UCAM Deportes
-- 2026-12-29 16:32 UTC · **Programación DAZN España: Guía de TV y qué ver hoy** — DAZN
-- 2026-12-29 15:32 UTC · **Las cifras y el trasfondo táctico detrás del pulso entre UCAM Murcia y Sito Alonso** — VAVEL.com
-- 2026-12-29 15:25 UTC · **Lamine Yamal y Joan García, presentes en el entrenamiento de puertas abiertas del FC Barcelona** — La Verdad
-- 2026-12-29 14:42 UTC · **ElPozo Murcia cierra el año y el Apertura recibiendo al O Parrulo ya sin Copa vía directa** — Murcia Plaza
-- 2026-12-29 14:29 UTC · **Sito Alonso: "Para ganar mañana al Joventut, la clave es recuperar hoy a los jugadores y que el Palacio anime como si no hubiera un mañana"** — MurciaEconomía.com
-- 2026-12-29 14:24 UTC · **Sito Alonso pide concentración: "No he hecho números para la Copa"** — Cadena SER
-- 2026-12-29 14:17 UTC · **Sito Alonso convierte el UCAM Murcia-Joventut en una final: "Hay que animar como si no hubiera un mañana"** — COPE
-- 2026-12-29 13:55 UTC · **Ratificado el contrato para restaurar las zonas afectadas por los incendios de Tírig, Segorbe, la Devesa y Tuéjar** — Valencia Plaza
-- 2026-12-29 13:19 UTC · **Los jugadores del UCAM Murcia CB sorprenden a los pacientes del Hospital Quirónsalud Murcia por Navidad** — Murcia Plaza
-- 2026-12-29 12:55 UTC · **Pequeños y grandes disfrutan del entrenamiento de puertas abiertas del FC Barcelona** — La Verdad
-- 2026-12-29 12:45 UTC · **UCAM Murcia vs Joventut: plantillas, horario y dónde ver** — bet365 - Apuestas deportivas en la red
-- 2026-12-29 12:42 UTC · **Baloncesto Europeo y Mundial – Resultados, Clasificación y Calendario** — 懂球帝
-- 2026-12-29 12:38 UTC · **Sito Alonso: «Cada partido es una auténtica final para mí»** — Murcia Actualidad
-- 2026-12-29 12:35 UTC · **“Cada partido es una auténtica final para mí”** — UCAM Deportes
-- 2026-12-29 12:10 UTC · **Sito: "Recuperarnos físicamente será la clave ante el Joventut"** — Onda Regional de Murcia | ORM
-- 2026-12-29 12:01 UTC · **Quantix compra los terrenos para construir el centro de chips en Murcia por 1,3 millones** — Murcia Plaza
-- 2026-12-29 12:00 UTC · **El UCAM CB despide el año recibiendo al Joventut necesitado del triunfo pensando en ir a la Copa** — Murcia Plaza
-- 2026-12-29 11:55 UTC · **Los jugadores del UCAM Murcia CB llevan regalos e ilusión a los pacientes del Hospital Quirónsalud Murcia** — Murcia Actualidad
-- 2026-12-29 11:55 UTC · **El UCAM Murcia CB reparte balones e ilusión en el Hospital Quirónsalud Murcia** — UCAM Deportes
 
-## Covirán Granada (26)
+## Covirán Granada (27)
 
+- 2027-01-01 18:11 UTC · **Bomba en Primera FEB: el Covirán Granada ficha a Pablo Aguilar** — 101TV
+- 2027-01-01 14:40 UTC · **Pablo Aguilar: el hijo pródigo regresa a casa con el 13 por bandera** — Agente Libre Digital
 - 2027-01-01 11:00 UTC · **El exjugador del Casademont Zaragoza que regresa a España ocho años después** — El Periódico de Aragón
+- 2027-01-01 10:15 UTC · **El veterano pívot Pablo Aguilar regresa al Covirán tras ocho años en Japón** — Infobae
 - 2027-01-01 10:00 UTC · **El Cajasol Coto Córdoba, 21 partidos para salvar su plaza en la Primera FEB** — Diario Córdoba
 - 2027-01-01 09:19 UTC · **Pablo Aguilar regresa a Granada y refuerza al Covirán en Primera FEB** — Gigantes del Basket · https://www.gigantes.com/primera-feb/pablo-aguilar-regresa-a-granada-y-refuerza-al-coviran-en-primera-feb/
 - 2027-01-01 08:34 UTC · **Oficial: Pablo Aguilar ya es jugador del Covirán Granada** — Ideal
@@ -114,20 +104,78 @@ Actualizado: 2027-01-01T11:51+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-30 11:25 UTC · **Luis Guil espera “un partido muy físico” ante el HLA Alicante** — Granada Hoy
 - 2026-12-30 11:08 UTC · **El Covirán visitará Alicante con un roster reducido: "Intentaremos hacer rotaciones cortas"** — GranadaDigital
 - 2026-12-30 10:24 UTC · **Luis Guil: «En Alicante intentaremos hacer rotaciones cortas ante un equipo muy físico»** — Ideal
-- 2026-12-29 13:04 UTC · **El Covirán Granada deja de contar con Matthieu Gauzin** — Granada Hoy
-- 2026-12-29 12:17 UTC · **Villancico ganador del I Concurso Andaluz de Letras de Villancicos** — Granada Hoy
 
-## Periodistas preferentes (6)
+## Periodistas preferentes (4)
 
 - 2027-01-01 10:45 UTC · **La San Silvestre de Cartagena bate su récord histórico con 5.000 corredores en una despedida de año festiva** — murciaeconomia.com
 - 2027-01-01 10:10 UTC · **Forrest y Ennis, pólvora de ‘Top 10’: los dos motores que guían al UCAM hacia la Copa** — murciaeconomia.com
 - 2026-12-31 09:39 UTC · **El UCAM Murcia despide un 2026 de récords históricos y consolidación** — murciaeconomia.com
 - 2026-12-29 23:45 UTC · **Simon Birgander regresa al Palacio por primera vez como rival** — MurciaEconomía.com
-- 2026-12-29 18:11 UTC · **Horario y Televisión del Unicaja VS Monbus Obradoiro de la Jornada 15 de la Liga Endesa** — Radio Marca Málaga
-- 2026-12-29 14:29 UTC · **Sito Alonso: "Para ganar mañana al Joventut, la clave es recuperar hoy a los jugadores y que el Palacio anime como si no hubiera un mañana"** — MurciaEconomía.com
 
-## Resto (últimas 12 h) (56)
+## Resto (últimas 12 h) (94)
 
+- 2027-01-01 19:36 UTC · **La Penya trae de vuelta los muelles de Kao Akobundu a la Liga Endesa** — MARCA
+- 2027-01-01 19:26 UTC · **Real Madrid–La Laguna Tenerife: horario, dónde ver y las claves del duelo de la Liga Endesa** — El Distrito
+- 2027-01-01 19:09 UTC · **Shaquille O’Neal: “He oído rumores de que Jokic se unirá a Luka en Los Ángeles”** — Eurohoops (español) · https://www.eurohoops.net/es/nba-news-es/2058245/shaquille-oneal-he-oido-rumores-de-que-jokic-se-unira-a-luka-en-los-angeles/
+- 2027-01-01 19:08 UTC · **Nadir Hifi: «Sé que soy mejor que muchos jugadores de la NBA»** — Eurohoops (español) · https://www.eurohoops.net/es/euroleague-es/2058247/nadir-hifi-se-que-soy-mejor-que-muchos-jugadores-de-la-nba/
+- 2027-01-01 19:06 UTC · **Johnny Davis anuncia su fichaje por el Real Madrid** — Eurohoops (español) · https://www.eurohoops.net/es/euroleague-es/2058246/johnny-davis-anuncia-su-fichaje-por-el-real-madrid/
+- 2027-01-01 18:59 UTC · **Designaciones arbitrales de la Jornada 16 de la Liga Endesa 2026-27** — ACB
+- 2027-01-01 18:59 UTC · **Un Everest para estrenar el 2027** — CB Canarias
+- 2027-01-01 18:59 UTC · **Los deseos del deporte cordobés para el año 2027** — elDiario.es
+- 2027-01-01 18:57 UTC · **Andorra vs Burgos: el duelo de la cola, con el Lleida jugando a la vez** — Solobasket · https://www.solobasket.com/liga-endesa/andorra-burgos-lleida-girona-descenso-jornada-16
+- 2027-01-01 18:50 UTC · **Johnny Davis confirma su fichaje por el Real Madrid** — MARCA
+- 2027-01-01 18:50 UTC · **Johnny Davis confirma que ficha por el Madrid** — piratasdelbasket
+- 2027-01-01 18:41 UTC · **El Valencia Basket ganó en su primer encuentro de ocho de los diez últimos años** — Plaza Deportiva
+- 2027-01-01 18:29 UTC · **Javi Rodríguez, entrenador del Alimerka Oviedo Baloncesto, ante el partido del domingo en el Palacio ante el Albacete: "Si no estamos al 100% vamos a tener muchos problemas"** — La Nueva España
+- 2027-01-01 18:15 UTC · **Ver Fundación CB Canarias - Unicaja Alhaurín de la Torre Online en Directo | DAZN ES** — DAZN
+- 2027-01-01 18:15 UTC · **Ver San Antonio Spurs @ New York Knicks Online en Directo | DAZN ES** — DAZN
+- 2027-01-01 18:15 UTC · **Ver San Antonio Spurs @ Charlotte Hornets Online en Directo | DAZN ES** — DAZN
+- 2027-01-01 18:15 UTC · **Ver New York Knicks @ Phoenix Suns Online en Directo | DAZN ES** — DAZN
+- 2027-01-01 18:15 UTC · **Ver MLTT - Week 9: Los Angeles Spinners vs. Texas Smash Online en Directo | DAZN ES** — DAZN
+- 2027-01-01 18:15 UTC · **Ver Mishref bin Shannan Cup Online en Directo | DAZN ES** — DAZN
+- 2027-01-01 18:14 UTC · **Zaragoza vs Manresa: tres partidos en ocho días para decidir una Copa** — Solobasket · https://www.solobasket.com/liga-endesa/zaragoza-manresa-jornada-16-copa-tres-partidos
+- 2027-01-01 18:06 UTC · **Movistar Estudiantes gana la Copa de España pero vuelve a quedarse sin Liga Endesa** — VAVEL.com
+- 2027-01-01 18:05 UTC · **TV: El 2027 llega con una apasionante jornada de reencuentros en BalONcestoTV** — Federación Española de Baloncesto
+- 2027-01-01 17:41 UTC · **Paolo Galbiati llega al Barça para sustituir a Sekulic** — Ultima Hora
+- 2027-01-01 17:27 UTC · **El Madrid ronda a Johnny Davis** — Diario AS
+- 2027-01-01 17:20 UTC · **Valencia Basket estrena 2027 en la pista trampa del Obradoiro con la Copa del Rey en el horizonte** — Superdeporte
+- 2027-01-01 17:19 UTC · **Joventut vs Leyma Coruña: el 5-10 engañoso de la Penya y su 5-2 en casa** — Solobasket · https://www.solobasket.com/liga-endesa/joventut-leyma-coruna-jornada-16-badalona-permanencia
+- 2027-01-01 17:01 UTC · **El Barça sustituye a Sekulic por Galbiati como entrenador del equipo de baloncesto** — The Objective
+- 2027-01-01 16:38 UTC · **Vukcevic, cortado por los Wizards: la traba de julio ya no existe** — Solobasket · https://www.solobasket.com/nba/vukcevic-cortado-wizards-canterano-real-madrid
+- 2027-01-01 16:21 UTC · **En Turquía dan por hecho un nuevo fichaje para el Real Madrid** — Mundo Deportivo
+- 2027-01-01 15:21 UTC · **'Fichaje' de Champions para Davide Ancelotti** — MARCA
+- 2027-01-01 15:17 UTC · **Novedades y parte médico de la Jornada 16 de la Liga Endesa 2026-27** — ACB
+- 2027-01-01 15:12 UTC · **Sekulic, destituido: el 1-8 europeo y un Barça-Baskonia sin Galbiati** — Solobasket · https://www.solobasket.com/liga-endesa/sekulic-destituido-barca-galbiati-baskonia
+- 2027-01-01 14:57 UTC · **Los Wizards cortan a Vukčević tras el traspaso de Davis** — piratasdelbasket
+- 2027-01-01 14:35 UTC · **Premier League: fichaje de 25 millones lleva días desaparecido en Inglaterra** — Meridiano.net
+- 2027-01-01 14:31 UTC · **Oficial: Galbiati, nuevo entrenador del Barça** — piratasdelbasket
+- 2027-01-01 14:26 UTC · **Paolo Galbiati es el nuevo entrenador del Barça** — ACB
+- 2027-01-01 14:12 UTC · **Oficial: Paolo Galbiati toma las riendas del Barça** — Mundo Deportivo
+- 2027-01-01 14:09 UTC · **El Barça anuncia el fichaje de Paolo Galbiati para levantar a su equipo de baloncesto** — Cadena SER
+- 2027-01-01 14:04 UTC · **Paolo Galbiati toma las riendas del Barça** — Eurohoops (español) · https://www.eurohoops.net/es/euroleague-es/2058184/paolo-galbiati-toma-las-riendas-del-barca/
+- 2027-01-01 14:01 UTC · **El CB Gran Canaria despide un 2026 para el olvido y abraza con esperanza al 2027** — La Provincia
+- 2027-01-01 13:57 UTC · **El Barça anuncia a Paolo Galbiati como nuevo entrenador** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/paolo-galbiati-barca-2027-sekulic/
+- 2027-01-01 13:55 UTC · **OFICIAL | Galbiati, nuevo entrenador del Barcelona tras el despido de Sekulic** — Eurosport
+- 2027-01-01 13:54 UTC · **Paolo Galbiati, nuevo entrenador del Barcelona** — MARCA
+- 2027-01-01 13:43 UTC · **El Leyma Coruña regresa al Olímpico de Badalona, la plaza en la que Thomas Heurtel se convirtió en un crupier de cinco estrellas** — La Opinión A Coruña
+- 2027-01-01 13:36 UTC · **El Barça es una silla caliente** — Diario AS
+- 2027-01-01 13:32 UTC · **El Unicaja en un partido vital con la la Copa en juego ante el Surne Bilbao Basket** — Cadena SER
+- 2027-01-01 13:14 UTC · **Oficial: el Barça despide a Sekulić tras 39 partidos** — piratasdelbasket
+- 2027-01-01 13:09 UTC · **El Barça fulmina al entrenador de su equipo de baloncesto Aleksander Sekulic y ficha a Galbiati** — Heraldo de Aragón
+- 2027-01-01 13:06 UTC · **Previa jornada 16 Liga Endesa: horarios y claves de la Copa** — piratasdelbasket
+- 2027-01-01 13:00 UTC · **Montaña rusa de emociones en el San Pablo Burgos** — Diario de Burgos
+- 2027-01-01 12:59 UTC · **El Barça destituye a Sekulic tras una mala racha de resultados** — Diario de Burgos
+- 2027-01-01 12:58 UTC · **Camilla Mariani, pareja de Galbiati, confirma el acuerdo con el Barça: "Hay sueños que parecen lejanísimos, hasta que un día se hacen realidad"** — Mundo Deportivo
+- 2027-01-01 12:53 UTC · **El Barça despide a Aleksander Sekulic tras una profunda crisis deportiva** — Libertad Digital
+- 2027-01-01 12:41 UTC · **¡Paolo Galbiati no podrá dirigir desde el banquillo el Barça - Baskonia de ACB!** — SPORT
+- 2027-01-01 12:33 UTC · **El Real Madrid inicia el año ante un Tenerife que busca su billete para la Copa** — Mundo Deportivo
+- 2027-01-01 12:27 UTC · **PREVIA J.16: La segunda vuelta inicia su camino activando los averages directos** — Federación Española de Baloncesto
+- 2027-01-01 12:26 UTC · **El Unicaja se juega la Copa ante un Bilbao revelación** — Mundo Deportivo
+- 2027-01-01 12:20 UTC · **Procida: “Queremos ganar el primer partido del año delante de nuestra afición”** — Real Madrid CF | Web Oficial
+- 2027-01-01 12:05 UTC · **El Barcelona fulmina a Sekulic para ponerse en manos de Galbiati** — El Diario Montañés
+- 2027-01-01 12:00 UTC · **Unicaja-Surne Bilbao Basket, jornada 16 de la Liga Endesa: fecha, hora y dónde se puede ver por televisión** — La Opinión de Málaga
+- 2027-01-01 11:59 UTC · **El Barça de baloncesto destituye a su técnico Aleksander Sekulić y ficha a Paolo Galbiati** — RTVE.es
+- 2027-01-01 11:43 UTC · **El Barça fulmina a Sekulic y entregará a Galbiati el quinto proyecto de Laporta desde la marcha de Jasikevicius** — Elplural.com
 - 2027-01-01 11:42 UTC · **Menorca Basquet vs CB Estudiantes on 03 Jan, 11:00 in Spain Primera FEB | Football.com Ghana Live Betting** — Football.com
 - 2027-01-01 11:41 UTC · **Aleksander Sekulic, destituido como entrenador del Barça: sus números en Liga Endesa y Euroliga** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/barca-destituye-aleksander-sekulic/
 - 2027-01-01 11:40 UTC · **OFICIAL | El Barcelona despide a Sekulic tras los últimos batacazos en la Euroliga y el Clásico** — Eurosport
@@ -149,6 +197,8 @@ Actualizado: 2027-01-01T11:51+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2027-01-01 10:01 UTC · **El Barça de baloncesto despide a Aleksander Sekulic y contrata a Paolo Galbiati hasta 2029** — EL PAÍS
 - 2027-01-01 10:00 UTC · **El Barça ultima el fichaje de Paolo Galbiati como relevo de Aleksander Sekulic** — Infobae
 - 2027-01-01 10:00 UTC · **Rumores NBA: Los New York Knicks estudian el fichaje de Dillon Brooks para reforzar su defensa** — Blog de Basket
+- 2027-01-01 09:55 UTC · **El 2027 comienza con el primer día de Paolo Galbiati en el Palau Blaugrana** — FC Barcelona
+- 2027-01-01 09:51 UTC · **Pronóstico Forca Lleida CE - Basquet Girona - Liga ACB** — SportyTrader
 - 2027-01-01 09:27 UTC · **Gran Canaria vs. Palencia: plantillas, horario y dónde ver** — bet365 - Apuestas deportivas en la red
 - 2027-01-01 09:25 UTC · **La indiscreción de la pareja de Galbiati: confirma el acuerdo con el Barça** — Mundo Deportivo
 - 2027-01-01 09:12 UTC · **Dzanan Musa repasa su salida del Madrid y ensalza la figura de Llull: "Espero que retiren el 23"** — Gigantes del Basket · https://www.gigantes.com/euroliga/musa-salida-madrid-dubai-llull-retirada/
@@ -158,29 +208,3 @@ Actualizado: 2027-01-01T11:51+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2027-01-01 08:28 UTC · **Obradoiro vs Valencia: tres veces 110 encajados en Sar y llega el ataque de 100,9** — Solobasket · https://www.solobasket.com/liga-endesa/obradoiro-valencia-basket-jornada-16-sar-110-puntos
 - 2027-01-01 08:26 UTC · **Entrevista a Martín Ferrer: «Petrovic nos echaba del entreno para tirar con chaleco lastrado… ¡A la tercera vez nos escondíamos en la grada para que no nos eligiera!»** — Gigantes del Basket · https://www.gigantes.com/revista/entrevista-a-martin-ferrer-ni-el-propio-sabonis-sabia-lo-fuerte-que-era/
 - 2027-01-01 07:44 UTC · **Real Madrid vs Tenerife: el 14-0 ante el segundo mejor visitante (5-1)** — Solobasket · https://www.solobasket.com/liga-endesa/real-madrid-tenerife-jornada-16-invicto-mejor-visitante
-- 2027-01-01 07:08 UTC · **Barcelona - Dubai Basketball en directo - Euroliga: Resultados y resúmenes de Baloncesto - 29/01/2027** — Eurosport
-- 2027-01-01 07:06 UTC · **Wembanyama en Udine 2019: el aviso de Faure y la final que ganó España** — Solobasket · https://www.solobasket.com/nba/wembanyama-udine-2019-aviso-faure-final-espana
-- 2027-01-01 07:00 UTC · **El Madrid sigue con atención a Johnny Davis: promedia 17 puntos en la liga turca** — Defensa Central
-- 2027-01-01 07:00 UTC · **El resumen de la noche NBA: Highlights, resultados y estadísticas. Récord de Wembanyama y exhibiciones de Shai y Doncic** — Gigantes del Basket · https://www.gigantes.com/nba/resumen-nba-hoy-highlights-resultados-estadisticas/
-- 2027-01-01 06:20 UTC · **Deporte hoy en TV: LaLiga EA Sports, Liga Endesa, Premier League y todo lo que no te puedes perder este fin de semana** — Mundo Deportivo
-- 2027-01-01 06:05 UTC · **Ver Online Play-In: Semifinals and Final Online en Directo | DAZN ES** — DAZN
-- 2027-01-01 06:05 UTC · **Maple United v Northern United** — DAZN
-- 2027-01-01 06:05 UTC · **Ver The Custodian of the Two Holy Mosques Cup Online en Directo | DAZN ES** — DAZN
-- 2027-01-01 06:00 UTC · **Los 27 deseos del Unicaja para 2027: la Copa, la Final Four europea en casa, la NBA Europa y un 50 cumpleaños muy especial** — La Opinión de Málaga
-- 2027-01-01 05:54 UTC · **Apuestas Canisius Golden Griffins at Marist Red Foxes | Mejores Cuotas** — Oddschecker
-- 2027-01-01 05:54 UTC · **Yannick Nzosa: aire fresco, energía y un perfil especial de pívot para Vidorreta** — Málaga Hoy
-- 2027-01-01 05:50 UTC · **FC Barcelona hoy: LaLiga EA Sports y Liga Endesa** — Mundo Deportivo
-- 2027-01-01 05:23 UTC · **Pelicans – Lakers (111-116): Doncic, dos noches seguidas de 35 y 10** — Solobasket · https://www.solobasket.com/nba/pelicans-lakers-doncic-36-puntos-11-asistencias
-- 2027-01-01 05:03 UTC · **Javi Torralba y su gran proyecto en el Valencia Basket** — Plaza Deportiva
-- 2027-01-01 05:00 UTC · **Primer doblete liguero en la historia del club y del baloncesto español** — Levante-EMV
-- 2027-01-01 04:47 UTC · **Kings – Nets (105-129): otra vez 22 triples y esta vez con victoria** — Solobasket · https://www.solobasket.com/nba/kings-nets-jordi-fernandez-22-triples-victoria
-- 2027-01-01 04:30 UTC · **El resumen del año 2026 para el Casademont Zaragoza femenino: Rozando el cielo sin tocarlo** — El Periódico de Aragón
-- 2027-01-01 04:13 UTC · **Thunder – Heat (114-109): Aday Mara abre, McCain cierra la quinta seguida** — Solobasket · https://www.solobasket.com/nba/thunder-heat-aday-mara-mccain-quinta-victoria
-- 2027-01-01 03:53 UTC · **Alba Berlin vs FC Porto » Mejores Cuotas y Estadísticas (06/01)** — Odds Scanner
-- 2027-01-01 03:44 UTC · **Valencia Basket - Real Madrid: hora, canal y dónde ver en TV el partido de Liga Endesa** — Mundo Deportivo
-- 2027-01-01 03:44 UTC · **EuroCup: Manresa-Aris** — Mundo Deportivo
-- 2027-01-01 03:16 UTC · **Nanterre vs Cibona » Mejores Cuotas y Estadísticas (06/01)** — Odds Scanner
-- 2027-01-01 01:51 UTC · **Watch Basketball action as New York Knicks takes on Denver Nuggets** — DAZN
-- 2027-01-01 01:24 UTC · **KK Bosna actuará contra los insultos tras perder ante la Roma** — KarloBag.eu
-- 2027-01-01 01:19 UTC · **Resumen del Dubai Basketball - Fenerbahçe Tarfin Istanbul** — Eurosport
-- 2027-01-01 00:52 UTC · **Zonas de tiro Chima Moneke** — ACB

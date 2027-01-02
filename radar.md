@@ -1,9 +1,9 @@
 # Radar de baloncesto
 
-Actualizado: 2027-01-01T19:43+00:00 UTC. Avisos sin verificar: comprobar siempre en la fuente. Si no hay enlace, la noticia viene de Google Noticias: buscar el titular.
+Actualizado: 2027-01-02T00:55+00:00 UTC. Avisos sin verificar: comprobar siempre en la fuente. Si no hay enlace, la noticia viene de Google Noticias: buscar el titular.
 
 
-## UCAM Murcia CB (69)
+## UCAM Murcia CB (67)
 
 - 2027-01-01 18:28 UTC · **Jonah Radebaugh llega a 150 partidos** — Región Online Murcia
 - 2027-01-01 15:51 UTC · **Breogán vs UCAM Murcia: la Copa pasa por Lugo para un 2-5 a domicilio** — Solobasket · https://www.solobasket.com/liga-endesa/breogan-ucam-murcia-jornada-16-copa-lugo
@@ -72,8 +72,6 @@ Actualizado: 2027-01-01T19:43+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-30 06:30 UTC · **Jornada 15 de la Liga ACB: horarios, resultados de los partidos y resumen** — EL PAÍS
 - 2026-12-30 03:47 UTC · **UCAM Murcia vs Asisa Joventut 30 dic 2026** — ACB
 - 2026-12-30 01:48 UTC · **Partidos Lluís Costa** — ACB
-- 2026-12-30 00:26 UTC · **LIGA FEMENINA ENDESA. CASADEMONT ZARAGOZA - VALENCIA BASKET. 29/12/2026** — Aragón Play
-- 2026-12-29 22:22 UTC · **DAZN emite gratis mañana miércoles 30 de diciembre los cinco partidos de la jornada 15** — Gigantes del Basket
 
 ## Covirán Granada (27)
 
@@ -105,23 +103,41 @@ Actualizado: 2027-01-01T19:43+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2026-12-30 11:08 UTC · **El Covirán visitará Alicante con un roster reducido: "Intentaremos hacer rotaciones cortas"** — GranadaDigital
 - 2026-12-30 10:24 UTC · **Luis Guil: «En Alicante intentaremos hacer rotaciones cortas ante un equipo muy físico»** — Ideal
 
-## Periodistas preferentes (4)
+## Periodistas preferentes (3)
 
 - 2027-01-01 10:45 UTC · **La San Silvestre de Cartagena bate su récord histórico con 5.000 corredores en una despedida de año festiva** — murciaeconomia.com
 - 2027-01-01 10:10 UTC · **Forrest y Ennis, pólvora de ‘Top 10’: los dos motores que guían al UCAM hacia la Copa** — murciaeconomia.com
 - 2026-12-31 09:39 UTC · **El UCAM Murcia despide un 2026 de récords históricos y consolidación** — murciaeconomia.com
-- 2026-12-29 23:45 UTC · **Simon Birgander regresa al Palacio por primera vez como rival** — MurciaEconomía.com
 
-## Resto (últimas 12 h) (94)
+## Resto (últimas 12 h) (74)
 
+- 2027-01-02 00:35 UTC · **Las cifras que explican la decadencia del Barça que hereda Galbiati** — MARCA
+- 2027-01-01 23:45 UTC · **Clasificación Euroliga Playoffs y Play-In (2026/27): Real Madrid, Barça, Corte Top 6 y Top 10** — 懂球帝
+- 2027-01-01 23:01 UTC · **Real Madrid-La Laguna Tenerife: el líder busca iniciar el año con el 15º triunfo seguido en Liga** — Real Madrid CF | Web Oficial
+- 2027-01-01 23:00 UTC · **Horario, canal y dónde ver por TV la jornada 16 de Liga Endesa de baloncesto: partidos de basket** — Mundo Deportivo
+- 2027-01-01 22:36 UTC · **Horario, canal y dónde ver por TV el Real Madrid - La Laguna Tenerife de la Liga Endesa de baloncesto** — Mundo Deportivo
+- 2027-01-01 22:23 UTC · **El Monbus Obradoiro fichará a Jakub Schenk** — MARCA
+- 2027-01-01 22:05 UTC · **PREVIA J.13: Los vibrantes derbis de Badajoz y Logroño marcan el desenlace de la primera vuelta** — Federación Española de Baloncesto
+- 2027-01-01 22:00 UTC · **Real Madrid recibe a La Laguna Tenerife en duelo de Liga Endesa** — www.superregional.com
+- 2027-01-01 21:53 UTC · **Anuncia Johnny Davis fichaje con Real Madrid para la Euroliga** — INFO7
+- 2027-01-01 20:54 UTC · **El escolta estadounidense Johnny Davis confirma su fichaje por el Real Madrid** — El Mundo
+- 2027-01-01 20:50 UTC · **Julián Álvarez vuelve con el Atlético ante el Rayo Vallecano** — ABC Noticias
+- 2027-01-01 20:48 UTC · **Quién es Johnny Davis, el nuevo fichaje del Real Madrid** — Gigantes del Basket
+- 2027-01-01 20:44 UTC · **Johnny Davis confirma su fichaje por el Real Madrid tras su último partido en Turquía** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/quien-es-johnny-davis-hijo-mark-davis-real-madrid-fichaje/
+- 2027-01-01 20:35 UTC · **El escolta Johnny Davis confirma que será la próxima incorporación del Real Madrid de baloncesto** — El Español
+- 2027-01-01 20:08 UTC · **Kaodirichi Akobundu-Ehiogu: espectáculo asegurado en el Olímpic** — ACB
+- 2027-01-01 20:00 UTC · **Kaodirichi Akobundu-Ehiogu llega al Asisa Joventut** — Eurohoops (español) · https://www.eurohoops.net/es/fiba-champions-league-es/2058255/kaodirichi-akobundu-ehiogu-llega-al-asisa-joventut/
+- 2027-01-01 19:43 UTC · **PREVIA J.14: Cita de altura en el Gran Canaria Arena para la primera gran batalla del 2027** — Federación Española de Baloncesto
+- 2027-01-01 19:37 UTC · **Cambio de cromos en el Madrid: Johnny Davis sustituirá a Nick Smith** — La Razón
 - 2027-01-01 19:36 UTC · **La Penya trae de vuelta los muelles de Kao Akobundu a la Liga Endesa** — MARCA
 - 2027-01-01 19:26 UTC · **Real Madrid–La Laguna Tenerife: horario, dónde ver y las claves del duelo de la Liga Endesa** — El Distrito
 - 2027-01-01 19:09 UTC · **Shaquille O’Neal: “He oído rumores de que Jokic se unirá a Luka en Los Ángeles”** — Eurohoops (español) · https://www.eurohoops.net/es/nba-news-es/2058245/shaquille-oneal-he-oido-rumores-de-que-jokic-se-unira-a-luka-en-los-angeles/
+- 2027-01-01 19:08 UTC · **La Laguna Tenerife y su reto contra el Real Madrid: visita al equipo más 'abusador' de los 36 últimos años en la ACB... aunque con tres antecedentes históricos a su favor** — Eldía
 - 2027-01-01 19:08 UTC · **Nadir Hifi: «Sé que soy mejor que muchos jugadores de la NBA»** — Eurohoops (español) · https://www.eurohoops.net/es/euroleague-es/2058247/nadir-hifi-se-que-soy-mejor-que-muchos-jugadores-de-la-nba/
 - 2027-01-01 19:06 UTC · **Johnny Davis anuncia su fichaje por el Real Madrid** — Eurohoops (español) · https://www.eurohoops.net/es/euroleague-es/2058246/johnny-davis-anuncia-su-fichaje-por-el-real-madrid/
 - 2027-01-01 18:59 UTC · **Designaciones arbitrales de la Jornada 16 de la Liga Endesa 2026-27** — ACB
-- 2027-01-01 18:59 UTC · **Un Everest para estrenar el 2027** — CB Canarias
 - 2027-01-01 18:59 UTC · **Los deseos del deporte cordobés para el año 2027** — elDiario.es
+- 2027-01-01 18:59 UTC · **Un Everest para estrenar el 2027** — CB Canarias
 - 2027-01-01 18:57 UTC · **Andorra vs Burgos: el duelo de la cola, con el Lleida jugando a la vez** — Solobasket · https://www.solobasket.com/liga-endesa/andorra-burgos-lleida-girona-descenso-jornada-16
 - 2027-01-01 18:50 UTC · **Johnny Davis confirma su fichaje por el Real Madrid** — MARCA
 - 2027-01-01 18:50 UTC · **Johnny Davis confirma que ficha por el Madrid** — piratasdelbasket
@@ -137,10 +153,12 @@ Actualizado: 2027-01-01T19:43+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2027-01-01 18:06 UTC · **Movistar Estudiantes gana la Copa de España pero vuelve a quedarse sin Liga Endesa** — VAVEL.com
 - 2027-01-01 18:05 UTC · **TV: El 2027 llega con una apasionante jornada de reencuentros en BalONcestoTV** — Federación Española de Baloncesto
 - 2027-01-01 17:41 UTC · **Paolo Galbiati llega al Barça para sustituir a Sekulic** — Ultima Hora
+- 2027-01-01 17:27 UTC · **Johnny Davis confirma su fichaje por el Madrid** — Diario AS
 - 2027-01-01 17:27 UTC · **El Madrid ronda a Johnny Davis** — Diario AS
 - 2027-01-01 17:20 UTC · **Valencia Basket estrena 2027 en la pista trampa del Obradoiro con la Copa del Rey en el horizonte** — Superdeporte
 - 2027-01-01 17:19 UTC · **Joventut vs Leyma Coruña: el 5-10 engañoso de la Penya y su 5-2 en casa** — Solobasket · https://www.solobasket.com/liga-endesa/joventut-leyma-coruna-jornada-16-badalona-permanencia
 - 2027-01-01 17:01 UTC · **El Barça sustituye a Sekulic por Galbiati como entrenador del equipo de baloncesto** — The Objective
+- 2027-01-01 16:42 UTC · **Así juegan los equipos de Paolo Galbiati: ritmo, libertad y una apuesta por el talento joven** — SPORT
 - 2027-01-01 16:38 UTC · **Vukcevic, cortado por los Wizards: la traba de julio ya no existe** — Solobasket · https://www.solobasket.com/nba/vukcevic-cortado-wizards-canterano-real-madrid
 - 2027-01-01 16:21 UTC · **En Turquía dan por hecho un nuevo fichaje para el Real Madrid** — Mundo Deportivo
 - 2027-01-01 15:21 UTC · **'Fichaje' de Champions para Davide Ancelotti** — MARCA
@@ -154,6 +172,7 @@ Actualizado: 2027-01-01T19:43+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2027-01-01 14:09 UTC · **El Barça anuncia el fichaje de Paolo Galbiati para levantar a su equipo de baloncesto** — Cadena SER
 - 2027-01-01 14:04 UTC · **Paolo Galbiati toma las riendas del Barça** — Eurohoops (español) · https://www.eurohoops.net/es/euroleague-es/2058184/paolo-galbiati-toma-las-riendas-del-barca/
 - 2027-01-01 14:01 UTC · **El CB Gran Canaria despide un 2026 para el olvido y abraza con esperanza al 2027** — La Provincia
+- 2027-01-01 14:00 UTC · **Tavares recoge 0,2 rebotes más por partido que la temporada pasada, pero anota un 18% menos** — Defensa Central
 - 2027-01-01 13:57 UTC · **El Barça anuncia a Paolo Galbiati como nuevo entrenador** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/paolo-galbiati-barca-2027-sekulic/
 - 2027-01-01 13:55 UTC · **OFICIAL | Galbiati, nuevo entrenador del Barcelona tras el despido de Sekulic** — Eurosport
 - 2027-01-01 13:54 UTC · **Paolo Galbiati, nuevo entrenador del Barcelona** — MARCA
@@ -166,45 +185,3 @@ Actualizado: 2027-01-01T19:43+00:00 UTC. Avisos sin verificar: comprobar siempre
 - 2027-01-01 13:00 UTC · **Montaña rusa de emociones en el San Pablo Burgos** — Diario de Burgos
 - 2027-01-01 12:59 UTC · **El Barça destituye a Sekulic tras una mala racha de resultados** — Diario de Burgos
 - 2027-01-01 12:58 UTC · **Camilla Mariani, pareja de Galbiati, confirma el acuerdo con el Barça: "Hay sueños que parecen lejanísimos, hasta que un día se hacen realidad"** — Mundo Deportivo
-- 2027-01-01 12:53 UTC · **El Barça despide a Aleksander Sekulic tras una profunda crisis deportiva** — Libertad Digital
-- 2027-01-01 12:41 UTC · **¡Paolo Galbiati no podrá dirigir desde el banquillo el Barça - Baskonia de ACB!** — SPORT
-- 2027-01-01 12:33 UTC · **El Real Madrid inicia el año ante un Tenerife que busca su billete para la Copa** — Mundo Deportivo
-- 2027-01-01 12:27 UTC · **PREVIA J.16: La segunda vuelta inicia su camino activando los averages directos** — Federación Española de Baloncesto
-- 2027-01-01 12:26 UTC · **El Unicaja se juega la Copa ante un Bilbao revelación** — Mundo Deportivo
-- 2027-01-01 12:20 UTC · **Procida: “Queremos ganar el primer partido del año delante de nuestra afición”** — Real Madrid CF | Web Oficial
-- 2027-01-01 12:05 UTC · **El Barcelona fulmina a Sekulic para ponerse en manos de Galbiati** — El Diario Montañés
-- 2027-01-01 12:00 UTC · **Unicaja-Surne Bilbao Basket, jornada 16 de la Liga Endesa: fecha, hora y dónde se puede ver por televisión** — La Opinión de Málaga
-- 2027-01-01 11:59 UTC · **El Barça de baloncesto destituye a su técnico Aleksander Sekulić y ficha a Paolo Galbiati** — RTVE.es
-- 2027-01-01 11:43 UTC · **El Barça fulmina a Sekulic y entregará a Galbiati el quinto proyecto de Laporta desde la marcha de Jasikevicius** — Elplural.com
-- 2027-01-01 11:42 UTC · **Menorca Basquet vs CB Estudiantes on 03 Jan, 11:00 in Spain Primera FEB | Football.com Ghana Live Betting** — Football.com
-- 2027-01-01 11:41 UTC · **Aleksander Sekulic, destituido como entrenador del Barça: sus números en Liga Endesa y Euroliga** — Gigantes del Basket · https://www.gigantes.com/liga-endesa/barca-destituye-aleksander-sekulic/
-- 2027-01-01 11:40 UTC · **OFICIAL | El Barcelona despide a Sekulic tras los últimos batacazos en la Euroliga y el Clásico** — Eurosport
-- 2027-01-01 11:35 UTC · **Sekulic deja de ser entrenador del Barcelona** — MARCA
-- 2027-01-01 11:34 UTC · **Aleksander Sekulic deja de ser entrenador del Barça** — ACB
-- 2027-01-01 11:32 UTC · **Es oficial: el Barça echa a Sekulic y se encomienda a Galbiati** — Diari ARA
-- 2027-01-01 11:30 UTC · **Oficial: el Barça destituye a Aleksander Sekulic** — Mundo Deportivo
-- 2027-01-01 11:27 UTC · **El Barça anuncia oficialmente la salida de Aleksander Sekulic** — Eurohoops (español) · https://www.eurohoops.net/es/euroleague-es/2058158/el-barca-anuncia-oficialmente-la-salida-de-aleksander-sekulic/
-- 2027-01-01 11:21 UTC · **Tristan Vukcevic, cortado por los Washington Wizards** — Eurohoops (español) · https://www.eurohoops.net/es/nba-news-es/2058151/tristan-vukcevic-cortado-por-los-washington-wizards/
-- 2027-01-01 11:20 UTC · **Kristaps Porzingis renunciará a sus 20 millones de dólares en el acuerdo de rescisión con los Wizards** — Eurohoops (español) · https://www.eurohoops.net/es/nba-news-es/2058152/kristaps-porzingis-renunciara-a-sus-20-millones-de-dolares-en-el-acuerdo-de-rescision-con-los-wizards/
-- 2027-01-01 11:18 UTC · **Pat Beverley y Boulazac acuerdan la desvinculación** — Eurohoops (español) · https://www.eurohoops.net/es/proa-es/2058150/pat-beverley-y-boulazac-acuerdan-la-desvinculacion/
-- 2027-01-01 11:09 UTC · **La pareja de Galbiati da pistas sobre su fichaje como técnico del Barcelona: "Hoy tu idioma es el azulgrana"** — MARCA
-- 2027-01-01 11:00 UTC · **El Real Madrid, atento al mercado: se fija en Johnny Davis** — Mundo Deportivo
-- 2027-01-01 10:45 UTC · **La San Silvestre de Cartagena bate su récord histórico con 5.000 corredores en una despedida de año festiva** — murciaeconomia.com
-- 2027-01-01 10:36 UTC · **Galbiati será el nuevo entrenador del Barça: acuerdo cerrado** — piratasdelbasket
-- 2027-01-01 10:26 UTC · **Valencia Basket abrirá el 2027 visitando la pista del Monbus Obradoiro** — Valencia Basket Club
-- 2027-01-01 10:24 UTC · **Paolo Galbiati entrenará al Barça hasta 2029, a falta de confirmación oficial** — Mundo Deportivo
-- 2027-01-01 10:17 UTC · **Resumen de la NBA: Shai Gilgeous-Alexander despide el año con una gran actuación** — Eurohoops (español) · https://www.eurohoops.net/es/nba-news-es/2058119/resumen-de-la-nba-shai-gilgeous-alexander-despide-el-ano-con-una-gran-actuacion/
-- 2027-01-01 10:01 UTC · **El Barça de baloncesto despide a Aleksander Sekulic y contrata a Paolo Galbiati hasta 2029** — EL PAÍS
-- 2027-01-01 10:00 UTC · **El Barça ultima el fichaje de Paolo Galbiati como relevo de Aleksander Sekulic** — Infobae
-- 2027-01-01 10:00 UTC · **Rumores NBA: Los New York Knicks estudian el fichaje de Dillon Brooks para reforzar su defensa** — Blog de Basket
-- 2027-01-01 09:55 UTC · **El 2027 comienza con el primer día de Paolo Galbiati en el Palau Blaugrana** — FC Barcelona
-- 2027-01-01 09:51 UTC · **Pronóstico Forca Lleida CE - Basquet Girona - Liga ACB** — SportyTrader
-- 2027-01-01 09:27 UTC · **Gran Canaria vs. Palencia: plantillas, horario y dónde ver** — bet365 - Apuestas deportivas en la red
-- 2027-01-01 09:25 UTC · **La indiscreción de la pareja de Galbiati: confirma el acuerdo con el Barça** — Mundo Deportivo
-- 2027-01-01 09:12 UTC · **Dzanan Musa repasa su salida del Madrid y ensalza la figura de Llull: "Espero que retiren el 23"** — Gigantes del Basket · https://www.gigantes.com/euroliga/musa-salida-madrid-dubai-llull-retirada/
-- 2027-01-01 09:09 UTC · **Unicaja vs Bilbao: de 84 puntos encajados en Miribilla a 99 fuera, con la Copa en juego** — Solobasket · https://www.solobasket.com/liga-endesa/unicaja-surne-bilbao-jornada-16-copa-fuera-miribilla
-- 2027-01-01 09:01 UTC · **Medio Valencia Basket termina contrato… y no todos seguirán en el Roig Arena** — Superdeporte
-- 2027-01-01 09:00 UTC · **El Real Madrid ha perdido ante La Laguna Tenerife en sus últimas tres visitas al Movistar Arena: el balance histórico es 11-4** — Defensa Central
-- 2027-01-01 08:28 UTC · **Obradoiro vs Valencia: tres veces 110 encajados en Sar y llega el ataque de 100,9** — Solobasket · https://www.solobasket.com/liga-endesa/obradoiro-valencia-basket-jornada-16-sar-110-puntos
-- 2027-01-01 08:26 UTC · **Entrevista a Martín Ferrer: «Petrovic nos echaba del entreno para tirar con chaleco lastrado… ¡A la tercera vez nos escondíamos en la grada para que no nos eligiera!»** — Gigantes del Basket · https://www.gigantes.com/revista/entrevista-a-martin-ferrer-ni-el-propio-sabonis-sabia-lo-fuerte-que-era/
-- 2027-01-01 07:44 UTC · **Real Madrid vs Tenerife: el 14-0 ante el segundo mejor visitante (5-1)** — Solobasket · https://www.solobasket.com/liga-endesa/real-madrid-tenerife-jornada-16-invicto-mejor-visitante
